@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<yml_catalog date="2026-11-28 13:59">
+<yml_catalog date="2026-11-29 14:01">
   <shop>
     <name>Top Sale Ukraine</name>
     <company>Top Sale Ukraine</company>
@@ -737,7 +737,7 @@
         <picture>https://www.websklad.biz.ua/storage/10711/wefcs.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/10718/ekuaivfavifvia.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/10726/kuavifaufviku.jpg</picture>
-        <quantity_in_stock>3</quantity_in_stock>
+        <quantity_in_stock>2</quantity_in_stock>
         <description><![CDATA[<p>У ліхтарику X-Balog BL-736-T6 встановлений потужний світлодіод, який має відмінні експлуатаційні характеристики. Яскравість світлового потоку може змінюватись від 40% до 100%, економний режим включається просто: увімкнувши ліхтарик, натисніть і утримуйте кнопку включення, доки не ввімкнеться економний режим. Також є функція стробоскопа SOS, включається двома швидкими натисканнями на кнопку включення. А так ліхтар можна використовувати як однорежимний. Zoom (масштабування) виконується легким рухом однієї руки. Фокус променя змінюється висуванням головної частини ліхтаря. Фокусувальна лінза дає можливість змінювати кут розсіювання світла від широкої плями до вузькоспрямованого променя. Ліхтар виконаний у високоміцному (авіаційний сплав) анодованому алюмінієвому корпусі, зносостійкий, водонепроникний, особливо яскравий. Дуже зручно лежить у руці, не ковзає, має міцне кріплення для підвішування на ремінь.</p>
 <p>Ліхтар працює на потужному літій-іонному акумуляторі Li-ion 18650 8800 mAh (йде в комплекті). Окремий зарядний пристрій не вбудований у ліхтар дозволив зробити цей ліхтарик менш габаритним. Ліхтарик можна заряджати від мережі 220 за допомогою перехідника в розетку (не включений в комплект), а також можна зарядити за допомогою звичного USB-кабелю, де джерелом енергії може послужити Power Bank або ноутбук. Автономність роботи на одному заряді &ndash; до 5 годин, все залежить від вибраного режиму роботи. В економічному режимі ліхтарик може працювати до 10 години автономно.</p>
 <p><strong>Характеристики:</strong></p>
@@ -1763,7 +1763,7 @@
         <param name="Индикатор нагрева">Да</param>
         <param name="Состояние">Новое</param>
       </offer>
-      <offer id="254578" available="true">
+      <offer id="254578" available="false">
         <name>Тостер MAGIO MG-278 830 Вт, універсальний тостер, тостер кухонний для дому, тостерниця, сендвіч-тостери</name>
         <categoryId>639</categoryId>
         <price>1030</price>
@@ -1779,7 +1779,7 @@
         <picture>https://www.websklad.biz.ua/storage/27477/k3ujcvyakcufvy.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/27483/k3jcfyvkcuvfy.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/27490/k3cvaykucvyf.jpg</picture>
-        <quantity_in_stock>1</quantity_in_stock>
+        <quantity_in_stock>0</quantity_in_stock>
         <description><![CDATA[<p>Тостер MAGIO MG-278 — це функціональне та стильне рішення для сучасної кухні, яке не лише швидко та рівномірно підсмажить хліб, а й спростить щоденне приготування тостів. Компактний прилад з потужністю 830 Вт обладнаний зручними режимами та елементами керування, що дозволяють адаптувати процес підсмаження під індивідуальні вподобання кожного користувача.</p>
 
 <h2>Чим вирізняється ця модель</h2>
@@ -3186,7 +3186,7 @@
         <picture>https://www.websklad.biz.ua/storage/27489/3kckyfvapeukfvauyfvy.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/27497/kckfavypeukayv.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/27501/kcyvfpeupaekpvyva.jpg</picture>
-        <quantity_in_stock>5</quantity_in_stock>
+        <quantity_in_stock>4</quantity_in_stock>
         <description><![CDATA[<p>Шукаєте компактне та потужне джерело світла, яке можна завжди мати під рукою? Ліхтарик із металевим корпусом та вбудованим акумулятором стане ідеальним рішенням для тих, хто цінує надійність і зручність. Він відрізняється високою яскравістю завдяки потужному світлодіоду XM-L T6 на 10 Вт та універсальними функціями, які забезпечать комфорт і безпеку в будь-яких ситуаціях.</p>
 
 <h2>Що робить цю модель особливою</h2>
@@ -6394,71 +6394,6 @@
         <param name="Особенности">FM-приемник, Зарядка плеера/смартфона</param>
         <param name="Материал корпуса">Пластик</param>
       </offer>
-      <offer id="480239" available="false">
-        <name>Електробритва VGR V-337 шейвер для вологого та сухого гоління, бритва для бороди, тример механічний</name>
-        <categoryId>3314</categoryId>
-        <price>1090</price>
-        <currencyId>UAH</currencyId>
-        <vendorCode>ws72893</vendorCode>
-        <picture>https://www.websklad.biz.ua/storage/45413/y4tersgfdestagretsfdsa.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/45417/4ecuypayucapuvy.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/45424/3wresateasgrsfd.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/45428/t4esgfdrdsfteafsd.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/45434/twesgrssresagr.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/45437/4ecuypvak3ceuc.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/45444/ruekvauyvayvuf.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/45450/4euyvpvfeupk.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/45458/4ecpukyvareuvy.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/45464/4kupvivaepuuip.jpg</picture>
-        <quantity_in_stock>0</quantity_in_stock>
-        <description><![CDATA[<p><strong>Електробритва-шейвер VGR V-337</strong><span>&nbsp;</span>&mdash; це багатофункціональний пристрій, який ідеально підходить як для гладкого гоління, так і для стрижки волосся "під нуль". Це незамінний інструмент для професійних перукарів, барберів та домашнього використання.</p>
-<p>Особливістю моделі є дві сітки, що голять, які забезпечують чисте гоління, порівнянне з використанням традиційної бритви. Рухливі сітки адаптуються до контурів обличчя та голови, забезпечуючи максимальну точність. На задній панелі шейвера знаходиться триммер, що дозволяє легко виконувати окантовку та завершувати процес гоління.</p>
-<p>Подвійна система гоління складається з двох сіток і ножів, виконаних з гіпоалергенної титанової фольги. Сітка легко замінюється, як і ножі, які працюють асинхронно, що покращує ефективність гоління.</p>
-<p>Електробритва оснащена акумулятором ємністю 800 мАг, що забезпечує більше 60 хвилин автономної роботи. Для заряджання можна використовувати стандартний зарядний пристрій від телефону, у комплекті передбачений USB-кабель.</p>
-<p>На корпусі розташовуються кнопка включення, роз'єм для зарядки, LED-індикатор, що показує рівень заряду у відсотках та необхідність очищення ножів. Водозахист IPX6 дозволяє використовувати пристрій без страху перед попаданням води.</p>
-<p><strong>Особливості електробритви VGR V-337:</strong></p>
-<ul>
-<li>Тип живлення: акумулятор/мережа</li>
-<li>Подвійна система гоління</li>
-<li>Гіпоалергенні титанові сітки</li>
-<li>Асинхронні незалежні ножі</li>
-<li>Час роботи: 60 хвилин</li>
-<li>Час заряджання: 1,5 години</li>
-<li>Потужність: 5 В</li>
-<li>Заряджання через USB-кабель</li>
-<li>Водозахист IPX6</li>
-<li>Низький рівень шуму</li>
-</ul>
-<p><strong>Комплектація:</strong></p>
-<ul>
-<li>Електробритва</li>
-<li>USB-кабель для заряджання</li>
-<li>Щітка для очищення</li>
-<li>Чохол для зберігання та перенесення</li>
-</ul>]]></description>
-        <keyword>Електробритва VGR V-337</keyword>
-        <keyword>Электробритва VGR V-337</keyword>
-        <keyword>Електробритва VGR V-337 шейвер для вологого</keyword>
-        <keyword>Электробритва VGR V-337 шейвер для влажного</keyword>
-        <keyword>бритва для бороди</keyword>
-        <keyword>бритва для бороды</keyword>
-        <keyword>тример механічний</keyword>
-        <keyword>триммер механический</keyword>
-        <keyword>Електробритва VGR V-337 шейвер</keyword>
-        <keyword>Электробритва VGR V-337 шейвер</keyword>
-        <keywords>Електробритва VGR V-337, Электробритва VGR V-337, Електробритва VGR V-337 шейвер для вологого, Электробритва VGR V-337 шейвер для влажного, бритва для бороди, бритва для бороды, тример механічний, триммер механический, Електробритва VGR V-337 шейвер, Электробритва VGR V-337 шейвер</keywords>
-        <param name="Цвет корпуса">Золотистый</param>
-        <param name="Производитель">VGR</param>
-        <param name="Количество бритвенных головок">2</param>
-        <param name="Плавающие бритвенные головки">Да</param>
-        <param name="Тип питания">Аккумулятор, Сеть 220 В</param>
-        <param name="Тип электробритвы">роторная</param>
-        <param name="Возможность влажного бритья">Да</param>
-        <param name="Страна производитель">Китай</param>
-        <param name="Состояние">Новое</param>
-        <param name="Тип прибора">Машинка для стрижки бороды и усов</param>
-        <param name="Триммер для окантовки">Нет</param>
-      </offer>
       <offer id="480890" available="true">
         <name>Провідний професійний набір машинка для стрижки та шейвер VGR V-649, Чоловічий акумуляторний тример</name>
         <categoryId>28290204</categoryId>
@@ -7365,7 +7300,7 @@
         <picture>https://www.websklad.biz.ua/storage/47605/4tegsfdshdfsgsfetsads.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/47613/trgdfrgsdfggrsgdfedsda.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/47620/4tegfdhgrdsfgrsgra.jpg</picture>
-        <quantity_in_stock>4</quantity_in_stock>
+        <quantity_in_stock>3</quantity_in_stock>
         <description><![CDATA[<strong>Переваги:</strong>
 <ul>
 <li>Зручно тримати в руці;</li>
@@ -8635,7 +8570,7 @@
         <param name="Страна производитель">Германия</param>
         <param name="Материал лотка">металл</param>
       </offer>
-      <offer id="558101" available="true">
+      <offer id="558101" available="false">
         <name>Професійна машинка для стрижки волосся VGR V-001 з дисплеєм 9000 об/хв та 10 насадками (1,5-24 мм)</name>
         <categoryId>28290204</categoryId>
         <price>2800</price>
@@ -8651,7 +8586,7 @@
         <picture>https://www.websklad.biz.ua/storage/64471/trhghgdshsdfhrd.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/64481/orepakpvaypkvypky.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/64489/oeravavyrkeky.jpg</picture>
-        <quantity_in_stock>1</quantity_in_stock>
+        <quantity_in_stock>0</quantity_in_stock>
         <description><![CDATA[<p>Сучасний та високоефективний пристрій для стрижки та стайлінгу волосся, машинка<span>&nbsp;</span><strong>VGR V-001</strong><span>&nbsp;</span>є ідеальним поєднанням продуктивності, функціональності та зручності у використанні. Маючи передові технології та інноваційні характеристики, вона стане незамінним інструментом як для професіоналів перукарського та стилістичного мистецтва, так і для домашнього використання.</p>
 <p><strong>Переваги:</strong></p>
 <ol>
@@ -15434,7 +15369,7 @@
         <picture>https://www.websklad.biz.ua/storage/84491/rkvaipviapvifi.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/84498/rvapkvapivpiv.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/84504/rvapvipvipivf.jpg</picture>
-        <quantity_in_stock>3</quantity_in_stock>
+        <quantity_in_stock>2</quantity_in_stock>
         <description><![CDATA[<p>Електрична настільна піч Rainberg RB 2286B — це багатофункціональний пристрій 3 в 1, який поєднує кавоварку, піч і сковороду з гриль-ефектом в одному компактному приладі потужністю 3800 Вт. Така техніка стане незамінним помічником для тих, хто цінує швидкість і зручність на кухні, дозволяючи одночасно готувати гарячу каву і повноцінний сніданок без зайвих зусиль та додаткового посуду.</p>
 
 <h2>Топ переваг</h2>
@@ -22351,7 +22286,7 @@
         <param name="Тип миксера">Стационарный</param>
         <param name="Страна производитель">Китай</param>
       </offer>
-      <offer id="298843" available="true">
+      <offer id="298843" available="false">
         <name>Налобний ліхтар X-Balog BL-T09B-P90, потужний тактичний ліхтар на голову, водонепроникний</name>
         <categoryId>150410</categoryId>
         <price>540</price>
@@ -22367,7 +22302,7 @@
         <picture>https://www.websklad.biz.ua/storage/30300/euavfufv.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/30309/ufyvavfyv.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/30319/uyfvafavypyv.jpg</picture>
-        <quantity_in_stock>1</quantity_in_stock>
+        <quantity_in_stock>0</quantity_in_stock>
         <description><![CDATA[<p><strong>Налобний ліхтар X-Balog BL-T09B-P90</strong><span>&nbsp;</span>&ndash; це сучасне спорядження, яке неодмінно знадобиться на риболовлі, під час активного відпочинку, полювання, у поході. Мініатюрний аксесуар наділений стильним дизайном, високою деталізацією та широким функціоналом. Компактний пластмасовий корпус забезпечує яскраве світло, наділене роз'ємом для зарядки типу Micro USB, а також м'яким ремінцем, завдяки якому прилад надійно фіксується на голові. Крім того, ліхтарик має три режими роботи.</p>
 <p><strong>Особливості</strong>:</p>
 <ul>
@@ -25143,7 +25078,7 @@
         <picture>https://www.websklad.biz.ua/storage/76139/rvaypvyapfupy.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/76142/rkvaypyfpuyvfpyv.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/76145/kuvayprkyfpyfpryf.jpg</picture>
-        <quantity_in_stock>3</quantity_in_stock>
+        <quantity_in_stock>2</quantity_in_stock>
         <description><![CDATA[<p>Пилосос Domotec MS-4402 - це якісний та надійний помічник. У вашому будинку більше ніколи не буде брудно, оскільки цей пилосос має повітряний фільтр-збірник пилу і сміття, що миється, що так само дозволить економити вам не купуючи дорогих паперових мішків.</p>
 <p>У корпусі циклонного пилососа замість мішка-пилозбірника використовується контейнер.</p>
 <p>Пил і бруд відокремлюється від потоку повітря за допомогою створюваного всередині спеціального відсіку циклонного вихору, за рахунок відцентрової сили. Сміття в результаті потрапляє в призначений для нього знімний контейнер, а повітря проходить через моторний блок, фільтр і повертається в приміщення.</p>
@@ -26906,7 +26841,7 @@
         <param name="Страна производитель">Китай</param>
         <param name="Состояние">Новое</param>
       </offer>
-      <offer id="647581" available="true">
+      <offer id="647581" available="false">
         <name>Тостер DARIO DT1007 Beige</name>
         <categoryId>639</categoryId>
         <price>800</price>
@@ -26922,7 +26857,7 @@
         <picture>https://www.websklad.biz.ua/storage/79380/ivpvifpivpifpuif.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/79386/rkviipivpivpivfviavif.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/79395/pvipvifpvifpivpfi.jpg</picture>
-        <quantity_in_stock>1</quantity_in_stock>
+        <quantity_in_stock>0</quantity_in_stock>
         <description><![CDATA[<p>Розумний тостер Dario DT1007_beige поєднує у собі функціональність та зручність, створюючи ідеальні хрусткі тости за лічені хвилини. Завдяки різноманіттю режимів обсмажування та додатковим опціям розморожування і підігріву цей прилад стане незамінним помічником на кухні, забезпечуючи вам свіжі та апетитні тости в будь-який момент дня.</p>
 
 <h2>Основні сильні сторони</h2>
@@ -29036,7 +28971,7 @@
         <picture>https://www.websklad.biz.ua/storage/2540/k3cfayvukavfavyavyf.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/2549/e4cuyafvkucyfvayv.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/2564/49386558_images_12002063814.jpg</picture>
-        <quantity_in_stock>2</quantity_in_stock>
+        <quantity_in_stock>1</quantity_in_stock>
         <description><![CDATA[<p>Видалення волосся на тілі завдає чимало незручностей &ndash; від витраченого часу до побічних ефектів на кшталт вростання та подразнення. Дівчата пробують один спосіб за іншим, вибираючи менше із зол. На відміну від інших варіантів епілятор&nbsp;<strong>Yes Finishing Touch</strong>&nbsp;є однозначним благом. Користуючись цікавою новинкою, ви легко та швидко усунете рослинність на ногах та інших місцях, не відчувши болю. А нові волоски зростатимуть повільніше, тому наступна процедура відбудеться пізніше, ніж у звичайних обставинах.</p>
 <p>Для забезпечення комфорту та хороших результатів було передбачено особливу конструкцію лез епілятора<span>&nbsp;</span><strong>Yes Finishing Touch</strong>, що виключає пошкодження та допомагає збрити всі волоски до єдиного. За кілька хвилин ви позбавитеся зайвої рослинності на будь-якій ділянці тіла. Хіба це не чудово?</p>
 <p>Для епіляції придумано багато способів, але одні пов'язані з сильним болем, інші не підходять для чутливої шкіри, а треті не надто ефективні. У епілятора <span>&nbsp;</span><strong>Yes Finishing Touch</strong>&nbsp;немає жодного з перерахованих недоліків. У той же час він має переваги.</p>
@@ -30744,7 +30679,7 @@
         <picture>https://www.websklad.biz.ua/storage/27623/ufvyfauyvfv.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/27629/k3cvfyukcvavyf.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/27633/k3cyfvaukafvy.jpg</picture>
-        <quantity_in_stock>4</quantity_in_stock>
+        <quantity_in_stock>3</quantity_in_stock>
         <description><![CDATA[<p>Ліхтар для кемпінгу W-52-SMD+COB - це універсальний ручний ліхтарик з поворотним СОВ світлодіодом з білим і червоним світлом, плюс додатково на торці встановлений &nbsp;SMD діод.</p>
 <p>Акумулятор вбудований, заряджається від USB-порту. Дуже зручний спосіб заряджання, так як ліхтар можна зарядити від портативного зарядного пристрою повербанка, від зарядного USB в автомобілі, від ноутбука і т.д.</p>
 <p>Світлодіод має безліч регулювань нахилу і кілька режимів роботи: COB білий 100%, COB білий 50%, SMD 100%, COB червоний (на затиск) 100%, стробоскоп.</p>
@@ -31338,7 +31273,7 @@
         <picture>https://www.websklad.biz.ua/storage/30363/kcfayvfukafvy.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/30369/kfyavkavfyav.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/30376/ekavypkafyv.jpg</picture>
-        <quantity_in_stock>3</quantity_in_stock>
+        <quantity_in_stock>2</quantity_in_stock>
         <description><![CDATA[<p>Машинка для стрижки волосся&nbsp;<strong>VGR-082</strong>&nbsp;є незамінним інструментом у роботі майстрів моделювання стрижок. Вона призначена для професійного використання в перукарнях, салонах краси, барбершопах та дозволена до застосування в домашніх умовах. Машинка для стрижки волосся</p>
 <p><strong>VGR-082&nbsp;</strong> відрізняється міцним корпусом, стійким до впливу вібрації, низьким рівнем шуму, стильним дизайном, плавним ходом гострих лез, зручністю та тривалим терміном експлуатації.</p>
 <p><strong>Характеристики:</strong></p>
@@ -32856,7 +32791,7 @@
         <param name="Состояние">Новое</param>
         <param name="Крепление">Ремешок</param>
       </offer>
-      <offer id="484475" available="true">
+      <offer id="484475" available="false">
         <name>Ліхтар акумуляторний налобний SY-8087-PM10-TG, Ліхтарик налобний потужний, Налобний прожектор</name>
         <categoryId>150410</categoryId>
         <price>480</price>
@@ -32872,7 +32807,7 @@
         <picture>https://www.websklad.biz.ua/storage/50770/e4ukpvkvyapyvvay.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/50780/e4uypvakyvfavavy.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/50791/5nukvparkpvaypvy.jpg</picture>
-        <quantity_in_stock>1</quantity_in_stock>
+        <quantity_in_stock>0</quantity_in_stock>
         <description><![CDATA[<p>Налобний ліхтар NIGHT VISION FLUORESCENCE SY-8087-PM10-TG - це потужний і функціональний ліхтар, що ідеально підходить для використання in різних ситуаціях, таких як:</p>
 <p>Туризм і кемпінг: забезпечує яскраве світло для нічних походів, встановлення намету and приготування їжі.</p>
 <p>Риболовля: дає змогу рибалити в темний час доби.</p>
@@ -34143,7 +34078,7 @@
         <picture>https://www.websklad.biz.ua/storage/80603/ravivpuk.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/80607/rvavaipvifpvifpi.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/80611/eavrvaiiavarviavi.jpg</picture>
-        <quantity_in_stock>4</quantity_in_stock>
+        <quantity_in_stock>3</quantity_in_stock>
         <description><![CDATA[<p><strong>Блендер ручний 5в1 R.314B</strong><span>&nbsp;</span>стане незамінним помічником на кухні. З його допомогою ви зможете легко та швидко:</p>
 <ul>
 <li>Подрібнювати різні продукти: овочі, фрукти, горіхи, зелень, м'ясо та багато іншого.</li>
@@ -35375,7 +35310,7 @@
         <param name="Тип лампы">Светодиодная</param>
         <param name="Производитель">Без бренда</param>
       </offer>
-      <offer id="563851" available="true">
+      <offer id="563851" available="false">
         <name>Стайлер для волосся 5 в 1 + Кейс чохол багатофункціональний для всіх типів волосся у зручній валізці</name>
         <categoryId>617</categoryId>
         <price>750</price>
@@ -35391,7 +35326,7 @@
         <picture>https://www.websklad.biz.ua/storage/66796/ecuapyvpkpyvpvy.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/66799/euaivpuivfppkifr.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/66805/rnpekmpuifvpkf.jpg</picture>
-        <quantity_in_stock>1</quantity_in_stock>
+        <quantity_in_stock>0</quantity_in_stock>
         <description><![CDATA[<p>Стайлер оснащений зручною ручкою та простий у використанні. Завдяки універсальності цього набору, ви зможете створювати безліч зачісок - від гладких пасм до об'ємних локонів - у домашніх умовах, як у професійному салоні.</p>
 <p><strong>Характеристики:</strong></p>
 <ul>
@@ -35690,7 +35625,7 @@
         <picture>https://www.websklad.biz.ua/storage/79682/pkivfpuipifpi.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/79704/puivpivfppi.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/79711/kpvipivaiaivf.jpg</picture>
-        <quantity_in_stock>3</quantity_in_stock>
+        <quantity_in_stock>2</quantity_in_stock>
         <description><![CDATA[<p>Вертикальний контейнерний циклонний пилосос GOLDBERG GB-9904 з потужністю 5200 Вт призначений для ефективного сухого прибирання в домашніх умовах. Модель оснащена контейнером для пилу об'ємом 0.5 літра, має низький рівень шуму 40 дБ і відрізняється легкою вагою 1.5 кг. Ергономічна ручка з кнопкою увімкнення, модульна конструкція з подовжувальною металевою трубкою та різноманітні насадки забезпечують зручність і універсальність використання.</p>
 
 <h2>Головні переваги моделі</h2>
@@ -36406,7 +36341,7 @@
         <param name="Країна виробник">Китай</param>
         <param name="Стан">Новий</param>
       </offer>
-      <offer id="763019" available="true">
+      <offer id="763019" available="false">
         <name>Мультипіч Magio MG-413 1400Вт 5.3л</name>
         <categoryId>64306</categoryId>
         <price>3740</price>
@@ -36421,7 +36356,7 @@
         <picture>https://www.websklad.biz.ua/storage/104450/puivfpuivfpauifpuifiu.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/104454/pkvifpuvifpipipikfp.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/104457/pvaipuvifuipuifif.jpg</picture>
-        <quantity_in_stock>1</quantity_in_stock>
+        <quantity_in_stock>0</quantity_in_stock>
         <description><![CDATA[<p>Мультипіч Magio MG-413 потужністю 1400 Вт і об'ємом чаші 5,3 літра є універсальним рішенням для домашніх кулінарних задач. Вона оснащена безліччю зручних функцій, які дозволять легко і швидко готувати різноманітні страви з мінімальними зусиллями. Сенсорне управління і широкий діапазон температур від 65 до 200 °C забезпечують точність і комфорт при експлуатації.</p>
 
 <h2>Що робить цей товар хорошим вибором</h2>
@@ -36577,7 +36512,7 @@
         <picture>https://www.websklad.biz.ua/storage/2105/uaivakuifaviv.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/2110/e4cuaivkcivfaivf.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/2115/ecuiavauaivf.jpg</picture>
-        <quantity_in_stock>4</quantity_in_stock>
+        <quantity_in_stock>3</quantity_in_stock>
         <description><![CDATA[<p>За допомогою міні швейної машини Ви без проблем зможете акуратно заштопати будь-яку річ і навіть що-небудь пошити. Перевагою міні швейної машинки є саме її розмір. Швейна машина на вигляд більше схожа на дитячу швейну машинку, але, проте, вона максимально функціональна і, до того ж, дуже легка, займає вона мінімум місця.</p>
 Ви навіть зможете взяти її з собою в подорож, оскільки живиться вона як від мережі, так і від звичайних батарейок. У комплект до швейної машини входить повноцінна педаль, а також запасні голки і котушки.</p>
 <p>Користуватися міні швейною машинкою навіть простіше, ніж повноцінною великою. Ви, без особливих зусиль зможете перевернути і поставити її зручніше, щоб точно контролювати процесшиття, що протікає. Міні швейна машинка стане відмінним подарунком, особливо для людей, чиєхоббі шиття, а також для швачки-початківця.</p>
@@ -36746,7 +36681,7 @@
         <picture>https://www.websklad.biz.ua/storage/8633/43rwqadsgt4rwesadfewd.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/8641/rwefasdbrt4weasdffew.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/8650/wefsadgrt4ewrsadffew.jpg</picture>
-        <quantity_in_stock>5</quantity_in_stock>
+        <quantity_in_stock>4</quantity_in_stock>
         <description><![CDATA[<p>Багатофункціональний тренажер для віджимань Push Up JT-006 — це універсальне спортивне обладнання, призначене для комплексного розвитку верхньої частини тіла. Завдяки унікальній кольоровій розмітці, ви зможете сфокусуватися на тренуванні конкретних груп м’язів, таких як груди, плечі, спина та трицепси, що забезпечує максимальну ефективність занять. Пристрій дозволяє змінювати положення і кут упору, що дає можливість варіювати навантаження і оптимально опрацьовувати необхідні м’язи.</p>
 
 <h2>Сильні сторони пристрою</h2>
@@ -37767,7 +37702,7 @@
         <param name="Тип питания">аккумуляторный</param>
         <param name="Тип устройства">Велосипедный передний</param>
       </offer>
-      <offer id="604776" available="true">
+      <offer id="604776" available="false">
         <name>Електрочайник від 220В компактний RAF R-7887 із двома чашками в комплекті 1000Вт</name>
         <categoryId>640</categoryId>
         <price>540</price>
@@ -37783,7 +37718,7 @@
         <picture>https://www.websklad.biz.ua/storage/80336/oervayravypyfk.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/80343/ervaykppkyfy.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/80348/oervyrkvp.jpg</picture>
-        <quantity_in_stock>1</quantity_in_stock>
+        <quantity_in_stock>0</quantity_in_stock>
         <description><![CDATA[<p>Електрочайник RAF R-7887 - це сучасний електричний чайник, що поєднує стильний дизайн і доступну вартість.</p>
 <p>Модель швидко та безпечно закип'ятить воду для приготування різноманітних гарячих напоїв.</p>
 <p>Електрочайник з ергономічною ручкою завжди знайде своє місце як на домашній кухні, так і в офісі. Крім того, дана модель чайника, завдяки компактності, зможе використовуватися на дачі або поїздці, його зручно брати з собою.</p>
@@ -38928,7 +38863,7 @@
         <param name="Ширина">40</param>
         <param name="Производитель">Без бренда</param>
       </offer>
-      <offer id="563207" available="true">
+      <offer id="563207" available="false">
         <name>Лампа зволожувач повітря Docsal Flame 3 в 1 з соляним камінням, Портативний зволожувач лампа чорна</name>
         <categoryId>625</categoryId>
         <price>540</price>
@@ -38944,7 +38879,7 @@
         <picture>https://www.websklad.biz.ua/storage/70712/ecuypvpyfpeuy.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/70720/rvairairkei.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/70735/ruknvaivrarkikpv.jpg</picture>
-        <quantity_in_stock>2</quantity_in_stock>
+        <quantity_in_stock>0</quantity_in_stock>
         <description><![CDATA[<p>Лампа зволожувач повітря Docsal Flame 3в1 - це дивовижний пристрій, який перетворить ваш будинок, забезпечуючи комфорт, розслаблення та покращення якості повітря в одному компактному виконанні.&nbsp; в інтер'єрі, але й виконує кілька важливих функцій. По-перше, вона є зволожувачем повітря з ультразвуковою технологією, що дозволяє зволожувати та очищати повітря у приміщенні. Це особливо корисно в сухих кліматичних умовах або в холодну пору року, коли опалювальні системи можуть сушити повітря.</p>
 <p>По-друге, лампа працює як аромадіфузор. Ви можете додати до неї свої улюблені ефірні олії, щоб створити приємний аромат та покращити атмосферу в приміщенні. Така функція особливо актуальна для створення розслаблюючої або освіжаючої обстановки у вашому будинку. Крім того, лампа оснащена LED підсвічуванням з можливістю регулювання яскравості. Вона може служити вам як нічник, додаткове освітлення на робочому столі або надати затишному освітленню в спальні.</p>
 <p><strong>Переваги:</strong></p>
@@ -38990,77 +38925,6 @@
         <param name="Тип увлажнителя">Ультразвуковой</param>
         <param name="Тип управления">Сенсорное</param>
         <param name="Производитель">Без бренда</param>
-      </offer>
-      <offer id="581087" available="false">
-        <name>Кухонний комбайн Domotec MS-6676B 5в1 10л 1400Вт міксер/м&apos;ясорубка, стаціонарний планетарний тістоміс</name>
-        <categoryId>612</categoryId>
-        <price>4840</price>
-        <currencyId>UAH</currencyId>
-        <vendorCode>ws41673</vendorCode>
-        <picture>https://www.websklad.biz.ua/storage/73422/rkparkpyapuvpvy.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/73429/euypyvchpuyv.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/73432/rkvaipyvapmyvfavy.jpg</picture>
-        <quantity_in_stock>0</quantity_in_stock>
-        <description><![CDATA[<p>Комбайн 5 в 1 Domotec 6676B &ndash; це універсальний побутовий прилад, який легко справляється з різними завданнями від приготування коктейлів до замісу тіста. Він має сучасний дизайн, легко розбирається та невибагливий у догляді. Цей прилад поєднує функції тістомісу, м'ясорубки і блендера.</p>
-<p><strong>Переваги:</strong></p>
-<ul>
-<li>Багатофункціональність: 7 насадок для різних завдань.</li>
-<li>Потужність: 1400 Вт для швидкої та ефективної роботи.</li>
-<li>6 швидкостей: можливість регулювання інтенсивності.</li>
-<li>Імпульсний режим: делікатне подрібнення.</li>
-<li>Функція Реверс: зручне вилучення продуктів.</li>
-<li>Захист від перевантаження: підвищення безпеки.</li>
-<li>Нековзні ніжки: забезпечують стійкість на поверхні.</li>
-</ul>
-<p><strong>Характеристики:</strong></p>
-<ul>
-<li>Тип: багатофункціональний комбайн</li>
-<li>Потужність: 1400 Вт</li>
-<li>Харчування: 220-240В, 50/60Гц</li>
-<li>Корпус: метал та пластик</li>
-<li>Чаша: металева</li>
-<li>Матеріал чаші блендера: скло</li>
-<li>Особливості: нековзні ніжки, функція "Реверс", імпульсний режим</li>
-<li>Кількість швидкостей: 6</li>
-<li>Кількість насадок: 7</li>
-<li>Об'єм чаші: 10 л</li>
-<li>Розміри: 52 x 37 x 31 см</li>
-<li>Вага: 7.5 кг</li>
-<li>Колір: Чорний</li>
-</ul>
-<p><strong>Комплектація:</strong></p>
-<ul>
-<li>Базовий блок із потужним мотором</li>
-<li>Чаша з нержавіючої сталі об'ємом 10 л</li>
-<li>Набір універсальних ножів для подрібнення та нарізки</li>
-<li>Терка для великої та дрібної нарізки</li>
-<li>Насадка для замісу тесту</li>
-<li>Віночок для збивання</li>
-<li>Соковитискач для цитрусових</li>
-<li>Лопатка для перемішування</li>
-</ul>]]></description>
-        <keyword>Кухонний комбайн Domotec</keyword>
-        <keyword>Кухонный комбайн Domotec</keyword>
-        <keyword>Кухонний комбайн Domotec MS-6676B 5в1 10л 1400Вт</keyword>
-        <keyword>Кухонный комбайн Domotec MS-6676B 5в1 10л 1400Вт</keyword>
-        <keyword>стаціонарний планетарний тістоміс</keyword>
-        <keyword>стационарный планетарный тестомис</keyword>
-        <keyword>Кухонний комбайн Domotec MS-6676B</keyword>
-        <keyword>Кухонный комбайн Domotec MS-6676B</keyword>
-        <keyword>Кухонний комбайн Domotec MS-6676B 5в1</keyword>
-        <keyword>Кухонный комбайн Domotec MS-6676B 5в1</keyword>
-        <keywords>Кухонний комбайн Domotec, Кухонный комбайн Domotec, Кухонний комбайн Domotec MS-6676B 5в1 10л 1400Вт, Кухонный комбайн Domotec MS-6676B 5в1 10л 1400Вт, стаціонарний планетарний тістоміс, стационарный планетарный тестомис, Кухонний комбайн Domotec MS-6676B, Кухонный комбайн Domotec MS-6676B, Кухонний комбайн Domotec MS-6676B 5в1, Кухонный комбайн Domotec MS-6676B 5в1</keywords>
-        <param name="Производитель">Domotec</param>
-        <param name="Цвет корпуса">Черный</param>
-        <param name="Потребляемая мощность">1400</param>
-        <param name="Количество насадок">4</param>
-        <param name="Количество скоростей">6</param>
-        <param name="Материал корпуса">Пластик</param>
-        <param name="Питание">Сеть 220В</param>
-        <param name="Режим Турбо">Нет</param>
-        <param name="Состояние">Новое</param>
-        <param name="Тип миксера">Стационарный</param>
-        <param name="Страна производитель">Китай</param>
       </offer>
       <offer id="783741" available="true">
         <name>Автомийка акумуляторна високого тиску 3.2 BX-3219 мийка акумуляторна 24В 550Вт</name>

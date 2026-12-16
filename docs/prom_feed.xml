@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<yml_catalog date="2026-12-14 22:11">
+<yml_catalog date="2026-12-16 00:58">
   <shop>
     <name>Top Sale Ukraine</name>
     <company>Top Sale Ukraine</company>
@@ -313,7 +313,7 @@
         <param name="Тип прибора">Гигиенический триммер</param>
         <param name="Триммер для окантовки">Нет</param>
       </offer>
-      <offer id="8760" available="true">
+      <offer id="8760" available="false">
         <name>Машинка для стрижки DOMOTEC MS-3304, домашня машинка для стрижки волосся, підстригальна машинка</name>
         <categoryId>28290204</categoryId>
         <price>360</price>
@@ -329,7 +329,7 @@
         <picture>https://www.websklad.biz.ua/storage/4990/3cvaauavfiaiv.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/4995/kuavuaauivfavi.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/5003/kuaivvapipavi.jpg</picture>
-        <quantity_in_stock>1</quantity_in_stock>
+        <quantity_in_stock>0</quantity_in_stock>
         <description><![CDATA[<p>Машинка для стрижки Domotec MS-3304 – це практичний і функціональний пристрій для домашнього використання, що дозволяє легко і швидко створювати акуратні зачіски без необхідності відвідування салонів. Завдяки надійним лезам із нержавної сталі та кільком насадкам ви зможете самостійно підібрати оптимальну довжину волосся та підтримувати стильний вигляд щодня.</p>
 
 <h2>Що робить цю модель особливою</h2>
@@ -594,7 +594,7 @@
         <picture>https://www.websklad.biz.ua/storage/6480/htefdgrtfdsfgrfdsfds.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/6485/ergfdbgrfesdgsdsfd.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/6490/twefgefsdaesdasd.jpg</picture>
-        <quantity_in_stock>4</quantity_in_stock>
+        <quantity_in_stock>3</quantity_in_stock>
         <description><![CDATA[<p>Машинка для стрижки волосся &ndash; річ незамінна для перукарень та салонів краси. Але технології йдуть вперед і тепер машинка для стрижки волосся доступна кожному, і дозволяє заощадити на стрижці!</p>
 <p>Набір для стрижки Gemei GM-6042 допоможе Вам забути про відвідування дорогих салонів та перукарень. Тепер будь-яку стильну зачіску ви створите буквально за лічені хвилини.</p>
 <p>Професійні машинки для стрижки волосся Gemei дозволяють в домашніх умовах зробити модну зачіску і підтримувати її без послуг перукаря. Встановіть потрібну довжину стрижки за допомогою регулятора та увімкніть машинку одним легким рухом. Міняти довжину стрижки максимально просто, як і доглядати машинку. Тример GEMEI GM-6042 дозволяє зробити стрижку різної довжини. Крім того, в комплекті йде спеціальна олія для змащування ножів машинки, а також щіточка для чищення Машинка для стрижки волосся Gemei GM-6042 має низький рівень шуму і вібрації, завдяки чому Ви не зазнаєте ніякого дискомфорту під час роботи з триммером.</p>
@@ -1795,7 +1795,7 @@
         <picture>https://www.websklad.biz.ua/storage/27014/ucjfyvakcjfyv.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/27017/ucfyvakcjuf.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/27020/ujcfyvauvvyschyaf.jpg</picture>
-        <quantity_in_stock>2</quantity_in_stock>
+        <quantity_in_stock>1</quantity_in_stock>
         <description><![CDATA[<p><b>Ліхтар налобний BL-W689/G28-LM+COB</b><span>&nbsp;- легкий, компактний, практичний і зручний прилад, який призначений для спорту, риболовлі, кемпінгу, для велосипедних поїздок у темне час. Це також чудовий варіант для ремонтних робіт.</span></p>
 <p></p>
 <p>Ця модель оснащена одним світлодіодом, який служить багато років без заміни. Діод витрачає мало енергії, тому акумулятор працює довгий час без підзарядки. Ліхтарик може світити кількома кольорами: білим. Попереду розташований <b>&nbsp;COB-світлодіод</b>, який використовується для близького світіння і має яскраве розсіяне світло. Він може висвітлити приміщення 20-30 квадратних метрів. Кут освітлення складає 230 градусів.</p>
@@ -4271,7 +4271,7 @@
         <picture>https://www.websklad.biz.ua/storage/31010/ipkfiaauifv.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/31017/uaifvpaivf.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/31023/k3jcfivaukcavi.jpg</picture>
-        <quantity_in_stock>2</quantity_in_stock>
+        <quantity_in_stock>1</quantity_in_stock>
         <description><![CDATA[<p>Мультімолка MG-193 створена для тих, хто цінує свіжі та натуральні інгредієнти в повсякденному приготуванні. Цей компактний кухонний гаджет дозволить вам швидко та ефективно подрібнювати каву, спеції, какао та інші продукти, зберігаючи їх насичений смак і аромат. Завдяки високим технічним параметрам і продуманому дизайну, мультімолка стане незамінним аксесуаром на вашій кухні, що полегшить приготування вишуканих страв і напоїв.</p>
 
 <h2>Чому користувачі обирають цю модель</h2>
@@ -4399,7 +4399,7 @@
         <picture>https://www.websklad.biz.ua/storage/31374/e4cukyavypeuayyfv.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/31381/4ekuyavypkeapfvy.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/31389/euyavfukauvyfmayv.jpg</picture>
-        <quantity_in_stock>2</quantity_in_stock>
+        <quantity_in_stock>1</quantity_in_stock>
         <description><![CDATA[<p>У верхній частині корпусу розташовані два індикатори, які повідомлять про підключення пристрою з електромережі, а також про досягнення оптимального нагріву для приготування. На ручці електроприладу передбачений спеціальний затиск, за допомогою якого ви гарантовано рівномірно просмажите сендвіч, оскільки він щільно прилягатиме до обох нагрітих зон. Пластини мають рифлену форму, що в тандемі з антипригарним покриттям забезпечує випаровування соків, які стікають у спеціальні канавки і не прилипають до їжі, завдяки чому вона виходить соковитою, але не жирною. Прилад має потужність 2200 Ватт, два індикатори роботи, автоматичний термостат, що забезпечує постійну підтримку температури та захист від перегріву. Має 4 види насадок (знімних форм): "Вафлі гофре" - приготування ароматних брюссельських вафель, які стануть чудовим десертом, або замінять на сніданок звичні оладки. "Сендвічі" ― використовуючи тостерний хліб прямокутної форми, ви приготуєте справжні англійські сендвічі зі всілякими начинками. Під час приготування вони поділяються на гарні трикутні шматочки. "Гриль" - універсальна насадка. Її ребриста поверхня створює апетитний малюнок у вигляді смуг. Підрум'янити сосиски, шматочки хліба, лаваш і навіть приготувати яєчню – ті небагато речей, які може справжній гриль. "Горішниця" - дозволить насолодитися десертом родом із дитинства. Приготування печива "горішки" не триватиме багато часу.</p>
 <p><strong>Характеристики</strong>: Мультимейкер Rainberg RB-5408 4в1 вафельниця, бутербродниця, горішниця, гриль 2200 Вт</p>
 <ul>
@@ -7047,7 +7047,7 @@
         <param name="Особенности">FM-приемник, Зарядка плеера/смартфона</param>
         <param name="Материал корпуса">Пластик</param>
       </offer>
-      <offer id="462611" available="true">
+      <offer id="462611" available="false">
         <name>Портативна Bluetooth колонка TG658 8W з RGB підсвічуванням бездротова портативна потужна. Колір: фіолетовий</name>
         <categoryId>6371101</categoryId>
         <price>540</price>
@@ -7063,7 +7063,7 @@
         <picture>https://www.websklad.biz.ua/storage/46539/t4efdsgrsrfdsfds.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/46547/4tegstgtsgf.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/46556/testssgtgrfr.jpg</picture>
-        <quantity_in_stock>1</quantity_in_stock>
+        <quantity_in_stock>0</quantity_in_stock>
         <description><![CDATA[<p>T&amp;G TG-658 Bluetooth Speaker - це компактна колонка, яка ідеально підходить для будь-якого випадку. Влаштовуєте ви вечірку вдома, відпочиваєте біля басейну або вирушаєте в похід на природу, TG-658 забезпечить вам якісний звук і тривалий час автономної роботи.</p>
 <p>TG-658 оснащена чипом декодування звуку Bluetooth 5.3, який забезпечує стабільне і надійне з'єднання з вашим смартфоном, планшетом або ноутбуком. Колонка також оснащена вбудованим мікрофоном, тому ви можете використовувати її для дзвінків у режимі гучного зв'язку.</p>
 <p>TG-658 оснащена динаміком потужністю 8 Вт, який забезпечує насичений і повний звук. У колонку також вбудований підсилювач басів, тому ви зможете насолоджуватися улюбленою музикою з чистими басами.</p>
@@ -7458,7 +7458,7 @@
         <picture>https://www.websklad.biz.ua/storage/43409/3rwfaedseasds.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/43419/3rqwfasdgesdgfdsa.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/43427/efddsefsdvdsa.jpg</picture>
-        <quantity_in_stock>3</quantity_in_stock>
+        <quantity_in_stock>2</quantity_in_stock>
         <description><![CDATA[<p><strong>Професійна бездротова машинка для стрижки волосся та бороди VGR V-256</strong><span>&nbsp;</span>це одна з найкращих моделей професійних машинок для стрижки від VGR.</p>
 <p>Дуже хочу озвучити, що таке бренд VGR. VGR це завод у Китаї, які спеціалізується конкретно на виробництві товарів для стрижки та укладання волосся і славиться якістю своєї продукції. Дуже важливо, що на виробництві ефективно перевіряють якість готової продукції, в результаті чого клієнт отримує високоякісний продукт, а ми вже отримали величезну кількість вдячних клієнтів.</p>
 <p><strong>Переваги:</strong></p>
@@ -15577,7 +15577,7 @@
         <picture>https://www.websklad.biz.ua/storage/78839/rkvpfpyvfpyyp.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/78842/apkyvpyvfpyy.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/78849/ertyiravyavyva.jpg</picture>
-        <quantity_in_stock>2</quantity_in_stock>
+        <quantity_in_stock>1</quantity_in_stock>
         <description><![CDATA[<p><strong>VGR V-496</strong><span>&nbsp;</span>&ndash; це універсальний стайлер, який поєднує функції фена, щітки та плойки, забезпечуючи ідеальне укладання волосся. З потужністю 1000 Вт та керамічним покриттям, пристрій дозволяє швидко сушити волосся, не пошкоджуючи його, та забезпечує комфортне використання для створення різних зачісок.</p>
 <p><strong>Переваги VGR V-496:</strong></p>
 <ul>
@@ -15886,7 +15886,7 @@
         <picture>https://www.websklad.biz.ua/storage/83093/rekvaypkyvpyf.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/83099/revaypkypyvvy.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/83108/rkuvpkvypyfyuv.jpg</picture>
-        <quantity_in_stock>3</quantity_in_stock>
+        <quantity_in_stock>2</quantity_in_stock>
         <description><![CDATA[<p>Шукаєте компактну бездротову колонку, що здатна забезпечити якісний звук, тривалу автономність та практичність у повсякденному використанні? Представляємо Bluetooth-колонку з сучасною версією Bluetooth 5.3, яка стане незамінним супутником для любителів музики, подорожей і активного відпочинку. Завдяки широкому функціоналу, водонепроникному корпусу за стандартом IPX7 та можливості швидкої відповіді на дзвінки ви отримаєте комфортний користувацький досвід в будь-яких умовах.</p>
 
 <h2>Ключові переваги</h2>
@@ -16414,7 +16414,7 @@
         <picture>https://www.websklad.biz.ua/storage/87182/rkuvpivpaivaiv.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/87186/rkvpivpivfiv.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/87191/rvpvipvip.jpg</picture>
-        <quantity_in_stock>2</quantity_in_stock>
+        <quantity_in_stock>1</quantity_in_stock>
         <description><![CDATA[<p>Фритюрниця Rainberg RB-2242 ідеально підходить для сімей, які люблять смажену їжу, але хочуть скоротити кількість жирів та калорій. Ця модель робить ідеальні хрусткі креветки, неймовірно смачний стейк та чіпси здоровішою їжею.</p>
 <p>Фритюрниця Rainberg RB-2242 використовує гаряче повітря для приготування їжі.<br />Ви можете насолоджуватися приготуванням їжі без олії або додати кілька крапель для створення хрусткої скоринки.</p>
 <p>Використання меншої кількості олії означає, що ви вживаєте більш здорову їжу, яка містить до 80% менше жиру, ніж їжа, приготовлена у традиційній фритюрниці.</p>
@@ -16538,7 +16538,7 @@
         <param name="Состояние">Новое</param>
         <param name="Тип управления">Механическое</param>
       </offer>
-      <offer id="662333" available="true">
+      <offer id="662333" available="false">
         <name>Аерофрітюрниця для дому з таймером Rainberg RB-2242 на 7.5л безмасляна фритюрниця 3800Вт Green</name>
         <categoryId>64306</categoryId>
         <price>1960</price>
@@ -16554,7 +16554,7 @@
         <picture>https://www.websklad.biz.ua/storage/80405/revaapvaipivfi.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/80414/kuivpvipivfpi.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/80424/kpivpivfivffii.jpg</picture>
-        <quantity_in_stock>1</quantity_in_stock>
+        <quantity_in_stock>0</quantity_in_stock>
         <description><![CDATA[<p>Фритюрниця Rainberg RB-2242 ідеально підходить для сімей, які люблять смажену їжу, але хочуть скоротити кількість жирів та калорій. Ця модель робить ідеальні хрусткі креветки, неймовірно смачний стейк та чіпси здоровішою їжею.</p>
 <p>Фритюрниця Rainberg RB-2242 використовує гаряче повітря для приготування їжі.<br />Ви можете насолоджуватися приготуванням їжі без олії або додати кілька крапель для створення хрусткої скоринки.</p>
 <p>Використання меншої кількості олії означає, що ви вживаєте більш здорову їжу, яка містить до 80% менше жиру, ніж їжа, приготовлена ​​у традиційній фритюрниці.</p>
@@ -16695,7 +16695,7 @@
         <picture>https://www.websklad.biz.ua/storage/81561/kpvifpvififaui.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/81562/rkvapvifpviffivi.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/81563/rkvpvipfi.jpg</picture>
-        <quantity_in_stock>3</quantity_in_stock>
+        <quantity_in_stock>2</quantity_in_stock>
         <description><![CDATA[<p>Сучасний та високоефективний пристрій для стрижки та стайлінгу волосся, машинка<span>&nbsp;</span><strong>VGR V-001</strong><span>&nbsp;</span>є ідеальним поєднанням продуктивності, функціональності та зручності у використанні. Маючи передові технології та інноваційні характеристики, вона стане незамінним інструментом як для професіоналів перукарського та стилістичного мистецтва, так і для домашнього використання.</p>
 <p><strong>Переваги:</strong></p>
 <ol>
@@ -22887,7 +22887,7 @@
         <picture>https://www.websklad.biz.ua/storage/25824/ewdsae2qwdas.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/25826/eqwdarewdas.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/25828/eqwdase2qas.jpg</picture>
-        <quantity_in_stock>3</quantity_in_stock>
+        <quantity_in_stock>2</quantity_in_stock>
         <description><![CDATA[<p>Фритюрниця для домашнього використання від виробника техніки для кухні RAINBERG призначена для смаження у фритюрі картоплі фрі, крокетів, курячих ніжок, крилець, чіпсів, нагетсів та багатьох інших делікатесів. Красиві золоті хрусткий картопля. Завдяки фритюрниці ви можете готувати їхні будинки і будете набагато смачнішими та дешевшими, ніж ті, які купуються в магазині.</p>
 <p>Якщо ваша сім'я любить глибоко смажену їжу, ця фритюрниця ідеально підходить для вас. Не залишайте олію у фритюрниці.</p>
 <p><strong>Переваги:</strong></p>
@@ -22964,7 +22964,7 @@
         <picture>https://www.websklad.biz.ua/storage/23952/ucfviakuivai.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/23963/3cukifvaeuviaf.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/23967/kcakucfyvav-1.jpg</picture>
-        <quantity_in_stock>2</quantity_in_stock>
+        <quantity_in_stock>1</quantity_in_stock>
         <description><![CDATA[<p>М'ясорубка Rainberg RB-673 3000 Вт - це ваш надійний напарник та помічник на кухні. Якісна та доступна за своєю вартістю модель електричної м'ясорубки від китайської фірми Rainberg призначена для приготування домашнього фаршу з м'яса різних видів, овочів, риби, а також грибів, терками та шатківницею</p>
 <p>Модель комплектується набором корисних аксесуарів: змінні металеві сіточки для фаршу різного діаметру: 3, 5, 7 мм, дозволять готувати смачний та соковитий домашній фарш різного ступеня консистенції. Стильний корпус з елементами з нержавіючого металу та міцного пластику надають зовнішньому вигляду сучасності та елегантності.</p>
 <p>М'ясорубка Rainberg RB 673 оснащується функцією зворотного ходу шнека. Це дозволить витягувати м'ясні залишки, що ущільнилися, в шнековій камері, а також витягти намотані жили, хрящі і дрібні кісточки. Товар поставляється у заводській картонній коробці.</p>
@@ -23700,7 +23700,7 @@
         <picture>https://www.websklad.biz.ua/storage/24827/r3wasfdaetrfasdds.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/25352/r3qwasdfesdads.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/25361/3ewasdfarefsdaasd.jpg</picture>
-        <quantity_in_stock>2</quantity_in_stock>
+        <quantity_in_stock>3</quantity_in_stock>
         <description><![CDATA[<p>Кухонний тістоміс Rainberg RB-8083 виконаний із міцних матеріалів, верх ― міцний пластик, чаша для замісу тіста виконана з нержавіючої сталі. Дизайн дуже сучасний, який без проблем впишеться до будь-якої кухні.</p>
 <p>Тестоміс планетарний міксер має чашу 4 літри. З таким обсягом Ви зможете без зайвих зусиль змішати інгредієнти для торта, печива або соусу і радувати свою сім'ю найсмачнішою, домашньою випічкою.</p>
 <p><strong>Особливості:</strong></p>
@@ -24750,7 +24750,7 @@
         <param name="Материал">Пластик</param>
         <param name="Состояние">Новое</param>
       </offer>
-      <offer id="424286" available="true">
+      <offer id="424286" available="false">
         <name>Годинник наручний чоловічий SKMEI 1851AG, годинник наручний електронний тактичний, протиударний годинник</name>
         <categoryId>151105</categoryId>
         <price>600</price>
@@ -24766,7 +24766,7 @@
         <picture>https://www.websklad.biz.ua/storage/41622/nkpvavayrrpvaypav.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/41626/n4kvpryarrvykv.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/41632/n4ukpvayrrerkey.jpg</picture>
-        <quantity_in_stock>1</quantity_in_stock>
+        <quantity_in_stock>0</quantity_in_stock>
         <description><![CDATA[<p>Годинник <strong>SKMEI 1851AG</strong> — це сучасна цифрова модель у мілітарі-стилі, яка вирізняється брутальним дизайном і зручною прямокутною формою корпусу. Темна металева рамка контрастує з зеленим ремінцем, створюючи стильний вигляд, що пасує як для активного способу життя, так і для повсякденного носіння. Завдяки яскравому LED-підсвічуванню дисплей залишається читабельним навіть у темряві.</p>
 
 <p>Цей годинник поєднує в собі надійність і практичність — він обладнаний усіма базовими функціями: секундомір, будильник із функцією повтору (SNZ), автоматичний календар, 12/24-годинний формат часу, індикація дня тижня та дати. Водозахист до 5 ATM дозволяє використовувати SKMEI 1851AG під час тренувань, прогулянок під дощем або миття рук.</p>
@@ -25372,7 +25372,7 @@
         <picture>https://www.websklad.biz.ua/storage/43165/ekapecukavyuavyfayvf.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/43173/euypapayvkuauvy.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/43188/4eupykeupyv.jpg</picture>
-        <quantity_in_stock>2</quantity_in_stock>
+        <quantity_in_stock>1</quantity_in_stock>
         <description><![CDATA[<p><strong>Характеристики:</strong></p>
 <ul>
 <li>Виробник:<strong><span>&nbsp;</span>VGR</strong>;</li>
@@ -25862,7 +25862,7 @@
         <picture>https://www.websklad.biz.ua/storage/49221/tesfdgesaefsafds.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/49229/tesgfdgsgefsafsed.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/49238/tesfgdgratersfewe.jpg</picture>
-        <quantity_in_stock>5</quantity_in_stock>
+        <quantity_in_stock>4</quantity_in_stock>
         <description><![CDATA[<p>Цей компактний світлодіодний ліхтар з червоним світлом – ідеальне рішення для тих, хто цінує надійність, зручність та ефективність освітлення у різних умовах. Вбудований потужний світлодіод забезпечує інтенсивність світлового потоку у 500 люмен, що гарантує чітку видимість на відстані до 100 метрів. Конструкція зі сталевого корпусу поєднує міцність та легкість, а живлення від акумулятора 18650 через USB-порт робить його автономним і зручним у використанні без зайвих витрат на батарейки.</p>
 
 <h2>Ваші вигоди при покупці</h2>
@@ -27004,7 +27004,7 @@
         <param name="Количество скоростей">1</param>
         <param name="Производитель">Без бренда</param>
       </offer>
-      <offer id="581651" available="true">
+      <offer id="581651" available="false">
         <name>Ультразвуковий скалер для видалення зубного каменю Teeth Cleaner HY-46</name>
         <categoryId>330502</categoryId>
         <price>650</price>
@@ -27020,7 +27020,7 @@
         <picture>https://www.websklad.biz.ua/storage/69254/euipifuppifip.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/69262/pkipifpuiu.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/69273/uipipifpiv.jpg</picture>
-        <quantity_in_stock>1</quantity_in_stock>
+        <quantity_in_stock>0</quantity_in_stock>
         <description><![CDATA[<p><strong>Ультразвуковий скалер для видалення каменю та плям із зубів Cleaner HY-46 Скалер із набором зубного інструменту</strong></p>
 <p><strong>Ультразвуковий скейлер Teeth Cleaner HY-46</strong> &ndash; це високотехнологічний пристрій для професійного чищення зубів у домашніх умовах. Він ефективно видаляє зубний наліт, камінь, стійкі забруднення та знебарвлення, забезпечуючи здоров'я та чистоту ротової порожнини.</p>
 <p>Завдяки світлодіодному підсвічуванню, скейлер висвітлює зони, що очищаються, що дозволяє проводити процедуру точно і акуратно. Пристрій оснащений функцією автоматичного вимкнення через 10 хвилин роботи для захисту від перегріву.</p>
@@ -27702,7 +27702,7 @@
         <param name="Индикатор нагрева">Да</param>
         <param name="Состояние">Новое</param>
       </offer>
-      <offer id="613283" available="true">
+      <offer id="613283" available="false">
         <name>Пилосос контейнерний Domotec MS-4405 3000Вт</name>
         <categoryId>608</categoryId>
         <price>2240</price>
@@ -27718,7 +27718,7 @@
         <picture>https://www.websklad.biz.ua/storage/77234/rhdfgsgsdas.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/77240/htdsfrdsgsa.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/77246/hrdfsrhdgsae.jpg</picture>
-        <quantity_in_stock>1</quantity_in_stock>
+        <quantity_in_stock>0</quantity_in_stock>
         <description><![CDATA[<p>У корпусі циклонічного пилососа замість мішка-пилозбірника використовується контейнер. Пил і бруд відокремлюється від потоку повітря за допомогою створюваного всередині спеціального відсіку циклонічного вихору, за сіт відцентрової сили. Сміття в результаті потрапляє в призначений для нього знімний контейнер, а повітря проходить через моторний блок, через фільтр і повертається до приміщення. Через відсутність мішка з пилом, через який має &laquo;пробиватися&raquo; повітря, такі пилососи майже втрачають потужність всмоктування, навіть якщо контейнер наповнений сміттям. Маневрений пилосос для сухого прибирання допоможе за короткий час ідеально прибрати приміщення. У пилососі використовується контейнер і фільтр тонкого очищення, завдяки чому повітря в приміщенні буде чистим. Ця модель пилососа дуже компактна - його можна зберігати у шафі.</p>
 <p><b>Характеристики:</b></p>
 <ul>
@@ -30072,7 +30072,7 @@
         <param name="Тип блендера">Погружной</param>
         <param name="Тип управления">Механическое</param>
       </offer>
-      <offer id="686807" available="true">
+      <offer id="686807" available="false">
         <name>Хлібопічка ViLgrand VBM6091 White</name>
         <categoryId>605</categoryId>
         <price>3410</price>
@@ -30088,7 +30088,7 @@
         <picture>https://www.websklad.biz.ua/storage/84764/revyravyrvrkvryv.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/84775/revayravrvvrrkvr.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/84781/erarvyrvkrkvy.jpg</picture>
-        <quantity_in_stock>1</quantity_in_stock>
+        <quantity_in_stock>0</quantity_in_stock>
         <description><![CDATA[<p>Завдяки сучасному дизайну та функціональності<strong>Vilgrand VBM6091_white,</strong>ця модель стане прикрасою вашої кухні.</p>
 <h2><strong>Основні переваги:</strong></h2>
 <ul>
@@ -31422,7 +31422,7 @@
         <picture>https://www.websklad.biz.ua/storage/2591/tesdfgdsgtdsfgrsdas.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/2599/4esdfaersdfaezvfda.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/2607/r3waersaetfasdaes.jpg</picture>
-        <quantity_in_stock>4</quantity_in_stock>
+        <quantity_in_stock>3</quantity_in_stock>
         <description><![CDATA[<p>Тример для носа та вух GEMEI GM3001 2 в 1 добре виконує свої безпосередні функції. Він дозволяє за максимально короткий період усунути небажане волосся. З його допомогою можна усунути волосся на скронях або зробити окантовку потилиці. Пристрій має дві насадки, які дозволять створити унікальний образ. Стайлер має невеликі розміри, що дозволяє брати його із собою.</p>
 <p>Стайлер для носа та вух GEMEI GM3001&nbsp;2 в 1 має вбудований акумулятор, який дозволяє користуватися ним без підзарядки. Як тільки він розрядиться, можливо його підзарядити за допомогою кабелю. У свою чергу, він працює від електромережі. Це дозволяє використовувати його в будь-якому місці, а заряджати там, де є розетка.</p>
 <p>Тример для носа та вух GEMEI GM3001&nbsp;2 в 1 має леза, які виготовлені з нержавіючої сталі. Вона не піддається вологи, а це означає, що пристрій прослужить вам довгі роки. Його можна почистити за допомогою спеціальної щіточки, яка йде разом із пристроєм.</p>
@@ -32451,85 +32451,6 @@
         <param name="Ширина">215 мм</param>
         <param name="Функция автоотключения">Нет</param>
       </offer>
-      <offer id="254868" available="false">
-        <name>Мультиварка 5 л Suntera AS-1015, електронні мультиварки рисоварки, антипригарні мультиварки рисоварки</name>
-        <categoryId>606</categoryId>
-        <price>2130</price>
-        <currencyId>UAH</currencyId>
-        <vendorCode>ws14421</vendorCode>
-        <picture>https://www.websklad.biz.ua/storage/20753/rwadsfrwasd.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/20761/3ewasdfr3wedas.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/20767/rwadsffr3ewasd.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/20774/rwasdfgr3wasd.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/20781/rweasdfgrwads.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/20787/rwdsfrwedas.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/20794/rwdsffgr3wedas.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/20800/ewasdfrwadsdfe.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/20807/ewasdfrwdas.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/20811/rwasdfr3qweasd-1.jpg</picture>
-        <quantity_in_stock>0</quantity_in_stock>
-        <description><![CDATA[<p><strong>Управління Електронне</strong></p>
-<ul>
-<li><span>Об'єм 5 л</span></li>
-<li><span>Споживана потужність, Вт 900 Вт</span></li>
-<li><span>Кількість автоматичних програм приготування 16</span></li>
-<li><span>Автоматичні програми</span></li>
-<li><span>Бульйон</span></li>
-<li><span>Спека</span></li>
-<li><span>Каша</span></li>
-<li><span>Крупи</span></li>
-<li><span>Підготовка на пару</span></li>
-<li><span>Можливість програмування Ні</span><br /><strong></strong></li>
-<li><strong></strong></li>
-</ul>
-<p><strong>Особливості</strong></p>
-<ul>
-<li><span>Дисплей</span></li>
-<li><span>Захист від перегріву</span></li>
-<li><span>Таймер відстрочки</span></li>
-<li><span>Тип внутрішнього покриття</span></li>
-<li><span>Антипригарне</span></li>
-<li><span>Таймер Є</span></li>
-<li><span>Таймер відстрочки старту Є, до 24 годин</span></li>
-<li><span>Автоматичне вимкнення Є</span></li>
-<li><span>Дисплей Є</span></li>
-<li><span>Мова меню Українська</span></li>
-<li><span>Габарити, колір, комплектація</span></li>
-<li><span>Матеріал корпусу Пластик</span></li>
-<li><span>Колір виробника Чорний</span><br /><br /><strong></strong></li>
-</ul>
-<p><strong>Комплектація</strong></p>
-<ul>
-<li><span>Мультиварка</span></li>
-<li><span>Паровий кошик</span></li>
-<li><span>Інструкція</span></li>
-<li><span>Лопатка</span></li>
-<li><span>Мірна склянка</span></li>
-</ul>]]></description>
-        <keyword>Мультиварка</keyword>
-        <keyword>Мультиварка 5 л Suntera AS-1015</keyword>
-        <keyword>електронні мультиварки рисоварки</keyword>
-        <keyword>электронные мультиварки рисоварки</keyword>
-        <keyword>антипригарні мультиварки рисоварки</keyword>
-        <keyword>антипригарные мультиварки рисоварки</keyword>
-        <keyword>Мультиварка 5 л Suntera</keyword>
-        <keyword>Suntera</keyword>
-        <keyword>Мультиварка 5 л скороварка/мультиварка</keyword>
-        <keyword>Мультиварка 5 скороварка/мультиварка</keyword>
-        <keywords>Мультиварка, Мультиварка 5 л Suntera AS-1015, електронні мультиварки рисоварки, электронные мультиварки рисоварки, антипригарні мультиварки рисоварки, антипригарные мультиварки рисоварки, Мультиварка 5 л Suntera, Suntera, Мультиварка 5 л скороварка/мультиварка, Мультиварка 5 скороварка/мультиварка</keywords>
-        <param name="Производитель">Suntera</param>
-        <param name="Объем">5</param>
-        <param name="Потребляемая мощность">900</param>
-        <param name="Назначение">Бытовое</param>
-        <param name="Тип прибора">Скороварка/мультиварка</param>
-        <param name="Тип управления">Сенсорное</param>
-        <param name="Покрытие чаши">Покрытие чаши</param>
-        <param name="Материал корпуса">Нержавеющая сталь</param>
-        <param name="Номинальное напряжение">220 В</param>
-        <param name="Цвет корпуса">Черный</param>
-        <param name="Страна производитель">Китай</param>
-        <param name="Состояние">Новое</param>
-      </offer>
       <offer id="255320" available="true">
         <name>Плита електрична Suntera SP-1920, електроплита настільна одноконфоркова White</name>
         <categoryId>641</categoryId>
@@ -32990,7 +32911,7 @@
         <picture>https://www.websklad.biz.ua/storage/26369/r3wdsaferfads.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/26377/reqwdasferdsa.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/26381/redasferdfds.jpg</picture>
-        <quantity_in_stock>3</quantity_in_stock>
+        <quantity_in_stock>1</quantity_in_stock>
         <description><![CDATA[<p>Чайник Unique UN-5306 створений для тих, хто цінує поєднання функціональності та стильного дизайну у повсякденному кухонному посуді. Виготовлений з екологічно чистої нержавної сталі з мармуровим покриттям, він гарантує довговічність та безпеку при використанні. Продумана конструкція з дев’ятишаровим дном забезпечує швидке закипання і рівномірний розподіл тепла, що дозволяє економити час і енергоресурси.</p>
 
 <h2>Ключові переваги</h2>
@@ -33877,70 +33798,6 @@
         <param name="Материал">Пластик</param>
         <param name="Состояние">Новое</param>
       </offer>
-      <offer id="344878" available="false">
-        <name>Акумуляторна машинка для стрижки волосся та бороди T9, 4 насадки (1.5, 2, 3, 4 мм), триммер бездротовий</name>
-        <categoryId>28290204</categoryId>
-        <price>320</price>
-        <currencyId>UAH</currencyId>
-        <vendorCode>ws53399</vendorCode>
-        <picture>https://www.websklad.biz.ua/storage/37825/4kcuaivkuavfi.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/37829/3ucfyvakafvy.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/37832/4kcuaivkuavfi.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/37835/4r3wsdftrefadfas.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/37839/t4refsdgtefad.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/37843/kcuauckaifvfivavi.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/37846/euaivauavavif.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/37849/4uaivuafiv.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/37853/3kcaiveuafvi.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/37856/k3cjvaifaufviuk.jpg</picture>
-        <quantity_in_stock>0</quantity_in_stock>
-        <description><![CDATA[<p><strong>Тример для стрижки волосся T9 <span>&nbsp;</span></strong>- це потужна машинка для стрижки волосся і бороди з насадками, ідеально підходить як тример для чоловіків і окантовка з USB-зарядкою . Вона легко справляється з будь-яким типом волосся завдяки своєму потужному двигуну, а високоточні леза дозволяють швидко створювати стильні візерунки!</p>
-<p><br />Літій-іонний акумулятор забезпечує роботу пристрою до 2 годин без перерви. Не потрібно чекати, поки акумулятор повністю розрядиться, перш ніж розпочати зарядку, і не вимагає тренувальних циклів "розряд-заряд".</p>
-<p>Ця машинка збалансована так, що добре лежить у руці. Мотор працює зі швидкістю 7000 оборотів на хвилину, забезпечуючи достатню потужність для стрижки волосся будь-якої густоти чи структури. Створення точного окантувального зрізу стає легким завдяки комбінації швидкості та потужності.</p>
-<p>Завдяки стильному дизайну машинка T9 - чудовий подарунок!</p>
-<p><strong>Характеристики:</strong></p>
-<ul>
-<li>Живлення: Акумулятор (Li-Ion)</li>
-<li>Напруга: 100-240 В/50-60 Гц</li>
-<li>Час роботи від акумулятора: до 120 хв.</li>
-<li>Час заряджання: 2 години.</li>
-<li>Тип двигуна: Роторний</li>
-<li>Потужність: 5 Вт</li>
-<li>Швидкість: 1, 7000 об/хв</li>
-<li>Довжина зрізу: Т-подібний 0,1 мм</li>
-<li>Ширина зрізу: 40 мм</li>
-<li>Розмір: 140 x 40 мм</li>
-<li>Матеріал леза: нержавіюча сталь</li>
-<li>Регулювання довжини: змінні насадки 0./1.5/2/3/4.5 мм</li>
-<li>Вага: 154 гр.</li>
-</ul>
-<p><strong>Комплектація:</strong></p>
-<p>Машинка, насадки для стрижки 1.5/2/3/4.5 мм, кабель для заряджання, щіточка для очищення, інструкція.</p>]]></description>
-        <keyword>Акумуляторна машинка</keyword>
-        <keyword>Аккумуляторная машинка</keyword>
-        <keyword>Акумуляторна машинка для стрижки волосся</keyword>
-        <keyword>Аккумуляторная машинка для стрижки волос и бороды</keyword>
-        <keyword>4 насадки (1.5</keyword>
-        <keyword>4 мм)</keyword>
-        <keyword>триммер бездротовий</keyword>
-        <keyword>триммер беспроводной</keyword>
-        <keyword>Акумуляторна машинка для стрижки</keyword>
-        <keyword>Аккумуляторная машинка для стрижки</keyword>
-        <keywords>Акумуляторна машинка, Аккумуляторная машинка, Акумуляторна машинка для стрижки волосся, Аккумуляторная машинка для стрижки волос и бороды, 4 насадки (1.5, 4 мм), триммер бездротовий, триммер беспроводной, Акумуляторна машинка для стрижки, Аккумуляторная машинка для стрижки</keywords>
-        <param name="Тип питания">Аккумулятор</param>
-        <param name="Цвет корпуса">Черный</param>
-        <param name="Количество насадок">4</param>
-        <param name="Минимальная длина стрижки">1</param>
-        <param name="Максимальная длина стрижки">5</param>
-        <param name="Состояние">Новое</param>
-        <param name="Тип прибора">Набор для стрижки</param>
-        <param name="Страна производитель">Китай</param>
-        <param name="Материал лезвий">Нержавеющая сталь</param>
-        <param name="Дополнительные функции">Защита от перегрева</param>
-        <param name="Зона использования">Для окантовки; Для бороды и усов; Для головы; Для интимных зон; Для тела</param>
-        <param name="Тип аккумулятора">Li-Ion</param>
-        <param name="Производитель">Без бренда</param>
-      </offer>
       <offer id="344908" available="true">
         <name>Машинка для стрижки VGR V-082 акумуляторна бездротова професійна + 3 насадки триммер для волосся</name>
         <categoryId>28290204</categoryId>
@@ -34557,135 +34414,6 @@
         <param name="Материал">Пластик</param>
         <param name="Состояние">Новое</param>
       </offer>
-      <offer id="424284" available="false">
-        <name>Годинник наручний чоловічий SKMEI 1881BKWT, годинник армійський оригінал, наручний годинник для військових</name>
-        <categoryId>151105</categoryId>
-        <price>500</price>
-        <currencyId>UAH</currencyId>
-        <vendorCode>ws48837</vendorCode>
-        <picture>https://www.websklad.biz.ua/storage/33862/3reafsgtesfgffds.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/33870/e4uaviprpnkuivapk.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/33877/3referfdgerasdfds.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/33885/tesdgtedsfsafadaz.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/33891/t4esfgterfdaefafds.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/33900/3eupiavrpkvirku.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/33910/cuaivfvpueiipkauf.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/33919/e4uipvapkarpkk.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/33929/e4uivppkupiva.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/33939/euivpfprkukupvai.jpg</picture>
-        <quantity_in_stock>0</quantity_in_stock>
-        <description><![CDATA[<p>Годинник SKMEI 1881BKWT — це практичний аксесуар у витриманому спортивному стилі, створений для активного темпу життя. Його чорний корпус з білими елементами індикації виглядає контрастно та сучасно, а комбінація аналогової та цифрової індикації дозволяє одночасно слідкувати за часом у двох форматах. Цей годинник чудово підходить як для повсякденного носіння, так і для занять спортом.</p>
-
-<p>Завдяки широкому функціоналу модель стане незамінною у будь-яких умовах: ви зможете відстежувати дату, день тижня, користуватись будильником, секундоміром, подвійним часом або нічною підсвіткою. Водозахист до 50 метрів дозволяє не турбуватись про вологу, дощ або бризки води. SKMEI 1881BKWT поєднує надійність, зручність та лаконічний стиль.</p>
-
-<h2>Характеристики:</h2>
-<ul>
-  <li>Модель: SKMEI 1881BKWT</li>
-  <li>Тип: аналогово-цифровий</li>
-  <li>Формат часу: 12/24 години</li>
-  <li>Функції: подвійний час, дата, день тижня, будильник, секундомір, підсвітка</li>
-  <li>Матеріал корпусу: ударостійкий пластик</li>
-  <li>Ремінець: поліуретановий, текстурований</li>
-  <li>Водонепроникність: 5 ATM (50 м)</li>
-</ul>
-
-<h2>Переваги:</h2>
-<ul>
-  <li>Поєднання цифрової та стрілочної індикації</li>
-  <li>Чіткий контрастний дисплей з великими цифрами</li>
-  <li>Міцна конструкція, стійка до щоденних навантажень</li>
-  <li>Набір корисних функцій для спорту і подорожей</li>
-  <li>Універсальний дизайн у чорному кольорі з білими акцентами</li>
-</ul>]]></description>
-        <keyword>Годинник наручний чоловічий</keyword>
-        <keyword>Часы наручные мужские</keyword>
-        <keyword>Годинник наручний чоловічий SKMEI 1881BKWT</keyword>
-        <keyword>Часы наручные мужские SKMEI 1881BKWT</keyword>
-        <keyword>годинник армійський оригінал</keyword>
-        <keyword>часы армейские оригинал</keyword>
-        <keyword>наручний годинник для військових</keyword>
-        <keyword>наручные часы для военных</keyword>
-        <keyword>Годинник наручний чоловічий SKMEI</keyword>
-        <keyword>Часы наручные мужские SKMEI</keyword>
-        <keywords>Годинник наручний чоловічий, Часы наручные мужские, Годинник наручний чоловічий SKMEI 1881BKWT, Часы наручные мужские SKMEI 1881BKWT, годинник армійський оригінал, часы армейские оригинал, наручний годинник для військових, наручные часы для военных, Годинник наручний чоловічий SKMEI, Часы наручные мужские SKMEI</keywords>
-        <param name="Цвет корпуса">Черный</param>
-        <param name="Производитель">Skmei</param>
-        <param name="Страна производитель">Китай</param>
-        <param name="Пол">Мужской</param>
-        <param name="Тип">Спортивные часы</param>
-        <param name="Тип механизма">Электронный</param>
-        <param name="Источник питания">Батарейка</param>
-        <param name="Циферблат">Цифровой</param>
-        <param name="Индикация">Римские цифры</param>
-        <param name="Формат времени">12/24 часа</param>
-        <param name="Форма">Круглая</param>
-        <param name="Материал">Пластик</param>
-        <param name="Состояние">Новое</param>
-      </offer>
-      <offer id="424971" available="false">
-        <name>Годинник наручний чоловічий SKMEI 2091AGWT, армійський годинник протиударний, військовий тактичний годинник</name>
-        <categoryId>151105</categoryId>
-        <price>560</price>
-        <currencyId>UAH</currencyId>
-        <vendorCode>ws97957</vendorCode>
-        <picture>https://www.websklad.biz.ua/storage/41183/kuavifukfvaukfau.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/41187/4eupyvfprkyfuavfy.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/41190/k3cavufafukcfauivf.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/41195/3cavkcfauifvauvfi.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/41200/k3cfavuafufivavi.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/41207/e4cupyfruypf4ucf.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/41212/reuyvpfpkyrfufyf.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/41217/kupyvafpryfpuyfpf.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/41225/4ukpyvfrkypryfpyu.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/41231/eupyvfruyvpuyfav.jpg</picture>
-        <quantity_in_stock>0</quantity_in_stock>
-        <description><![CDATA[<p>Годинник SKMEI 2091AGWT — це поєднання мінімалістичного дизайну та сучасної функціональності у стильному армійському зеленому кольорі. Завдяки матовому корпусу та комбінованому аналогово-цифровому дисплею, модель виглядає стримано, але водночас виразно. Його унікальна форма та стрілочна індикація надають годиннику преміального вигляду, зберігаючи спортивну практичність.</p>
-
-<p>Модель стане чудовим вибором для щоденного носіння, а також активного відпочинку. Водозахист 5 ATM дозволяє не знімати годинник під час душу чи плавання. Корпус з ударостійкого пластику, зручний ремінець та LED-підсвітка забезпечують комфорт та надійність у будь-яких умовах.</p>
-
-<h2>Характеристики:</h2>
-<ul>
-  <li>Тип: комбінований (аналоговий + цифровий)</li>
-  <li>Механізм: кварцовий</li>
-  <li>Матеріал корпусу: полімер</li>
-  <li>Ремінець: м’який поліуретан</li>
-  <li>Функції: дата, день тижня, будильник, секундомір, підсвітка</li>
-  <li>Водонепроникність: 50 м (5 ATM)</li>
-</ul>
-
-<h2>Переваги:</h2>
-<ul>
-  <li>Сучасний дизайн у трендовому кольорі хакі</li>
-  <li>Поєднання стрілок і цифрового дисплея для зручності</li>
-  <li>Надійний корпус із захистом від ударів</li>
-  <li>Можна використовувати у воді без обмежень</li>
-  <li>Підсвітка для зчитування часу у темряві</li>
-</ul>]]></description>
-        <keyword>Годинник наручний чоловічий</keyword>
-        <keyword>Часы наручные мужские</keyword>
-        <keyword>Годинник наручний чоловічий SKMEI 2091AGWT</keyword>
-        <keyword>Часы наручные мужские SKMEI 2091AGWT</keyword>
-        <keyword>армійський годинник протиударний</keyword>
-        <keyword>армейские часы противоударные</keyword>
-        <keyword>військовий тактичний годинник</keyword>
-        <keyword>военные тактические часы</keyword>
-        <keyword>Годинник наручний чоловічий SKMEI</keyword>
-        <keyword>Часы наручные мужские SKMEI</keyword>
-        <keywords>Годинник наручний чоловічий, Часы наручные мужские, Годинник наручний чоловічий SKMEI 2091AGWT, Часы наручные мужские SKMEI 2091AGWT, армійський годинник протиударний, армейские часы противоударные, військовий тактичний годинник, военные тактические часы, Годинник наручний чоловічий SKMEI, Часы наручные мужские SKMEI</keywords>
-        <param name="Цвет браслета/ремешка">Зеленый</param>
-        <param name="Цвет корпуса">Зеленый</param>
-        <param name="Цвет циферблата">Черный</param>
-        <param name="Браслет/Ремешок">Искусственная кожа</param>
-        <param name="Производитель">Skmei</param>
-        <param name="Страна производитель">Китай</param>
-        <param name="Индикация">Римские цифры</param>
-        <param name="Источник питания">Батарейка</param>
-        <param name="Пол">Мужской</param>
-        <param name="Состояние">Новое</param>
-        <param name="Тип механизма">Кварцевый</param>
-        <param name="Форма">Круглая</param>
-        <param name="Формат времени">12 часов</param>
-      </offer>
       <offer id="424972" available="true">
         <name>Годинник наручний чоловічий SKMEI 2091AGBK, тактичний годинник, годинник армійський оригінал, наручний для військових</name>
         <categoryId>151105</categoryId>
@@ -34751,7 +34479,7 @@
         <param name="Форма">Круглая</param>
         <param name="Формат времени">12 часов</param>
       </offer>
-      <offer id="424975" available="true">
+      <offer id="424975" available="false">
         <name>Годинник наручний чоловічий SKMEI 2022BKBK, армійський годинник протиударний, брендовий чоловічий годинник</name>
         <categoryId>151105</categoryId>
         <price>480</price>
@@ -34767,7 +34495,7 @@
         <picture>https://www.websklad.biz.ua/storage/36997/euyavpfpuypauyfuy.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/37004/eucfcppukyvyuf.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/37013/uapvpuypfypuy.jpg</picture>
-        <quantity_in_stock>1</quantity_in_stock>
+        <quantity_in_stock>0</quantity_in_stock>
         <description><![CDATA[<p>Стильний цифровий годинник SKMEI 2022BKBK — ідеальне поєднання функціональності та сучасного дизайну. Він створений для активних людей, які цінують надійність та практичність у повсякденному житті. Завдяки продуманому інтерфейсу та міцному корпусу, годинник стане вашим надійним помічником як у місті, так і під час активного відпочинку.</p>
 
 <p>Модель вирізняється повністю чорним мінімалістичним дизайном з шорстким ремінцем, що додає стилю та підвищує комфорт при носінні. Великий цифровий дисплей з підсвіткою забезпечує зручне зчитування часу у будь-яких умовах. Завдяки водонепроникності до 5 ATM годинник не боїться дощу, душу чи бризок води.</p>
@@ -35388,7 +35116,7 @@
         <param name="Зона использования">Для окантовки; Для бороды и усов; Для головы; Для интимных зон; Для тела</param>
         <param name="Тип аккумулятора">Li-Ion</param>
       </offer>
-      <offer id="483081" available="true">
+      <offer id="483081" available="false">
         <name>Ліхтар ручної моделі Police AK138-1 WHITE LASER LED PM60-TG 8х18650, USB-зарядка, Power Bank, зум</name>
         <categoryId>150410</categoryId>
         <price>2240</price>
@@ -35404,7 +35132,7 @@
         <picture>https://www.websklad.biz.ua/storage/48963/tefsesdgressgfdsafds.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/48973/3rwefseafsdaeadafds.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/48983/r3efaffefadaeadas.jpg</picture>
-        <quantity_in_stock>1</quantity_in_stock>
+        <quantity_in_stock>0</quantity_in_stock>
         <description><![CDATA[<p>Ліхтар ручний Police AK138-1 WHITE LASER LED PM60-TG з USB-зарядкою, 8х18650, Power Bank, функцією зуму та індикацією заряду, Чорний - Цей ручний ліхтар призначений для використання в туристичних походах, на полюванні та рибалці задля забезпечення охорони промислових объектов. Він працює від перезаряджуваних батарей 18650, які заряджаються через USB-C порт у корпусі ліхтаря.</p>
 <p>Керування світлом просте, моментальний доступ до сигнальних режимів. Дизайн корпусу забезпечує зручність використання у різних умовах.</p>
 <p><strong>Особливості:</strong></p>
@@ -36529,7 +36257,7 @@
         <param name="Сумісність з брендом">Lenovo</param>
         <param name="Тип роз&apos;єму">4.0x1.7 мм</param>
       </offer>
-      <offer id="562638" available="true">
+      <offer id="562638" available="false">
         <name>Аерофритюрка для смаження без масла Domotec MS-3221 3500Вт 7л</name>
         <categoryId>64306</categoryId>
         <price>2240</price>
@@ -36545,7 +36273,7 @@
         <picture>https://www.websklad.biz.ua/storage/76395/rkpivfpivfpivi.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/76399/kvpuivfpvivifaiv.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/76404/rkvipivpvivchsmya.jpg</picture>
-        <quantity_in_stock>1</quantity_in_stock>
+        <quantity_in_stock>0</quantity_in_stock>
         <description><![CDATA[<p>Аерофритюрка Domotec &mdash; це сучасний кухонний прилад, який дозволяє готувати смачні та корисні страви з мінімальною кількістю олії або зовсім без неї. Завдяки технології циркуляції гарячого повітря, ця фритюрниця забезпечує рівномірне приготування їжі, зберігаючи її натуральний смак та текстуру.</p>
 <p><strong>Основні характеристики:</strong></p>
 <ul>
@@ -37588,7 +37316,7 @@
         <param name="Зона использования">Для окантовки; Для бороды и усов; Для головы; Для интимных зон; Для тела</param>
         <param name="Тип аккумулятора">Li-Ion</param>
       </offer>
-      <offer id="634240" available="true">
+      <offer id="634240" available="false">
         <name>Электробритва VGR V-368 шейвер</name>
         <categoryId>3314</categoryId>
         <price>920</price>
@@ -37604,7 +37332,7 @@
         <picture>https://www.websklad.biz.ua/storage/82648/pkivpivfppivpiv.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/82653/rkvpivfpvifaivfiv.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/82658/pvifpvifipfufuai.jpg</picture>
-        <quantity_in_stock>2</quantity_in_stock>
+        <quantity_in_stock>0</quantity_in_stock>
         <description><![CDATA[<p><span>Електробритва VGR V-368 - це сучасний шейвер з подвійним лезом, що забезпечує гладке та комфортне гоління. Оснащена LED-дисплеєм, що відображає рівень заряду та робочий статус пристрою.</span></p>
 <p><span>Бритва має водонепроникність за стандартом IPX6, що дозволяє використовувати її як для сухого, так і для вологого гоління, а також легко промивати під водою. Ергономічний дизайн та потужний акумулятор забезпечують зручність у використанні та тривалий час автономної роботи. Відмінний вибір для тих, хто цінує якість, комфорт та сучасні технології.</span></p>
 <h2><strong><span>Характеристики:</span></strong></h2>
@@ -37781,7 +37509,7 @@
         <param name="Цвет корпуса">Оранжевый</param>
         <param name="Состояние">Новое</param>
       </offer>
-      <offer id="644269" available="true">
+      <offer id="644269" available="false">
         <name>Ваги торговельні MATARIX MX-410A 50 кг електронні з калькулятором 220 В</name>
         <categoryId>15230411</categoryId>
         <price>1230</price>
@@ -37797,7 +37525,7 @@
         <picture>https://www.websklad.biz.ua/storage/78821/teseasgarrs.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/78824/esdgesdagdsgsa.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/78827/rdgesadgsgsa.jpg</picture>
-        <quantity_in_stock>1</quantity_in_stock>
+        <quantity_in_stock>0</quantity_in_stock>
         <description><![CDATA[<p>Якщо ви займаєтеся приватним торговим бізнесом, то обов'язково знадобляться торгові ваги<strong><span>&nbsp;</span>MATARIX MX-410А<span>&nbsp;</span></strong>вони досить високої якості для тривалої експлуатації. Вони мають межу зважування 50 кг, це добрий варіант для потреб магазину. З основних переваг можна відзначити невеликі габарити приладу, строгий зовнішній вигляд, простоту та зручність в експлуатації. За потреби можлива &ndash; легке та швидке транспортування пристрою.</p>
 <P>Терези електронні торгові з калькулятором призначені для зважування товару в магазинах та різних торгових точках. Живлення ваги здійснюється від мережі змінного струму 220 В або вбудованого акумулятора напругою. Заряджання акумулятора може відбуватися одночасно з роботою ваг.</p>
 <p><strong>Характеристики</strong></p>
@@ -39298,70 +39026,6 @@
         <param name="Емкость аккумулятора">1200 мА/ч</param>
         <param name="Тип">Универсальная солнечная батарея</param>
         <param name="Производитель">Без бренда</param>
-      </offer>
-      <offer id="62097" available="false">
-        <name>Мобільна зарядка портативна Power Bank 30000 mAh UKC, Зовнішній акумулятор, Зарядка power bank Black</name>
-        <categoryId>71109</categoryId>
-        <price>540</price>
-        <currencyId>UAH</currencyId>
-        <vendorCode>ws33715-1</vendorCode>
-        <picture>https://www.websklad.biz.ua/storage/9718/efsgdsgsags.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/9726/wegsdgsagae.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/9752/qweasdfeassda.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/9773/wadsddsdsa.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/9927/wefsdgsdgsae.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/9934/twefsdgsggas.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/9942/rgsdfgsfdetadasd.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/9951/regdfshsads.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/9958/gedsfggaeafdads.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/9967/wegfdsagsdagsadgseda.jpg</picture>
-        <quantity_in_stock>0</quantity_in_stock>
-        <description><![CDATA[<p>Зовнішній акумулятор UKC&Power Bank&nbsp;на 30000 mAh&nbsp;дозволить вам завжди бути на зв'язку з навколишнім світом, ніколи не підведе, і, при необхідності, виручить не тільки вас, а й ваших друзів.</p>
-<p>UKC&nbsp;Power Bank&30000 mAh ― одна з найновіших розробок китайських інженерів, має контролер живлення, захист від короткого замикання, мікропроцесор, що захищає від перерозряду сам зовнішній акумулятор. Відмінні технічні характеристики та можливості дозволяють вважати її надійним джерелом живлення, здатним забезпечити тривалу та безперебійну роботу батареї. Для тих, хто багато подорожує, відпочиває на природі, їздить у відрядження зовнішній акумулятор. це чудова можливість захистити себе від непередбачених збоїв у роботі мобільних пристроїв та запоруку успіху у всіх сферах життя.</p>
-<p>Замість стандартного індикатора заряджання на корпусі пристрою є LCD дисплей, на який відображається інформація про зарядженість акумулятора. Корпус акумулятора виконаний із міцного пластику. На торці розміщений роз'єм для зарядки самого акумулятора і два USB роз'єми для зарядки від нього інших пристроїв. А ще там же гармонійно вписалися два діоди LED підсвічування.</p>
-<p>Ємність акумулятора Power Bank приблизно 30000 mAh, що дозволить здійснити кілька повних зарядів мобільного телефону або іншого пристрою, все залежить від ємності заряджуваного приладу.</p>
-<h3>Технічні характеристики<strong>:</strong></h3>
-<ul>
-<li>Тип: Зовнішній акумулятор для заряджання портативних пристроїв</li>
-<li>Зарядні пристрої: смартфони, телефони, iPod, iPhone, планшети та інші</li>
-<li>Підключення: USB</li>
-<li>Ємність, заявлена виробником мАг: 30000</li>
-<li>Технологія: Li-Ion</li>
-<li>Заряджання: від USB</li>
-<li>Вихід 1: DC 5.0 В, 1 А (Макс)</li>
-<li>Вихід 2: DC 5.0 В, 2.1 А (Макс)</li>
-<li>Вхід: DC 5 В, 1 А (Макс)</li>
-<li>Розміри: 170х78х14 мм</li>
-</ul>
-<h3>В комплект входить:</h3>
-<ul>
-<li>Power Bank 30000mAh</li>
-<li>USB-кабель</li>
-<li>Упаковка</li>
-</ul>]]></description>
-        <keyword>Мобільна зарядка портативна</keyword>
-        <keyword>Портативная мобильная зарядка</keyword>
-        <keyword>Мобільна зарядка портативна Power Bank 30000 mAh</keyword>
-        <keyword>Портативная мобильная зарядка Power Bank</keyword>
-        <keyword>Зовнішній акумулятор</keyword>
-        <keyword>Внешний аккумулятор</keyword>
-        <keyword>Зарядка power bank Black</keyword>
-        <keyword>Мобільна зарядка портативна Power</keyword>
-        <keyword>Портативная мобильная зарядка Power</keyword>
-        <keyword>Мобільна зарядка портативна Power Bank</keyword>
-        <keywords>Мобільна зарядка портативна, Портативная мобильная зарядка, Мобільна зарядка портативна Power Bank 30000 mAh, Портативная мобильная зарядка Power Bank, Зовнішній акумулятор, Внешний аккумулятор, Зарядка power bank Black, Мобільна зарядка портативна Power, Портативная мобильная зарядка Power, Мобільна зарядка портативна Power Bank</keywords>
-        <param name="Производитель">UKC</param>
-        <param name="Страна производитель">Китай</param>
-        <param name="Цвет корпуса">Черный</param>
-        <param name="Цвет">Черный</param>
-        <param name="Емкость аккумулятора">30000</param>
-        <param name="Состояние">Новое</param>
-        <param name="Тип">Универсальная батарея</param>
-        <param name="Тип аккумулятора">Li-Ion</param>
-        <param name="Зарядка батареи">От сети, От USB</param>
-        <param name="Материал корпуса">Пластик</param>
-        <param name="Разъемы">USB</param>
-        <param name="Вид">Зарядное устройство</param>
       </offer>
       <offer id="124984" available="true">
         <name>Акумуляторна кемпінгова LED лампа світильник JD-2022 із сонячною панеллю, кемпінговий ліхтар-лампа</name>
@@ -41359,7 +41023,7 @@
         <picture>https://www.websklad.biz.ua/storage/19723/refdferfdads.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/19729/trfdsfreafds.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/19740/ewasddfeqwadwef-1.jpg</picture>
-        <quantity_in_stock>5</quantity_in_stock>
+        <quantity_in_stock>4</quantity_in_stock>
         <description><![CDATA[<p>Прецизійний контроль ваги інгредієнтів — запорука успішного приготування страв, особливо під час зимових заготовок і випічки. Кухонні електронні ваги MATARIX MX 405 забезпечують точність вимірювань до 1 грама при максимальному навантаженні до 5 кг. Компактний розмір і легка конструкція роблять їх незамінним інструментом на будь-якій кухні, допомагаючи уникнути помилок і оптимізувати процес готування.</p>
 
 <h2>Ключові переваги</h2>
@@ -42211,7 +41875,7 @@
         <picture>https://www.websklad.biz.ua/storage/108950/pkivpivfpivpivfafi.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/108951/rkpviapivfpifpi.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/108952/pvpvuifpuivfpuivfaiuf.jpg</picture>
-        <quantity_in_stock>5</quantity_in_stock>
+        <quantity_in_stock>4</quantity_in_stock>
         <description><![CDATA[<p><span>Блендер 7041 &ndash; це ваш незамінний помічник на кухні, що легко справляється з будь-яким завданням! Завдяки потужному двигуну та гострим лезам з нержавіючої сталі він швидко та якісно подрібнить та змішає будь-які інгредієнти. Велика чаша об'ємом 3 літри дозволить вам приготувати достатню кількість страв для всієї родини чи великої компанії.</span></p>
 <p><span>З блендером 7041 ви зможете легко приготувати смачні та корисні смузі, ніжні супи-пюре, ароматні соуси, повітряні креми та багато іншого. Інтуїтивно зрозуміле керування та кілька швидкісних режимів дозволяють підібрати оптимальне налаштування для кожного рецепту. Міцний корпус та стійка основа забезпечують надійність та безпеку у використанні. Легко розбирається та миється, що робить догляд за блендером максимально простим та зручним. Відчуйте себе шеф-кухарем із блендером Domotec 7041!</span></p>
 <h2><strong>Позитивні якості:</strong></h2>
@@ -45118,77 +44782,6 @@
         <param name="Довжина шини">230 мм</param>
         <param name="Напруга акумулятору">24 В</param>
       </offer>
-      <offer id="797335" available="false">
-        <name>Набір із трьох емальованих каструль Edenberg EB-1887</name>
-        <categoryId>150203</categoryId>
-        <price>1230</price>
-        <currencyId>UAH</currencyId>
-        <vendorCode>ws23129</vendorCode>
-        <picture>https://www.websklad.biz.ua/storage/107266/ivvfpvifvpiavifavi.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/107268/pivfupaivfpaivfaifaui.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/107271/vpivfauivaifu.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/107272/uivpuivfuifapuif.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/107273/pviafpifpuipuifuiu.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/107274/pauivfpauifauifafiua.jpg</picture>
-        <quantity_in_stock>0</quantity_in_stock>
-        <description><![CDATA[<p>Набір каструль Edenberg EB-1887, що складається з трьох ємностей з емальованими кришками та ручками, створений для повсякденного використання і розрахований на різні завдання приготування їжі. Компактний комплект з об'ємами 1.6 л, 2.3 л та 3.0 л ідеально підходить для варіння, тушкування та розігріву страв, забезпечуючи зручність і функціональність на вашій кухні.</p>
-
-<h2>Ключові переваги</h2>
-<ul>
-<li>Комплект з 6 предметів включає три каструлі різних об’ємів та відповідні кришки, що забезпечує універсальність приготування.</li>
-<li>Емальована сталь корпусу відрізняється міцністю та стійкістю до корозії, а також безпекою для здоров’я.</li>
-<li>Емальовані кришки герметично прилягають, зберігаючи тепло та аромати страви.</li>
-<li>Ручки з емальованої сталі надійні та зручні для використання під час готування.</li>
-<li>Підходить для експлуатації на газових, електричних та склокерамічних плитах, що розширює можливості застосування.</li>
-<li>Можливість миття в посудомийній машині полегшує догляд та економить час.</li>
-</ul>
-
-<h2>Де розкриває свій потенціал</h2>
-<p>Набір Edenberg EB-1887 стане незамінним помічником у різноманітних кухонних процесах: варінні супів і каш, приготуванні соусів і тушкованих страв, розігріванні та зберіганні їжі. Завдяки різним об’ємам каструль можна готувати як маленькі порції, так і сімейні обіди, раціонально використовуючи простір на плиті та підтримуючи порядок у робочій зоні.</p>
-<p>Емальоване покриття стійке до кислот і лугів, що дозволяє використовувати посуд для страв з різними інгредієнтами без ризику пошкодження поверхні. Сумісність з різними типами плит гарантує універсальність застосування у більшості домашніх кухонь.</p>
-
-<h2>Характеристики</h2>
-<ul>
-<li>Бренд і модель: Edenberg EB-1887</li>
-<li>Тип посуду: набір каструль з кришками</li>
-<li>Кількість предметів у наборі: 6</li>
-<li>Об’єм каструль: 1.6 л, 2.3 л, 3.0 л</li>
-<li>Діаметри каструль: 16 см, 18 см, 20 см</li>
-<li>Матеріал корпусу: емальована сталь</li>
-<li>Матеріал кришок: емальована сталь</li>
-<li>Ручки: емальована сталь</li>
-<li>Отвір для виходу пару: відсутній</li>
-<li>Сумісність з плитами: газові, електричні, склокерамічні (сумісність з індукцією уточнюйте окремо)</li>
-<li>Допустимий догляд: можна мити в посудомийній машині</li>
-</ul>]]></description>
-        <keyword>Набір із трьох</keyword>
-        <keyword>Набор из трех</keyword>
-        <keyword>Набір із трьох емальованих каструль Edenberg</keyword>
-        <keyword>Набор из трех эмалированных кастрюль Edenberg</keyword>
-        <keyword>Набір із трьох емальованих</keyword>
-        <keyword>Набор из трех эмалированных</keyword>
-        <keyword>Набір із трьох емальованих каструль</keyword>
-        <keyword>Набор из трех эмалированных кастрюль</keyword>
-        <keyword>Набір</keyword>
-        <keyword>Набор из</keyword>
-        <keywords>Набір із трьох, Набор из трех, Набір із трьох емальованих каструль Edenberg, Набор из трех эмалированных кастрюль Edenberg, Набір із трьох емальованих, Набор из трех эмалированных, Набір із трьох емальованих каструль, Набор из трех эмалированных кастрюль, Набір, Набор из</keywords>
-        <param name="Матеріал">Емальована сталь</param>
-        <param name="Тип дна">Багатошарове</param>
-        <param name="Виробник">Edenberg</param>
-        <param name="Кількість предметів в наборі">6</param>
-        <param name="Каструля">3</param>
-        <param name="Внутрішнє покриття">емаль</param>
-        <param name="Зовнішнє покриття">емаль</param>
-        <param name="Кришки">Емальований метал</param>
-        <param name="Ручки">Емальований метал</param>
-        <param name="Антипригарне покриття">Весь набір</param>
-        <param name="Країна виробник">Китай</param>
-        <param name="Стан">Новий</param>
-        <param name="Кришка">емальований метал</param>
-        <param name="Ручка">Емальований метал</param>
-        <param name="Матеріал леза">Нержавіюча сталь</param>
-        <param name="Підходить для миття в посудомийній машині">Так</param>
-      </offer>
       <offer id="812604" available="true">
         <name>Дитячий фотоапарат M03 Panda Green</name>
         <categoryId>1909</categoryId>
@@ -45928,7 +45521,7 @@
         <currencyId>UAH</currencyId>
         <vendorCode>ws15522</vendorCode>
         <picture>https://www.websklad.biz.ua/storage/106311/pkyvpuyvfpyfu.jpg</picture>
-        <quantity_in_stock>5</quantity_in_stock>
+        <quantity_in_stock>3</quantity_in_stock>
         <description><![CDATA[<p>Лазерний рівень Laser Level у сумці з треногою та двома акумуляторами — це професійний інструмент для точного та зручного виконання будівельних і монтажних робіт. Комплект включає все необхідне для швидкого та надійного вирівнювання по горизонталі, вертикалі та під кутом, забезпечуючи високу точність і комфорт в експлуатації. Зелений лазер підвищує видимість лінії навіть при яскравому освітленні, а продумане комплектування дозволяє працювати без додаткових придбань.</p>
 
 <h2>Основні сильні сторони</h2>

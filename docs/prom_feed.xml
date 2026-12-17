@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<yml_catalog date="2026-12-16 15:52">
+<yml_catalog date="2026-12-17 11:31">
   <shop>
     <name>Top Sale Ukraine</name>
     <company>Top Sale Ukraine</company>
@@ -525,7 +525,7 @@
         <param name="Режимы работы фонаря">Максимальный, Средний, Минимальный, Мигающий, Режим SOS</param>
       </offer>
       <offer id="9052" available="true">
-        <name>Тример універсальний GEMEI GM-598, бездротова електробритва, триммер для вусів. Колір: платиновий</name>
+        <name>Тример універсальний GEMEI GM-598, бездротова електробритва, триммер для вусів Gray</name>
         <categoryId>3314</categoryId>
         <price>480</price>
         <currencyId>UAH</currencyId>
@@ -561,11 +561,11 @@
         <keyword>Триммер универсальный GEMEI GM-598</keyword>
         <keyword>бездротова електробритва</keyword>
         <keyword>беспроводная электробритва</keyword>
-        <keyword>триммер для вусів</keyword>
-        <keyword>триммер для усов</keyword>
+        <keyword>триммер для вусів Gray</keyword>
+        <keyword>триммер для усов Gray</keyword>
         <keyword>Тример універсальний</keyword>
         <keyword>Триммер универсальный</keyword>
-        <keywords>Тример універсальний GEMEI, Триммер универсальный GEMEI, Тример універсальний GEMEI GM-598, Триммер универсальный GEMEI GM-598, бездротова електробритва, беспроводная электробритва, триммер для вусів, триммер для усов, Тример універсальний, Триммер универсальный</keywords>
+        <keywords>Тример універсальний GEMEI, Триммер универсальный GEMEI, Тример універсальний GEMEI GM-598, Триммер универсальный GEMEI GM-598, бездротова електробритва, беспроводная электробритва, триммер для вусів Gray, триммер для усов Gray, Тример універсальний, Триммер универсальный</keywords>
         <param name="Цвет корпуса">Серебристый</param>
         <param name="Производитель">Gemei</param>
         <param name="Количество бритвенных головок">1</param>
@@ -2939,7 +2939,7 @@
         <picture>https://www.websklad.biz.ua/storage/25988/eqwdasfdrewad.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/25994/3ewrfst4r3wea.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/26001/r3eqwfr3ewdas.jpg</picture>
-        <quantity_in_stock>5</quantity_in_stock>
+        <quantity_in_stock>4</quantity_in_stock>
         <description><![CDATA[<p>Новинка від виробника Rainberg - компактна, надійна, потужна електрична м'ясорубка RB-679 із функцією придушення шуму. Потужність 3000 Ватт. Здатна перемолоти м'ясо, рибу, овочі, а також приготує сік або морс, домашні ковбаски та таксі.</p>
 <p>Тип м'ясорубки - шнековий.</p>
 <p>Модель оснащена функцією "реверс" для запобігання ущільненню продуктів усередині м'ясорубки.</p>
@@ -3896,7 +3896,7 @@
         <picture>https://www.websklad.biz.ua/storage/26819/kvyfavyfyvavy.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/26826/cvyauucmsvayafy.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/26835/cvfyvfaay.jpg</picture>
-        <quantity_in_stock>4</quantity_in_stock>
+        <quantity_in_stock>3</quantity_in_stock>
         <description><![CDATA[<p>Компактний і потужний металевий ліхтарик — незамінний помічник у темний час доби. Він поєднує у собі ергономічний дизайн, надійність і високий рівень освітлення, що робить його ідеальним супутником у різних ситуаціях. Завдяки вбудованому акумулятору з USB-зарядкою, цей ліхтарик завжди готовий до роботи без зайвих витрат на батарейки. Універсальність та функціональність забезпечують комфорт навіть у складних умовах.</p>
 
 <h2>Основні сильні сторони</h2>
@@ -4383,7 +4383,7 @@
         <param name="Тип прибора">Для цитрусовых</param>
         <param name="Тип управления">Механическое</param>
       </offer>
-      <offer id="332360" available="true">
+      <offer id="332360" available="false">
         <name>Мультимейкер Rainberg RB-5408 4 в 1 вафельниця, бутербродниця, ліщина, гриль 2200Вт електрогриль</name>
         <categoryId>6300404</categoryId>
         <price>1290</price>
@@ -4399,7 +4399,7 @@
         <picture>https://www.websklad.biz.ua/storage/31374/e4cukyavypeuayyfv.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/31381/4ekuyavypkeapfvy.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/31389/euyavfukauvyfmayv.jpg</picture>
-        <quantity_in_stock>1</quantity_in_stock>
+        <quantity_in_stock>0</quantity_in_stock>
         <description><![CDATA[<p>У верхній частині корпусу розташовані два індикатори, які повідомлять про підключення пристрою з електромережі, а також про досягнення оптимального нагріву для приготування. На ручці електроприладу передбачений спеціальний затиск, за допомогою якого ви гарантовано рівномірно просмажите сендвіч, оскільки він щільно прилягатиме до обох нагрітих зон. Пластини мають рифлену форму, що в тандемі з антипригарним покриттям забезпечує випаровування соків, які стікають у спеціальні канавки і не прилипають до їжі, завдяки чому вона виходить соковитою, але не жирною. Прилад має потужність 2200 Ватт, два індикатори роботи, автоматичний термостат, що забезпечує постійну підтримку температури та захист від перегріву. Має 4 види насадок (знімних форм): "Вафлі гофре" - приготування ароматних брюссельських вафель, які стануть чудовим десертом, або замінять на сніданок звичні оладки. "Сендвічі" ― використовуючи тостерний хліб прямокутної форми, ви приготуєте справжні англійські сендвічі зі всілякими начинками. Під час приготування вони поділяються на гарні трикутні шматочки. "Гриль" - універсальна насадка. Її ребриста поверхня створює апетитний малюнок у вигляді смуг. Підрум'янити сосиски, шматочки хліба, лаваш і навіть приготувати яєчню – ті небагато речей, які може справжній гриль. "Горішниця" - дозволить насолодитися десертом родом із дитинства. Приготування печива "горішки" не триватиме багато часу.</p>
 <p><strong>Характеристики</strong>: Мультимейкер Rainberg RB-5408 4в1 вафельниця, бутербродниця, горішниця, гриль 2200 Вт</p>
 <ul>
@@ -5226,7 +5226,7 @@
         <param name="Тип аккумулятора">Li-Ion</param>
       </offer>
       <offer id="345687" available="true">
-        <name>Тример для бороди та вусів VGR V-989 7000 об. Машинка для стрижки, окантування кераміка+сталь. Колір чорний</name>
+        <name>Тример для бороди та вусів VGR V-989 7000 об. Машинка для стрижки, окантування кераміка сталь Black</name>
         <categoryId>28290204</categoryId>
         <price>690</price>
         <currencyId>UAH</currencyId>
@@ -5276,12 +5276,12 @@
         <keyword>Тример для бороди та вусів VGR V-989 7000 об</keyword>
         <keyword>Триммер для бороды и усов VGR V-989 7000 об</keyword>
         <keyword>Машинка для стрижки</keyword>
-        <keyword>окантування кераміка+сталь</keyword>
-        <keyword>окантовки керамика+сталь</keyword>
+        <keyword>окантування кераміка сталь Black</keyword>
+        <keyword>окантовки керамика сталь Black</keyword>
         <keyword>Тример для бороди та вусів</keyword>
         <keyword>Триммер для бороды и усов</keyword>
         <keyword>Тример</keyword>
-        <keywords>Тример для бороди, Триммер для бороды, Тример для бороди та вусів VGR V-989 7000 об, Триммер для бороды и усов VGR V-989 7000 об, Машинка для стрижки, окантування кераміка+сталь, окантовки керамика+сталь, Тример для бороди та вусів, Триммер для бороды и усов, Тример</keywords>
+        <keywords>Тример для бороди, Триммер для бороды, Тример для бороди та вусів VGR V-989 7000 об, Триммер для бороды и усов VGR V-989 7000 об, Машинка для стрижки, окантування кераміка сталь Black, окантовки керамика сталь Black, Тример для бороди та вусів, Триммер для бороды и усов, Тример</keywords>
         <param name="Производитель">VGR</param>
         <param name="Тип питания">Аккумулятор, Сеть 220 В</param>
         <param name="Цвет корпуса">Черный</param>
@@ -5457,7 +5457,7 @@
         <param name="Тип питания">Сеть 220 В</param>
       </offer>
       <offer id="377200" available="true">
-        <name>Професійний фен для волосся VGR V-431 потужністю 1600-1800 Вт із режимом холодного повітря. Колір: червоний</name>
+        <name>Професійний фен для волосся VGR V-431 потужністю 1600-1800 Вт із режимом холодного повітря Red</name>
         <categoryId>617</categoryId>
         <price>920</price>
         <currencyId>UAH</currencyId>
@@ -6528,7 +6528,7 @@
         <param name="Тип">Термопот</param>
       </offer>
       <offer id="460688" available="true">
-        <name>Акумуляторна переносна колонка TG652 5W з RGB підсвічуванням та ремінцем, блютуз колонка. Колір: синій</name>
+        <name>Акумуляторна переносна колонка TG652 5W з RGB підсвічуванням та ремінцем, блютуз колонка Blue</name>
         <categoryId>6371101</categoryId>
         <price>540</price>
         <currencyId>UAH</currencyId>
@@ -6575,13 +6575,13 @@
         <keyword>Аккумуляторная переносная колонка</keyword>
         <keyword>Акумуляторна переносна колонка TG652 5W з RGB</keyword>
         <keyword>Аккумуляторная переносная колонка TG652 5W с RGB</keyword>
-        <keyword>блютуз колонка</keyword>
+        <keyword>блютуз колонка Blue</keyword>
         <keyword>Акумуляторна переносна колонка TG652</keyword>
         <keyword>Аккумуляторная переносная колонка TG652</keyword>
         <keyword>Акумуляторна переносна колонка TG652 5W</keyword>
         <keyword>Аккумуляторная переносная колонка TG652 5W</keyword>
         <keyword>Акумуляторна переносна</keyword>
-        <keywords>Акумуляторна переносна колонка, Аккумуляторная переносная колонка, Акумуляторна переносна колонка TG652 5W з RGB, Аккумуляторная переносная колонка TG652 5W с RGB, блютуз колонка, Акумуляторна переносна колонка TG652, Аккумуляторная переносная колонка TG652, Акумуляторна переносна колонка TG652 5W, Аккумуляторная переносная колонка TG652 5W, Акумуляторна переносна</keywords>
+        <keywords>Акумуляторна переносна колонка, Аккумуляторная переносная колонка, Акумуляторна переносна колонка TG652 5W з RGB, Аккумуляторная переносная колонка TG652 5W с RGB, блютуз колонка Blue, Акумуляторна переносна колонка TG652, Аккумуляторная переносная колонка TG652, Акумуляторна переносна колонка TG652 5W, Аккумуляторная переносная колонка TG652 5W, Акумуляторна переносна</keywords>
         <param name="Производитель">T&amp;G</param>
         <param name="Цвет корпуса">Синий</param>
         <param name="Суммарная мощность звука">5</param>
@@ -6754,7 +6754,7 @@
         <param name="Материал корпуса">Пластик</param>
       </offer>
       <offer id="460718" available="true">
-        <name>Портативна колонка TG642 з RGB підсвічуванням та ремінцем, колонка для вечірки. Колір: камуфляж</name>
+        <name>Портативна колонка TG642 з RGB підсвічуванням та ремінцем, колонка для вечірки CAMO</name>
         <categoryId>6371101</categoryId>
         <price>690</price>
         <currencyId>UAH</currencyId>
@@ -6809,13 +6809,13 @@
         <keyword>Портативная колонка TG642</keyword>
         <keyword>Портативна колонка TG642 з RGB підсвічуванням</keyword>
         <keyword>Портативная колонка TG642 с RGB подсветкой</keyword>
-        <keyword>колонка для вечірки</keyword>
-        <keyword>колонка для вечеринки</keyword>
+        <keyword>колонка для вечірки CAMO</keyword>
+        <keyword>колонка для вечеринки CAMO</keyword>
         <keyword>Портативна колонка TG642 з RGB</keyword>
         <keyword>Портативная колонка TG642 с RGB</keyword>
         <keyword>Портативна колонка</keyword>
         <keyword>Портативная колонка</keyword>
-        <keywords>Портативна колонка TG642, Портативная колонка TG642, Портативна колонка TG642 з RGB підсвічуванням, Портативная колонка TG642 с RGB подсветкой, колонка для вечірки, колонка для вечеринки, Портативна колонка TG642 з RGB, Портативная колонка TG642 с RGB, Портативна колонка, Портативная колонка</keywords>
+        <keywords>Портативна колонка TG642, Портативная колонка TG642, Портативна колонка TG642 з RGB підсвічуванням, Портативная колонка TG642 с RGB подсветкой, колонка для вечірки CAMO, колонка для вечеринки CAMO, Портативна колонка TG642 з RGB, Портативная колонка TG642 с RGB, Портативна колонка, Портативная колонка</keywords>
         <param name="Производитель">T&amp;G</param>
         <param name="Цвет корпуса">Зеленый</param>
         <param name="Суммарная мощность звука">5</param>
@@ -6832,7 +6832,7 @@
         <param name="Материал корпуса">Пластик</param>
       </offer>
       <offer id="460745" available="true">
-        <name>Портативна Bluetooth колонка TG619C FM-радіо USB/TF з ремінцем, колонка з акумулятором. Колір: зелений</name>
+        <name>Портативна Bluetooth колонка TG619C FM-радіо USB/TF з ремінцем, колонка з акумулятором Green</name>
         <categoryId>6371101</categoryId>
         <price>600</price>
         <currencyId>UAH</currencyId>
@@ -6885,13 +6885,13 @@
         <keyword>Портативная Bluetooth колонка</keyword>
         <keyword>Портативна Bluetooth колонка TG619C FM-радіо</keyword>
         <keyword>Портативная Bluetooth колонка TG619C FM-радио</keyword>
-        <keyword>колонка з акумулятором</keyword>
-        <keyword>колонка с аккумулятором</keyword>
+        <keyword>колонка з акумулятором Green</keyword>
+        <keyword>колонка с аккумулятором Green</keyword>
         <keyword>Портативна Bluetooth колонка TG619C</keyword>
         <keyword>Портативная Bluetooth колонка TG619C</keyword>
         <keyword>Портативна Bluetooth</keyword>
         <keyword>Портативная Bluetooth</keyword>
-        <keywords>Портативна Bluetooth колонка, Портативная Bluetooth колонка, Портативна Bluetooth колонка TG619C FM-радіо, Портативная Bluetooth колонка TG619C FM-радио, колонка з акумулятором, колонка с аккумулятором, Портативна Bluetooth колонка TG619C, Портативная Bluetooth колонка TG619C, Портативна Bluetooth, Портативная Bluetooth</keywords>
+        <keywords>Портативна Bluetooth колонка, Портативная Bluetooth колонка, Портативна Bluetooth колонка TG619C FM-радіо, Портативная Bluetooth колонка TG619C FM-радио, колонка з акумулятором Green, колонка с аккумулятором Green, Портативна Bluetooth колонка TG619C, Портативная Bluetooth колонка TG619C, Портативна Bluetooth, Портативная Bluetooth</keywords>
         <param name="Производитель">T&amp;G</param>
         <param name="Цвет корпуса">Зелёный</param>
         <param name="Суммарная мощность звука">5</param>
@@ -6908,7 +6908,7 @@
         <param name="Материал корпуса">Пластик</param>
       </offer>
       <offer id="462608" available="true">
-        <name>Портативна Bluetooth колонка TG658 8W з RGB підсвічуванням, акумуляторна переносна колонка. Колір: синій</name>
+        <name>Портативна Bluetooth колонка TG658 8W з RGB підсвічуванням, акумуляторна переносна колонка Blue</name>
         <categoryId>6371101</categoryId>
         <price>540</price>
         <currencyId>UAH</currencyId>
@@ -6955,13 +6955,13 @@
         <keyword>Портативная Bluetooth колонка</keyword>
         <keyword>Портативна Bluetooth колонка TG658 8W з RGB</keyword>
         <keyword>Портативная Bluetooth колонка TG658 8W с RGB</keyword>
-        <keyword>акумуляторна переносна колонка</keyword>
-        <keyword>аккумуляторная переносная колонка</keyword>
+        <keyword>акумуляторна переносна колонка Blue</keyword>
+        <keyword>аккумуляторная переносная колонка Blue</keyword>
         <keyword>Портативна Bluetooth колонка TG658</keyword>
         <keyword>Портативная Bluetooth колонка TG658</keyword>
         <keyword>Портативна Bluetooth колонка TG658 8W</keyword>
         <keyword>Портативная Bluetooth колонка TG658 8W</keyword>
-        <keywords>Портативна Bluetooth колонка, Портативная Bluetooth колонка, Портативна Bluetooth колонка TG658 8W з RGB, Портативная Bluetooth колонка TG658 8W с RGB, акумуляторна переносна колонка, аккумуляторная переносная колонка, Портативна Bluetooth колонка TG658, Портативная Bluetooth колонка TG658, Портативна Bluetooth колонка TG658 8W, Портативная Bluetooth колонка TG658 8W</keywords>
+        <keywords>Портативна Bluetooth колонка, Портативная Bluetooth колонка, Портативна Bluetooth колонка TG658 8W з RGB, Портативная Bluetooth колонка TG658 8W с RGB, акумуляторна переносна колонка Blue, аккумуляторная переносная колонка Blue, Портативна Bluetooth колонка TG658, Портативная Bluetooth колонка TG658, Портативна Bluetooth колонка TG658 8W, Портативная Bluetooth колонка TG658 8W</keywords>
         <param name="Производитель">T&amp;G</param>
         <param name="Цвет корпуса">Синий</param>
         <param name="Суммарная мощность звука">5</param>
@@ -6978,7 +6978,7 @@
         <param name="Материал корпуса">Пластик</param>
       </offer>
       <offer id="462609" available="true">
-        <name>Портативна Bluetooth колонка TG658 8W з RGB підсвічуванням, Гучна блютуз колонка. Колір: камуфляж</name>
+        <name>Портативна Bluetooth колонка TG658 8W з RGB підсвічуванням, Гучна блютуз колонка CAMO</name>
         <categoryId>6371101</categoryId>
         <price>540</price>
         <currencyId>UAH</currencyId>
@@ -7025,13 +7025,13 @@
         <keyword>Портативная Bluetooth колонка</keyword>
         <keyword>Портативна Bluetooth колонка TG658 8W з RGB</keyword>
         <keyword>Портативная Bluetooth колонка TG658 8W с RGB</keyword>
-        <keyword>Гучна блютуз колонка</keyword>
-        <keyword>Громкая блютуз колонка</keyword>
+        <keyword>Гучна блютуз колонка CAMO</keyword>
+        <keyword>Громкая блютуз колонка CAMO</keyword>
         <keyword>Портативна Bluetooth колонка TG658</keyword>
         <keyword>Портативная Bluetooth колонка TG658</keyword>
         <keyword>Портативна Bluetooth колонка TG658 8W</keyword>
         <keyword>Портативная Bluetooth колонка TG658 8W</keyword>
-        <keywords>Портативна Bluetooth колонка, Портативная Bluetooth колонка, Портативна Bluetooth колонка TG658 8W з RGB, Портативная Bluetooth колонка TG658 8W с RGB, Гучна блютуз колонка, Громкая блютуз колонка, Портативна Bluetooth колонка TG658, Портативная Bluetooth колонка TG658, Портативна Bluetooth колонка TG658 8W, Портативная Bluetooth колонка TG658 8W</keywords>
+        <keywords>Портативна Bluetooth колонка, Портативная Bluetooth колонка, Портативна Bluetooth колонка TG658 8W з RGB, Портативная Bluetooth колонка TG658 8W с RGB, Гучна блютуз колонка CAMO, Громкая блютуз колонка CAMO, Портативна Bluetooth колонка TG658, Портативная Bluetooth колонка TG658, Портативна Bluetooth колонка TG658 8W, Портативная Bluetooth колонка TG658 8W</keywords>
         <param name="Производитель">T&amp;G</param>
         <param name="Цвет корпуса">Камуфляж</param>
         <param name="Суммарная мощность звука">5</param>
@@ -7118,7 +7118,7 @@
         <param name="Материал корпуса">Пластик</param>
       </offer>
       <offer id="462612" available="true">
-        <name>Портативна Bluetooth колонка TG658 8W з RGB підсвічуванням, колонка для вечірки. Колір: червоний</name>
+        <name>Портативна Bluetooth колонка TG658 8W з RGB підсвічуванням, колонка для вечірки Red</name>
         <categoryId>6371101</categoryId>
         <price>540</price>
         <currencyId>UAH</currencyId>
@@ -7165,13 +7165,13 @@
         <keyword>Портативная Bluetooth колонка</keyword>
         <keyword>Портативна Bluetooth колонка TG658 8W з RGB</keyword>
         <keyword>Портативная Bluetooth колонка TG658 8W с RGB</keyword>
-        <keyword>колонка для вечірки</keyword>
-        <keyword>колонка для вечеринки</keyword>
+        <keyword>колонка для вечірки Red</keyword>
+        <keyword>колонка для вечеринки Red</keyword>
         <keyword>Портативна Bluetooth колонка TG658</keyword>
         <keyword>Портативная Bluetooth колонка TG658</keyword>
         <keyword>Портативна Bluetooth колонка TG658 8W</keyword>
         <keyword>Портативная Bluetooth колонка TG658 8W</keyword>
-        <keywords>Портативна Bluetooth колонка, Портативная Bluetooth колонка, Портативна Bluetooth колонка TG658 8W з RGB, Портативная Bluetooth колонка TG658 8W с RGB, колонка для вечірки, колонка для вечеринки, Портативна Bluetooth колонка TG658, Портативная Bluetooth колонка TG658, Портативна Bluetooth колонка TG658 8W, Портативная Bluetooth колонка TG658 8W</keywords>
+        <keywords>Портативна Bluetooth колонка, Портативная Bluetooth колонка, Портативна Bluetooth колонка TG658 8W з RGB, Портативная Bluetooth колонка TG658 8W с RGB, колонка для вечірки Red, колонка для вечеринки Red, Портативна Bluetooth колонка TG658, Портативная Bluetooth колонка TG658, Портативна Bluetooth колонка TG658 8W, Портативная Bluetooth колонка TG658 8W</keywords>
         <param name="Производитель">T&amp;G</param>
         <param name="Цвет корпуса">Красный</param>
         <param name="Суммарная мощность звука">5</param>
@@ -7744,7 +7744,7 @@
         <param name="Тип аккумулятора">Li-Ion</param>
       </offer>
       <offer id="481408" available="true">
-        <name>Машинка для стрижки волосся та бороди професійна VGR V-699 з насадками та LED дисплеєм. Колір: чорний</name>
+        <name>Машинка для стрижки волосся та бороди професійна VGR V-699 з насадками та LED дисплеєм Black</name>
         <categoryId>28290204</categoryId>
         <price>800</price>
         <currencyId>UAH</currencyId>
@@ -8012,7 +8012,7 @@
         <param name="Тип аккумулятора">Li-Ion</param>
       </offer>
       <offer id="481539" available="true">
-        <name>Дуже тиха бездротова машинка для стрижки волосся дітей VGR V-150 з насадками. Колір: синій</name>
+        <name>Дуже тиха бездротова машинка для стрижки волосся дітей VGR V-150 з насадками Blue</name>
         <categoryId>28290204</categoryId>
         <price>600</price>
         <currencyId>UAH</currencyId>
@@ -8069,72 +8069,6 @@
         <keyword>Очень тихая</keyword>
         <keyword>Очень</keyword>
         <keywords>Дуже тиха бездротова, Очень тихая беспроводная, Дуже тиха бездротова машинка для стрижки волосся, Очень тихая беспроводная машинка для стрижки, Дуже тиха бездротова машинка, Очень тихая беспроводная машинка, Дуже тиха, Очень тихая, Очень</keywords>
-      </offer>
-      <offer id="482044" available="false">
-        <name>Фен щітка для сушіння волосся, що обертається Gemei GM-4829, Стайлер для укладання, браш повітряний, плойка гребінець</name>
-        <categoryId>617</categoryId>
-        <price>800</price>
-        <currencyId>UAH</currencyId>
-        <vendorCode>ws59198</vendorCode>
-        <picture>https://www.websklad.biz.ua/storage/41841/4twesgdaetrsgaesfsd.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/41848/3twesdgagesaeeaws.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/41854/e3cuypkeuypeyapukyfv.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/41859/avyfau3cevyfkeuypvf.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/41863/ceupiavpeppcueifpfavi.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/41868/3cepkipfufivauvifavi.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/41876/re3uippukpkuivfaviaucje.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/41883/4twesggsaetfdas.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/41901/tgesdagsadfer.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/41911/tesfdgagdegsaeae.jpg</picture>
-        <quantity_in_stock>0</quantity_in_stock>
-        <description><![CDATA[<ul>
-<li>Тип Стайлери - повітряні</li>
-<li>Споживана потужність - 800 Вт</li>
-<li>Тип живлення Мережа - 220 В</li>
-<li>Кількість насадок - 2</li>
-<li>Кількість режимів роботи - 4</li>
-<li>Терморегулятор - Так</li>
-<li>Керамічне покриття - Так</li>
-<li>Колір корпусу - Червоний</li>
-</ul>
-<p>Стайлер для укладання + фен Hot air Styler Gemei GM-4829 &ndash; відмінний помічник у створенні абсолютно будь-якої зачіски різної складності, для будь-якого типу волосся і для будь-якого заходу.
-<p>Стайлер для укладання Gemei GM-4829 &ndash; найзамінніша річ для кожної дівчини, яка стежить за собою і завжди хоче виглядати дивно, не залежно йде вона на заняття до університету чи на урочистий захід.</p>
-<p>Стайлер включає все найнеобхідніше для створення від найпростіших зачісок, наприклад укладання, до вечірніх образів, з ідеальними локонами. Фен-щітка має в комплекті різні насадки, які допоможуть створити образ для будь-якої події або просто висушити голову після душу</p>
-<p><strong>Особливості:</strong></p>
-<ul>
-<li>потужний фен, який має 2 швидкості та 2 температурні режими, а також захист від перегріву;</li>
-<li>різні насадки, концентратор, щипці для локонів, підйомник для створення об'єму, прасок, 3 круглі гребінці різних розмірів, конусна насадка, гребінець для витягування волосся;</li>
-<li>працює стайлер від мережі, а також оснащений довгим мережевим кабелем, який біля основи, має можливість крутитися на 360 градусів, чим не сковуватиме Ваші рухи;</li>
-<li>кожна насадка і сам фен &ndash; виконані з високоякісного протиударного пластику, що дає можливість фену-щітці служити Вам довгі роки;</li>
-<li>всі кнопки та гойдалки управління феном, розташовані на зовнішній стороні фена, саме в тому місці, де розташовується великий палець, що дуже зручно та практично для сліпого налаштування стайлера;</li>
-<li>стильний дизайн, який не залишить нікого байдужим до себе.</li>
-</ul>
-<p><strong>Характеристики:</strong></p>
-<ul>
-<li>Колір: червоний</li>
-<li>Матеріал: кераміка, пластик</li>
-</ul>]]></description>
-        <keyword>Фен щітка</keyword>
-        <keyword>Фен щетка</keyword>
-        <keyword>Фен щітка для сушіння волосся</keyword>
-        <keyword>Фен щетка для сушки волос вращающейся Gemei</keyword>
-        <keyword>що обертається Gemei GM-4829</keyword>
-        <keyword>Стайлер для укладки</keyword>
-        <keyword>Стайлер для укладання</keyword>
-        <keyword>браш воздушный</keyword>
-        <keyword>браш повітряний</keyword>
-        <keyword>плойка расческа</keyword>
-        <keywords>Фен щітка, Фен щетка, Фен щітка для сушіння волосся, Фен щетка для сушки волос вращающейся Gemei, що обертається Gemei GM-4829, Стайлер для укладки, Стайлер для укладання, браш воздушный, браш повітряний, плойка расческа</keywords>
-        <param name="Производитель">Gemei</param>
-        <param name="Тип">Стайлеры воздушные</param>
-        <param name="Потребляемая мощность">800</param>
-        <param name="Тип питания">Сеть 220 В</param>
-        <param name="Количество насадок">2</param>
-        <param name="Количество режимов работы">2</param>
-        <param name="Терморегулятор">Да</param>
-        <param name="Керамическое покрытие">Да</param>
-        <param name="Цвет корпуса">Красный</param>
-        <param name="Состояние">Новое</param>
       </offer>
       <offer id="482074" available="false">
         <name>Фен стайлер для укладання та завивки волосся VGR V-491 6в1 Professional 1000Вт Фен з насадками</name>
@@ -8908,7 +8842,7 @@
         <param name="Тип аккумулятора">Li-Ion</param>
       </offer>
       <offer id="504011" available="true">
-        <name>Машинка для стрижки волосся та бороди професійна VGR V-699 з насадками та LED дисплеєм. Колір: білий</name>
+        <name>Машинка для стрижки волосся та бороди професійна VGR V-699 з насадками та LED дисплеєм White</name>
         <categoryId>28290204</categoryId>
         <price>800</price>
         <currencyId>UAH</currencyId>
@@ -10187,7 +10121,7 @@
         <param name="Тип питания">Сеть 220 В</param>
       </offer>
       <offer id="559744" available="true">
-        <name>Професійна акумуляторна машинка для стрижки VGR V-009 тример для бороди та вусів. Колір: зелений</name>
+        <name>Професійна акумуляторна машинка для стрижки VGR V-009 тример для бороди та вусів Green</name>
         <categoryId>28290204</categoryId>
         <price>650</price>
         <currencyId>UAH</currencyId>
@@ -11814,7 +11748,7 @@
         <param name="Тип управления">Механическое</param>
       </offer>
       <offer id="595730" available="true">
-        <name>Бездротові навушники LX-10 TWS Earbuds з LED дисплеєм Bluetooth бездротові навушники затички. Колір: чорний</name>
+        <name>Бездротові навушники LX-10 TWS Earbuds з LED дисплеєм Bluetooth бездротові навушники затички Black</name>
         <categoryId>63715</categoryId>
         <price>690</price>
         <currencyId>UAH</currencyId>
@@ -11886,7 +11820,7 @@
         <param name="Максимальная воспроизводимая частота">20000 Гц</param>
       </offer>
       <offer id="596149" available="true">
-        <name>Навушники бездротові LX-10 TWS Earbuds з LED дисплеєм, Bluetooth гарнітури, Вакуумні навушники. Колір: білий</name>
+        <name>Навушники бездротові LX-10 TWS Earbuds з LED дисплеєм, Bluetooth гарнітури вакуумні White</name>
         <categoryId>63715</categoryId>
         <price>690</price>
         <currencyId>UAH</currencyId>
@@ -11938,13 +11872,13 @@
         <keyword>Наушники беспроводные LX-10</keyword>
         <keyword>Навушники бездротові LX-10 TWS Earbuds з LED</keyword>
         <keyword>Наушники беспроводные LX-10 TWS Earbuds с LED</keyword>
-        <keyword>Bluetooth гарнітури</keyword>
-        <keyword>Блютуз гарнитуры</keyword>
-        <keyword>Вакуумні навушники</keyword>
-        <keyword>Вакуумные наушники</keyword>
+        <keyword>Bluetooth гарнітури вакуумні White</keyword>
+        <keyword>Блютуз гарнитуры вакуумные White</keyword>
         <keyword>Навушники бездротові LX-10 TWS</keyword>
         <keyword>Наушники беспроводные LX-10 TWS</keyword>
-        <keywords>Навушники бездротові LX-10, Наушники беспроводные LX-10, Навушники бездротові LX-10 TWS Earbuds з LED, Наушники беспроводные LX-10 TWS Earbuds с LED, Bluetooth гарнітури, Блютуз гарнитуры, Вакуумні навушники, Вакуумные наушники, Навушники бездротові LX-10 TWS, Наушники беспроводные LX-10 TWS</keywords>
+        <keyword>Навушники бездротові LX-10 TWS Earbuds</keyword>
+        <keyword>Наушники беспроводные LX-10 TWS Earbuds</keyword>
+        <keywords>Навушники бездротові LX-10, Наушники беспроводные LX-10, Навушники бездротові LX-10 TWS Earbuds з LED, Наушники беспроводные LX-10 TWS Earbuds с LED, Bluetooth гарнітури вакуумні White, Блютуз гарнитуры вакуумные White, Навушники бездротові LX-10 TWS, Наушники беспроводные LX-10 TWS, Навушники бездротові LX-10 TWS Earbuds, Наушники беспроводные LX-10 TWS Earbuds</keywords>
         <param name="Страна производитель">Китай</param>
         <param name="Цвет">Белый</param>
         <param name="Производитель">TWS Automation</param>
@@ -14980,7 +14914,7 @@
         <param name="Тип аккумулятора">Li-Ion</param>
       </offer>
       <offer id="634164" available="true">
-        <name>Тример VGR V-996 GREEN. Колір: зелений</name>
+        <name>Тример VGR V-996 GREEN</name>
         <categoryId>28290204</categoryId>
         <price>690</price>
         <currencyId>UAH</currencyId>
@@ -15790,7 +15724,7 @@
         <param name="Состояние">Новое</param>
       </offer>
       <offer id="634365" available="true">
-        <name>Епілятор VGR 2 до 1 V-758. Колір: зелений</name>
+        <name>Епілятор VGR 2 до 1 V-758 Green</name>
         <categoryId>3314</categoryId>
         <price>690</price>
         <currencyId>UAH</currencyId>
@@ -15849,15 +15783,15 @@
 </ul>]]></description>
         <keyword>Епілятор VGR</keyword>
         <keyword>Эпилятор VGR</keyword>
-        <keyword>Епілятор VGR 2 до 1 V-758</keyword>
-        <keyword>Эпилятор VGR 2 в 1 V-758</keyword>
+        <keyword>Епілятор VGR 2 до 1 V-758 Green</keyword>
+        <keyword>Эпилятор VGR 2 в 1 V-758 Green</keyword>
         <keyword>Епілятор</keyword>
         <keyword>Эпилятор</keyword>
         <keyword>Епілятор VGR 2 эпилятор</keyword>
         <keyword>Эпилятор VGR 2 зелёный</keyword>
         <keyword>Епілятор VGR эпилятор</keyword>
         <keyword>Эпилятор VGR зелёный</keyword>
-        <keywords>Епілятор VGR, Эпилятор VGR, Епілятор VGR 2 до 1 V-758, Эпилятор VGR 2 в 1 V-758, Епілятор, Эпилятор, Епілятор VGR 2 эпилятор, Эпилятор VGR 2 зелёный, Епілятор VGR эпилятор, Эпилятор VGR зелёный</keywords>
+        <keywords>Епілятор VGR, Эпилятор VGR, Епілятор VGR 2 до 1 V-758 Green, Эпилятор VGR 2 в 1 V-758 Green, Епілятор, Эпилятор, Епілятор VGR 2 эпилятор, Эпилятор VGR 2 зелёный, Епілятор VGR эпилятор, Эпилятор VGR зелёный</keywords>
         <param name="Производитель">VGR</param>
         <param name="Цвет корпуса">Зелёный</param>
         <param name="Количество пинцетов">32</param>
@@ -15871,7 +15805,7 @@
         <param name="Состояние">Новое</param>
       </offer>
       <offer id="634456" available="true">
-        <name>Bluetooth-колонка TG396. Колір: чорний</name>
+        <name>Bluetooth-колонка TG396 Black</name>
         <categoryId>6371101</categoryId>
         <price>690</price>
         <currencyId>UAH</currencyId>
@@ -15912,16 +15846,17 @@
 <li>Час роботи без підзарядки: до 3 годин</li>
 <li>Динамік: діаметр 45 мм, потужність 5 Вт</li>
 <li>Частотний]]></description>
+        <keyword>Bluetooth-колонка TG396 Black</keyword>
         <keyword>Bluetooth-колонка TG396</keyword>
-        <keyword>Bluetooth-колонка TG396 T&amp;G</keyword>
+        <keyword>Bluetooth-колонка TG396 Black T&amp;G</keyword>
         <keyword>Bluetooth-колонка</keyword>
+        <keyword>Bluetooth-колонка TG396 Black черный</keyword>
         <keyword>Bluetooth-колонка TG396 черный</keyword>
+        <keyword>Bluetooth-колонка TG396 Black fm-приемник</keyword>
         <keyword>Bluetooth-колонка TG396 fm-приемник</keyword>
+        <keyword>Bluetooth-колонка TG396 Black стерео</keyword>
         <keyword>Bluetooth-колонка TG396 стерео</keyword>
-        <keyword>Bluetooth-колонка TG396 usb</keyword>
-        <keyword>Bluetooth-колонка TG396 microsd</keyword>
-        <keyword>Bluetooth-колонка TG396 пластик</keyword>
-        <keywords>Bluetooth-колонка TG396, Bluetooth-колонка TG396 T&amp;G, Bluetooth-колонка, Bluetooth-колонка TG396 черный, Bluetooth-колонка TG396 fm-приемник, Bluetooth-колонка TG396 стерео, Bluetooth-колонка TG396 usb, Bluetooth-колонка TG396 microsd, Bluetooth-колонка TG396 пластик</keywords>
+        <keywords>Bluetooth-колонка TG396 Black, Bluetooth-колонка TG396, Bluetooth-колонка TG396 Black T&amp;G, Bluetooth-колонка, Bluetooth-колонка TG396 Black черный, Bluetooth-колонка TG396 черный, Bluetooth-колонка TG396 Black fm-приемник, Bluetooth-колонка TG396 fm-приемник, Bluetooth-колонка TG396 Black стерео, Bluetooth-колонка TG396 стерео</keywords>
         <param name="Производитель">T&amp;G</param>
         <param name="Цвет корпуса">Черный</param>
         <param name="Суммарная мощность звука">5</param>
@@ -17346,7 +17281,7 @@
         <picture>https://www.websklad.biz.ua/storage/98409/reikvikkvi.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/98411/kpikvkivkkf.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/98413/reivrkikif.jpg</picture>
-        <quantity_in_stock>3</quantity_in_stock>
+        <quantity_in_stock>2</quantity_in_stock>
         <description><![CDATA[<p>Шейвер &nbsp;VGR V-308&nbsp;в стильному зеленому корпусі &mdash; це сучасне рішення для ідеального гоління без роздратування. Завдяки високоякісній 3D-сітковій системі і регульованому двигуну з частотою до 9000 об/хв, пристрій забезпечує виключно гладкий результат навіть у важкодоступних зонах.</p>
 <p>Професіонали гідно оцінять можливість&nbsp;плавного регулювання між трьома швидкостями (9000/8000/7000 об/хв)&nbsp;&mdash; індивідуальний підхід до кожного типу волосся. Потужний літій-іонний акумулятор ємністю 1200 мАч гарантує до 150 хвилин автономної роботи, а швидка зарядка за 2 години дозволяє завжди бути готовим до роботи.</p>
 <p>Працює як у бездротовому, так і в дротовому режимі, що робить його універсальним для салонного та домашнього використання. Інтелектуальний LCD-дисплей відображає всю важливу інформацію: рівень заряду, вибрану швидкість, статус батареї та процес зарядки.</p>
@@ -17538,7 +17473,7 @@
         <param name="Тип питания">Сеть 220 В</param>
       </offer>
       <offer id="681647" available="true">
-        <name>Електрична фен-щітка VGR V-489 стайлер для укладання волосся 1300 Вт. Колір: червоний</name>
+        <name>Електрична фен-щітка VGR V-489 стайлер для укладання волосся 1300Вт Red</name>
         <categoryId>617</categoryId>
         <price>2180</price>
         <currencyId>UAH</currencyId>
@@ -17674,7 +17609,7 @@
         <param name="Тип управления">Механическое</param>
       </offer>
       <offer id="687196" available="true">
-        <name>Набір VGR 2 в 1 V-001 V-977 GOLD, акумуляторна машинка для стрижки та триммер. Колір: золотий</name>
+        <name>Набір VGR 2 в 1 V-001 V-977 GOLD, акумуляторна машинка для стрижки та триммер Gold</name>
         <categoryId>28290204</categoryId>
         <price>4180</price>
         <currencyId>UAH</currencyId>
@@ -17721,13 +17656,13 @@
         <keyword>Набор VGR</keyword>
         <keyword>Набір VGR 2 в 1 V-001 V-977 GOLD</keyword>
         <keyword>Набор VGR 2 в 1 V-001 V-977 GOLD</keyword>
-        <keyword>акумуляторна машинка для стрижки та триммер</keyword>
-        <keyword>аккумуляторная машинка для стрижки и триммер</keyword>
+        <keyword>акумуляторна машинка для стрижки та триммер Gold</keyword>
+        <keyword>аккумуляторная машинка для стрижки и триммер Gold</keyword>
         <keyword>Набір</keyword>
         <keyword>Набор</keyword>
         <keyword>Набір VGR 2 набор для стрижки</keyword>
         <keyword>Набор VGR 2 набор для стрижки</keyword>
-        <keywords>Набір VGR, Набор VGR, Набір VGR 2 в 1 V-001 V-977 GOLD, Набор VGR 2 в 1 V-001 V-977 GOLD, акумуляторна машинка для стрижки та триммер, аккумуляторная машинка для стрижки и триммер, Набір, Набор, Набір VGR 2 набор для стрижки, Набор VGR 2 набор для стрижки</keywords>
+        <keywords>Набір VGR, Набор VGR, Набір VGR 2 в 1 V-001 V-977 GOLD, Набор VGR 2 в 1 V-001 V-977 GOLD, акумуляторна машинка для стрижки та триммер Gold, аккумуляторная машинка для стрижки и триммер Gold, Набір, Набор, Набір VGR 2 набор для стрижки, Набор VGR 2 набор для стрижки</keywords>
         <param name="Производитель">VGR</param>
         <param name="Тип питания">Аккумулятор</param>
         <param name="Цвет корпуса">Желтый</param>
@@ -17743,7 +17678,7 @@
         <param name="Тип аккумулятора">Li-Ion</param>
       </offer>
       <offer id="687198" available="true">
-        <name>Набір VGR 2 в 1 V-001 V-977 BLACK, акумуляторна машинка для стрижки та триммер. Колір: чорний</name>
+        <name>Набір VGR 2 в 1 V-001 V-977 BLACK, акумуляторна машинка для стрижки та триммер Black</name>
         <categoryId>28290204</categoryId>
         <price>4180</price>
         <currencyId>UAH</currencyId>
@@ -17790,13 +17725,13 @@
         <keyword>Набор VGR</keyword>
         <keyword>Набір VGR 2 в 1 V-001 V-977 BLACK</keyword>
         <keyword>Набор VGR 2 в 1 V-001 V-977 BLACK</keyword>
-        <keyword>акумуляторна машинка для стрижки та триммер</keyword>
-        <keyword>аккумуляторная машинка для стрижки и триммер</keyword>
+        <keyword>акумуляторна машинка для стрижки та триммер Black</keyword>
+        <keyword>аккумуляторная машинка для стрижки и триммер Black</keyword>
         <keyword>Набір</keyword>
         <keyword>Набор</keyword>
         <keyword>Набір VGR 2 набор для стрижки</keyword>
         <keyword>Набор VGR 2 набор для стрижки</keyword>
-        <keywords>Набір VGR, Набор VGR, Набір VGR 2 в 1 V-001 V-977 BLACK, Набор VGR 2 в 1 V-001 V-977 BLACK, акумуляторна машинка для стрижки та триммер, аккумуляторная машинка для стрижки и триммер, Набір, Набор, Набір VGR 2 набор для стрижки, Набор VGR 2 набор для стрижки</keywords>
+        <keywords>Набір VGR, Набор VGR, Набір VGR 2 в 1 V-001 V-977 BLACK, Набор VGR 2 в 1 V-001 V-977 BLACK, акумуляторна машинка для стрижки та триммер Black, аккумуляторная машинка для стрижки и триммер Black, Набір, Набор, Набір VGR 2 набор для стрижки, Набор VGR 2 набор для стрижки</keywords>
         <param name="Производитель">VGR</param>
         <param name="Тип питания">Аккумулятор</param>
         <param name="Цвет корпуса">Черный</param>
@@ -17941,7 +17876,7 @@
         <param name="Тип питания">Сеть 220 В</param>
       </offer>
       <offer id="692015" available="true">
-        <name>Акумуляторна машинка для стрижки VGR V-026 GOLD. Колір: золотий</name>
+        <name>Акумуляторна машинка для стрижки VGR V-026 Gold</name>
         <categoryId>28290204</categoryId>
         <price>2130</price>
         <currencyId>UAH</currencyId>
@@ -17981,16 +17916,16 @@
 </ul>]]></description>
         <keyword>Акумуляторна машинка</keyword>
         <keyword>Аккумуляторная машинка</keyword>
-        <keyword>Акумуляторна машинка для стрижки VGR V-026 GOLD</keyword>
-        <keyword>Аккумуляторная машинка для стрижки VGR V-026 GOLD</keyword>
+        <keyword>Акумуляторна машинка для стрижки VGR V-026 Gold</keyword>
+        <keyword>Аккумуляторная машинка для стрижки VGR V-026 Gold</keyword>
         <keyword>Акумуляторна машинка для стрижки</keyword>
         <keyword>Аккумуляторная машинка для стрижки</keyword>
         <keyword>Акумуляторна машинка для стрижки VGR</keyword>
         <keyword>Аккумуляторная машинка для стрижки VGR</keyword>
-        <keywords>Акумуляторна машинка, Аккумуляторная машинка, Акумуляторна машинка для стрижки VGR V-026 GOLD, Аккумуляторная машинка для стрижки VGR V-026 GOLD, Акумуляторна машинка для стрижки, Аккумуляторная машинка для стрижки, Акумуляторна машинка для стрижки VGR, Аккумуляторная машинка для стрижки VGR</keywords>
+        <keywords>Акумуляторна машинка, Аккумуляторная машинка, Акумуляторна машинка для стрижки VGR V-026 Gold, Аккумуляторная машинка для стрижки VGR V-026 Gold, Акумуляторна машинка для стрижки, Аккумуляторная машинка для стрижки, Акумуляторна машинка для стрижки VGR, Аккумуляторная машинка для стрижки VGR</keywords>
       </offer>
       <offer id="692017" available="true">
-        <name>Професійна машинка для стрижки волосся VGR V-001 з дисплеєм 9000 об/хв та 10 насадками. Колір: зелений</name>
+        <name>Професійна машинка для стрижки волосся VGR V-001 з дисплеєм 9000 об/хв та 10 насадками Green</name>
         <categoryId>28290204</categoryId>
         <price>2800</price>
         <currencyId>UAH</currencyId>
@@ -18069,7 +18004,7 @@
         <param name="Призначення">Для стрижки голови</param>
       </offer>
       <offer id="692023" available="true">
-        <name>Машинка для стрижки волосся акумуляторна Professional Turbo з різними насадками VGR V-003. Колір: жовтий</name>
+        <name>Машинка для стрижки волосся акумуляторна Professional Turbo з різними насадками VGR V-003 Yellow</name>
         <categoryId>28290204</categoryId>
         <price>1680</price>
         <currencyId>UAH</currencyId>
@@ -18145,7 +18080,7 @@
         <param name="Колір">Чорний</param>
       </offer>
       <offer id="692026" available="true">
-        <name>Професійна акумуляторна машинка для стрижки VGR V-009 тример для бороди та вусів. Колір: золотий</name>
+        <name>Професійна акумуляторна машинка для стрижки VGR V-009 тример для бороди та вусів Gold</name>
         <categoryId>28290204</categoryId>
         <price>650</price>
         <currencyId>UAH</currencyId>
@@ -18298,7 +18233,7 @@
         <param name="Призначення">Для тіла</param>
       </offer>
       <offer id="692032" available="true">
-        <name>Акумуляторна машинка для стрижки VGR V-026 RED. Колір: червоний</name>
+        <name>Акумуляторна машинка для стрижки VGR V-026 Red</name>
         <categoryId>28290204</categoryId>
         <price>2130</price>
         <currencyId>UAH</currencyId>
@@ -18338,15 +18273,15 @@
 </ul>]]></description>
         <keyword>Акумуляторна машинка</keyword>
         <keyword>Аккумуляторная машинка</keyword>
-        <keyword>Акумуляторна машинка для стрижки VGR V-026 RED</keyword>
-        <keyword>Аккумуляторная машинка для стрижки VGR V-026 RED</keyword>
+        <keyword>Акумуляторна машинка для стрижки VGR V-026 Red</keyword>
+        <keyword>Аккумуляторная машинка для стрижки VGR V-026 Red</keyword>
         <keyword>Акумуляторна машинка для стрижки</keyword>
         <keyword>Аккумуляторная машинка для стрижки</keyword>
         <keyword>Акумуляторна машинка для стрижки VGR</keyword>
         <keyword>Аккумуляторная машинка для стрижки VGR</keyword>
         <keyword>Акумуляторна машинка vgr</keyword>
         <keyword>Аккумуляторная машинка vgr</keyword>
-        <keywords>Акумуляторна машинка, Аккумуляторная машинка, Акумуляторна машинка для стрижки VGR V-026 RED, Аккумуляторная машинка для стрижки VGR V-026 RED, Акумуляторна машинка для стрижки, Аккумуляторная машинка для стрижки, Акумуляторна машинка для стрижки VGR, Аккумуляторная машинка для стрижки VGR, Акумуляторна машинка vgr, Аккумуляторная машинка vgr</keywords>
+        <keywords>Акумуляторна машинка, Аккумуляторная машинка, Акумуляторна машинка для стрижки VGR V-026 Red, Аккумуляторная машинка для стрижки VGR V-026 Red, Акумуляторна машинка для стрижки, Аккумуляторная машинка для стрижки, Акумуляторна машинка для стрижки VGR, Аккумуляторная машинка для стрижки VGR, Акумуляторна машинка vgr, Аккумуляторная машинка vgr</keywords>
         <param name="Виробник">VGR</param>
         <param name="Країна виробник">Китай</param>
         <param name="Стан">Новий</param>
@@ -18373,7 +18308,7 @@
         <picture>https://www.websklad.biz.ua/storage/88413/jtgdshdshgsda.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/88415/jfghfdhrssddf.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/88417/jfghsddts.jpg</picture>
-        <quantity_in_stock>4</quantity_in_stock>
+        <quantity_in_stock>3</quantity_in_stock>
         <description><![CDATA[<h2><span><strong>Переваги:</strong></span></h2>
 <ul>
 <li>Ергономічний дизайн</li>
@@ -18437,7 +18372,7 @@
         <param name="Колір">Чорний</param>
       </offer>
       <offer id="692063" available="true">
-        <name>Акумуляторна машинка для стрижки VGR V-662 Колір: золотий</name>
+        <name>Акумуляторна машинка для стрижки VGR V-662 Gold</name>
         <categoryId>28290204</categoryId>
         <price>2010</price>
         <currencyId>UAH</currencyId>
@@ -18476,16 +18411,16 @@
 </ul>]]></description>
         <keyword>Акумуляторна машинка</keyword>
         <keyword>Аккумуляторная машинка</keyword>
-        <keyword>Акумуляторна машинка для стрижки VGR V-662 Колір:</keyword>
-        <keyword>Аккумуляторная машинка для стрижки VGR V-662</keyword>
+        <keyword>Акумуляторна машинка для стрижки VGR V-662 Gold</keyword>
+        <keyword>Аккумуляторная машинка для стрижки VGR V-662 Gold</keyword>
         <keyword>Акумуляторна машинка для стрижки</keyword>
         <keyword>Аккумуляторная машинка для стрижки</keyword>
         <keyword>Акумуляторна машинка для стрижки VGR</keyword>
         <keyword>Аккумуляторная машинка для стрижки VGR</keyword>
-        <keywords>Акумуляторна машинка, Аккумуляторная машинка, Акумуляторна машинка для стрижки VGR V-662 Колір:, Аккумуляторная машинка для стрижки VGR V-662, Акумуляторна машинка для стрижки, Аккумуляторная машинка для стрижки, Акумуляторна машинка для стрижки VGR, Аккумуляторная машинка для стрижки VGR</keywords>
+        <keywords>Акумуляторна машинка, Аккумуляторная машинка, Акумуляторна машинка для стрижки VGR V-662 Gold, Аккумуляторная машинка для стрижки VGR V-662 Gold, Акумуляторна машинка для стрижки, Аккумуляторная машинка для стрижки, Акумуляторна машинка для стрижки VGR, Аккумуляторная машинка для стрижки VGR</keywords>
       </offer>
       <offer id="692064" available="true">
-        <name>Акумуляторна машинка для стрижки VGR V-662 Колір: зелений</name>
+        <name>Акумуляторна машинка для стрижки VGR V-662 Green</name>
         <categoryId>28290204</categoryId>
         <price>2010</price>
         <currencyId>UAH</currencyId>
@@ -18524,15 +18459,15 @@
 </ul>]]></description>
         <keyword>Акумуляторна машинка</keyword>
         <keyword>Аккумуляторная машинка</keyword>
-        <keyword>Акумуляторна машинка для стрижки VGR V-662 Колір:</keyword>
-        <keyword>Аккумуляторная машинка для стрижки VGR V-662</keyword>
+        <keyword>Акумуляторна машинка для стрижки VGR V-662 Green</keyword>
+        <keyword>Аккумуляторная машинка для стрижки VGR V-662 Green</keyword>
         <keyword>Акумуляторна машинка для стрижки</keyword>
         <keyword>Аккумуляторная машинка для стрижки</keyword>
         <keyword>Акумуляторна машинка для стрижки VGR</keyword>
         <keyword>Аккумуляторная машинка для стрижки VGR</keyword>
         <keyword>Акумуляторна машинка vgr</keyword>
         <keyword>Аккумуляторная машинка vgr</keyword>
-        <keywords>Акумуляторна машинка, Аккумуляторная машинка, Акумуляторна машинка для стрижки VGR V-662 Колір:, Аккумуляторная машинка для стрижки VGR V-662, Акумуляторна машинка для стрижки, Аккумуляторная машинка для стрижки, Акумуляторна машинка для стрижки VGR, Аккумуляторная машинка для стрижки VGR, Акумуляторна машинка vgr, Аккумуляторная машинка vgr</keywords>
+        <keywords>Акумуляторна машинка, Аккумуляторная машинка, Акумуляторна машинка для стрижки VGR V-662 Green, Аккумуляторная машинка для стрижки VGR V-662 Green, Акумуляторна машинка для стрижки, Аккумуляторная машинка для стрижки, Акумуляторна машинка для стрижки VGR, Аккумуляторная машинка для стрижки VGR, Акумуляторна машинка vgr, Аккумуляторная машинка vgr</keywords>
         <param name="Виробник">VGR</param>
         <param name="Країна виробник">Китай</param>
         <param name="Стан">Новий</param>
@@ -18611,7 +18546,7 @@
         <param name="Матеріал лез">Нержавіюча сталь</param>
       </offer>
       <offer id="692072" available="true">
-        <name>Акумуляторна машинка для стрижки VGR V-880C. Колір: чорний</name>
+        <name>Акумуляторна машинка для стрижки VGR V-880C Black</name>
         <categoryId>28290204</categoryId>
         <price>2800</price>
         <currencyId>UAH</currencyId>
@@ -18650,16 +18585,16 @@
 </ul>]]></description>
         <keyword>Акумуляторна машинка</keyword>
         <keyword>Аккумуляторная машинка</keyword>
-        <keyword>Акумуляторна машинка для стрижки VGR V-880C</keyword>
+        <keyword>Акумуляторна машинка для стрижки VGR V-880C Black</keyword>
         <keyword>Аккумуляторная машинка для стрижки VGR V-880C</keyword>
         <keyword>Акумуляторна машинка для стрижки</keyword>
         <keyword>Аккумуляторная машинка для стрижки</keyword>
         <keyword>Акумуляторна машинка для стрижки VGR</keyword>
         <keyword>Аккумуляторная машинка для стрижки VGR</keyword>
-        <keywords>Акумуляторна машинка, Аккумуляторная машинка, Акумуляторна машинка для стрижки VGR V-880C, Аккумуляторная машинка для стрижки VGR V-880C, Акумуляторна машинка для стрижки, Аккумуляторная машинка для стрижки, Акумуляторна машинка для стрижки VGR, Аккумуляторная машинка для стрижки VGR</keywords>
+        <keywords>Акумуляторна машинка, Аккумуляторная машинка, Акумуляторна машинка для стрижки VGR V-880C Black, Аккумуляторная машинка для стрижки VGR V-880C, Акумуляторна машинка для стрижки, Аккумуляторная машинка для стрижки, Акумуляторна машинка для стрижки VGR, Аккумуляторная машинка для стрижки VGR</keywords>
       </offer>
       <offer id="692073" available="true">
-        <name>Акумуляторна машинка для стрижки VGR V-880C. Колір: білий</name>
+        <name>Акумуляторна машинка для стрижки VGR V-880C White</name>
         <categoryId>28290204</categoryId>
         <price>2800</price>
         <currencyId>UAH</currencyId>
@@ -18698,7 +18633,7 @@
 </ul>]]></description>
         <keyword>Акумуляторна машинка</keyword>
         <keyword>Аккумуляторная машинка</keyword>
-        <keyword>Акумуляторна машинка для стрижки VGR V-880C</keyword>
+        <keyword>Акумуляторна машинка для стрижки VGR V-880C White</keyword>
         <keyword>Аккумуляторная машинка для стрижки VGR V-880C</keyword>
         <keyword>Акумуляторна машинка для стрижки</keyword>
         <keyword>Аккумуляторная машинка для стрижки</keyword>
@@ -18706,7 +18641,7 @@
         <keyword>Аккумуляторная машинка для стрижки VGR</keyword>
         <keyword>Акумуляторна машинка vgr</keyword>
         <keyword>Аккумуляторная машинка vgr</keyword>
-        <keywords>Акумуляторна машинка, Аккумуляторная машинка, Акумуляторна машинка для стрижки VGR V-880C, Аккумуляторная машинка для стрижки VGR V-880C, Акумуляторна машинка для стрижки, Аккумуляторная машинка для стрижки, Акумуляторна машинка для стрижки VGR, Аккумуляторная машинка для стрижки VGR, Акумуляторна машинка vgr, Аккумуляторная машинка vgr</keywords>
+        <keywords>Акумуляторна машинка, Аккумуляторная машинка, Акумуляторна машинка для стрижки VGR V-880C White, Аккумуляторная машинка для стрижки VGR V-880C, Акумуляторна машинка для стрижки, Аккумуляторная машинка для стрижки, Акумуляторна машинка для стрижки VGR, Аккумуляторная машинка для стрижки VGR, Акумуляторна машинка vgr, Аккумуляторная машинка vgr</keywords>
         <param name="Виробник">VGR</param>
         <param name="Тип приладу">Універсальна машинка для стрижки</param>
         <param name="Дитяча/тиха стрижка">Так</param>
@@ -18840,7 +18775,7 @@
         <param name="Колір">Чорний</param>
       </offer>
       <offer id="692113" available="true">
-        <name>Тример VGR V-996 YELLOW. Колір: жовтий</name>
+        <name>Тример VGR V-996 YELLOW</name>
         <categoryId>28290204</categoryId>
         <price>690</price>
         <currencyId>UAH</currencyId>
@@ -18973,7 +18908,7 @@
         <param name="Функціональні особливості">Зарядка от USB</param>
       </offer>
       <offer id="692158" available="true">
-        <name>Набір VGR 2 в 1 V-001 V-977 RED, акумуляторна машинка для стрижки та триммер. Колір: червоний</name>
+        <name>Набір VGR 2 в 1 V-001 V-977 RED, акумуляторна машинка для стрижки та триммер Red</name>
         <categoryId>28290204</categoryId>
         <price>4180</price>
         <currencyId>UAH</currencyId>
@@ -19020,13 +18955,13 @@
         <keyword>Набор VGR</keyword>
         <keyword>Набір VGR 2 в 1 V-001 V-977 RED</keyword>
         <keyword>Набор VGR 2 в 1 V-001 V-977 RED</keyword>
-        <keyword>акумуляторна машинка для стрижки та триммер</keyword>
-        <keyword>аккумуляторная машинка для стрижки и триммер</keyword>
+        <keyword>акумуляторна машинка для стрижки та триммер Red</keyword>
+        <keyword>аккумуляторная машинка для стрижки и триммер Red</keyword>
         <keyword>Набір</keyword>
         <keyword>Набор</keyword>
         <keyword>Набір VGR 2 набір для стрижки</keyword>
         <keyword>Набор VGR 2 набір для стрижки</keyword>
-        <keywords>Набір VGR, Набор VGR, Набір VGR 2 в 1 V-001 V-977 RED, Набор VGR 2 в 1 V-001 V-977 RED, акумуляторна машинка для стрижки та триммер, аккумуляторная машинка для стрижки и триммер, Набір, Набор, Набір VGR 2 набір для стрижки, Набор VGR 2 набір для стрижки</keywords>
+        <keywords>Набір VGR, Набор VGR, Набір VGR 2 в 1 V-001 V-977 RED, Набор VGR 2 в 1 V-001 V-977 RED, акумуляторна машинка для стрижки та триммер Red, аккумуляторная машинка для стрижки и триммер Red, Набір, Набор, Набір VGR 2 набір для стрижки, Набор VGR 2 набір для стрижки</keywords>
         <param name="Виробник">VGR</param>
         <param name="Тип приладу">Набір для стрижки</param>
         <param name="Кількість насадок">14</param>
@@ -20536,7 +20471,7 @@
         <param name="Функция автоотключения">Нет</param>
       </offer>
       <offer id="8693" available="true">
-        <name>Автоматичний Робот-пилосос розумний пилосос на акумуляторі Ximei Mop для прибирання. Колір: чорний</name>
+        <name>Автоматичний Робот-пилосос розумний пилосос на акумуляторі Ximei Mop для прибирання Black</name>
         <categoryId>608</categoryId>
         <price>640</price>
         <currencyId>UAH</currencyId>
@@ -20732,7 +20667,7 @@
         <param name="Тип аккумулятора">Li-Ion</param>
       </offer>
       <offer id="12092" available="true">
-        <name>Масажер для тіла Relax and Spin Tone SH-658, вібро антицелюлітний масажер. Колір: жовтий</name>
+        <name>Масажер для тіла Relax and Spin Tone SH-658, вібро антицелюлітний масажер Yellow</name>
         <categoryId>162204</categoryId>
         <price>690</price>
         <currencyId>UAH</currencyId>
@@ -20791,13 +20726,13 @@
         <keyword>Массажер для тела</keyword>
         <keyword>Масажер для тіла Relax and Spin Tone SH-658</keyword>
         <keyword>Массажер для тела Relax and Spin Tone SH-658</keyword>
-        <keyword>вібро антицелюлітний масажер</keyword>
-        <keyword>антицеллюлитный вибро массажер</keyword>
+        <keyword>вібро антицелюлітний масажер Yellow</keyword>
+        <keyword>антицеллюлитный вибро массажер Yellow</keyword>
         <keyword>Масажер для тіла Relax</keyword>
         <keyword>Массажер для тела Relax</keyword>
         <keyword>Масажер</keyword>
         <keyword>Массажер</keyword>
-        <keywords>Масажер для тіла, Массажер для тела, Масажер для тіла Relax and Spin Tone SH-658, Массажер для тела Relax and Spin Tone SH-658, вібро антицелюлітний масажер, антицеллюлитный вибро массажер, Масажер для тіла Relax, Массажер для тела Relax, Масажер, Массажер</keywords>
+        <keywords>Масажер для тіла, Массажер для тела, Масажер для тіла Relax and Spin Tone SH-658, Массажер для тела Relax and Spin Tone SH-658, вібро антицелюлітний масажер Yellow, антицеллюлитный вибро массажер Yellow, Масажер для тіла Relax, Массажер для тела Relax, Масажер, Массажер</keywords>
         <param name="Цвет корпуса">Золотистый</param>
         <param name="Страна производитель">Китай</param>
         <param name="Количество массажных головок">5</param>
@@ -20880,7 +20815,7 @@
         <param name="Количество скоростей">1</param>
       </offer>
       <offer id="26891" available="true">
-        <name>Проектор зоряного неба Star Master Big Dream, Зоряне небо прожектор, домашній. Колір: фіолетовий</name>
+        <name>Проектор зоряного неба Star Master Big Dream, Зоряне небо прожектор, домашній Purple</name>
         <categoryId>6370701</categoryId>
         <price>300</price>
         <currencyId>UAH</currencyId>
@@ -20925,11 +20860,11 @@
         <keyword>Проектор звездного неба Star Master Big Dream</keyword>
         <keyword>Зоряне небо прожектор</keyword>
         <keyword>Звездное небо прожектор</keyword>
-        <keyword>домашній</keyword>
-        <keyword>домашний</keyword>
+        <keyword>домашній Purple</keyword>
+        <keyword>домашний Purple</keyword>
         <keyword>Проектор зоряного неба Star</keyword>
         <keyword>Проектор звездного неба Star</keyword>
-        <keywords>Проектор зоряного неба, Проектор звездного неба, Проектор зоряного неба Star Master Big Dream, Проектор звездного неба Star Master Big Dream, Зоряне небо прожектор, Звездное небо прожектор, домашній, домашний, Проектор зоряного неба Star, Проектор звездного неба Star</keywords>
+        <keywords>Проектор зоряного неба, Проектор звездного неба, Проектор зоряного неба Star Master Big Dream, Проектор звездного неба Star Master Big Dream, Зоряне небо прожектор, Звездное небо прожектор, домашній Purple, домашний Purple, Проектор зоряного неба Star, Проектор звездного неба Star</keywords>
         <param name="Тип">Ночник-проектор</param>
         <param name="Количество источников света">1</param>
         <param name="Тип выключателя">Кнопка на каркасе/корпусе</param>
@@ -20941,7 +20876,7 @@
         <param name="Производитель">Без бренда</param>
       </offer>
       <offer id="27794" available="true">
-        <name>Проектор зоряного неба Star Master Big Dream іграшка проектор зоряного неба. Колір: рожевий</name>
+        <name>Проектор зоряного неба Star Master Big Dream іграшка проектор зоряного неба Pink</name>
         <categoryId>6370701</categoryId>
         <price>300</price>
         <currencyId>UAH</currencyId>
@@ -20988,12 +20923,12 @@
         <keyword>Проектор зоряного неба Star Master Big Dream</keyword>
         <keyword>Проектор звездного неба Star Master Big Dream</keyword>
         <keyword>Проектор зоряного неба Star</keyword>
-        <keyword>игрушка проектор звездного неба</keyword>
+        <keyword>игрушка проектор звездного неба Pink</keyword>
         <keyword>Проектор зоряного неба Star Master</keyword>
         <keyword>Проектор звездного неба Star</keyword>
         <keyword>Проектор зоряного</keyword>
         <keyword>Проектор звездного неба Star Master</keyword>
-        <keywords>Проектор зоряного неба, Проектор звездного неба, Проектор зоряного неба Star Master Big Dream, Проектор звездного неба Star Master Big Dream, Проектор зоряного неба Star, игрушка проектор звездного неба, Проектор зоряного неба Star Master, Проектор звездного неба Star, Проектор зоряного, Проектор звездного неба Star Master</keywords>
+        <keywords>Проектор зоряного неба, Проектор звездного неба, Проектор зоряного неба Star Master Big Dream, Проектор звездного неба Star Master Big Dream, Проектор зоряного неба Star, игрушка проектор звездного неба Pink, Проектор зоряного неба Star Master, Проектор звездного неба Star, Проектор зоряного, Проектор звездного неба Star Master</keywords>
         <param name="Тип">Ночник-проектор</param>
         <param name="Количество источников света">1</param>
         <param name="Тип лампы">Светодиодная</param>
@@ -21004,7 +20939,7 @@
         <param name="Производитель">Без бренда</param>
       </offer>
       <offer id="27795" available="true">
-        <name>Проектор зоряного неба Star Master Big Dream, нічник проектор зоряне небо. Колір: синій</name>
+        <name>Проектор зоряного неба Star Master Big Dream, нічник проектор зоряне небо Blue</name>
         <categoryId>6370701</categoryId>
         <price>300</price>
         <currencyId>UAH</currencyId>
@@ -21048,13 +20983,13 @@
         <keyword>Проектор звездного неба</keyword>
         <keyword>Проектор зоряного неба Star Master Big Dream</keyword>
         <keyword>Проектор звездного неба Star Master Big Dream</keyword>
-        <keyword>нічник проектор зоряне небо</keyword>
-        <keyword>ночник проектор звездное небо</keyword>
+        <keyword>нічник проектор зоряне небо Blue</keyword>
+        <keyword>ночник проектор звездное небо Blue</keyword>
         <keyword>Проектор зоряного неба Star</keyword>
         <keyword>Проектор звездного неба Star</keyword>
         <keyword>Проектор зоряного неба Star Master</keyword>
         <keyword>Проектор звездного неба Star Master</keyword>
-        <keywords>Проектор зоряного неба, Проектор звездного неба, Проектор зоряного неба Star Master Big Dream, Проектор звездного неба Star Master Big Dream, нічник проектор зоряне небо, ночник проектор звездное небо, Проектор зоряного неба Star, Проектор звездного неба Star, Проектор зоряного неба Star Master, Проектор звездного неба Star Master</keywords>
+        <keywords>Проектор зоряного неба, Проектор звездного неба, Проектор зоряного неба Star Master Big Dream, Проектор звездного неба Star Master Big Dream, нічник проектор зоряне небо Blue, ночник проектор звездное небо Blue, Проектор зоряного неба Star, Проектор звездного неба Star, Проектор зоряного неба Star Master, Проектор звездного неба Star Master</keywords>
         <param name="Тип">Ночник-проектор</param>
         <param name="Количество источников света">1</param>
         <param name="Тип выключателя">Кнопка на каркасе/корпусе</param>
@@ -21126,7 +21061,7 @@
         <param name="Состояние">Новое</param>
       </offer>
       <offer id="32916" available="true">
-        <name>Автоматичний Робот-пилосос розумний пилосос на акумуляторі Ximei Mop. Колір: білий</name>
+        <name>Автоматичний Робот-пилосос розумний пилосос на акумуляторі Ximei Mop White</name>
         <categoryId>608</categoryId>
         <price>640</price>
         <currencyId>UAH</currencyId>
@@ -22871,7 +22806,7 @@
         <param name="Тип нагревательного элемента">Скрытый нагревательный элемент</param>
         <param name="Функция автоотключения">Да</param>
       </offer>
-      <offer id="266179" available="true">
+      <offer id="266179" available="false">
         <name>Фритюрниця для дому Rainberg RB-2219 з терморегулятором та знімною чашею електрофритюрниця міні фритюрниця</name>
         <categoryId>64306</categoryId>
         <price>1570</price>
@@ -22887,7 +22822,7 @@
         <picture>https://www.websklad.biz.ua/storage/25824/ewdsae2qwdas.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/25826/eqwdarewdas.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/25828/eqwdase2qas.jpg</picture>
-        <quantity_in_stock>1</quantity_in_stock>
+        <quantity_in_stock>0</quantity_in_stock>
         <description><![CDATA[<p>Фритюрниця для домашнього використання від виробника техніки для кухні RAINBERG призначена для смаження у фритюрі картоплі фрі, крокетів, курячих ніжок, крилець, чіпсів, нагетсів та багатьох інших делікатесів. Красиві золоті хрусткий картопля. Завдяки фритюрниці ви можете готувати їхні будинки і будете набагато смачнішими та дешевшими, ніж ті, які купуються в магазині.</p>
 <p>Якщо ваша сім'я любить глибоко смажену їжу, ця фритюрниця ідеально підходить для вас. Не залишайте олію у фритюрниці.</p>
 <p><strong>Переваги:</strong></p>
@@ -23478,7 +23413,7 @@
         <param name="Тип миксера">Стационарный</param>
         <param name="Страна производитель">Китай</param>
       </offer>
-      <offer id="298708" available="true">
+      <offer id="298708" available="false">
         <name>Кухонна електрична м&apos;ясорубка Domotec MS-2017 із реверсом 2500Вт, м&apos;ясорубка для м&apos;яса White</name>
         <categoryId>63005</categoryId>
         <price>1900</price>
@@ -23494,7 +23429,7 @@
         <picture>https://www.websklad.biz.ua/storage/24020/rwasdfeads-1.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/24027/rwasdfgersadfds.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/24038/wasdfrefads.jpg</picture>
-        <quantity_in_stock>1</quantity_in_stock>
+        <quantity_in_stock>0</quantity_in_stock>
         <description><![CDATA[<p>Потужна та продуктивна м'ясорубка MS-2017 швидко переробить будь-який тип м'яса на фарш для ароматних домашніх котлет або інших страв. Потужність пристрою 1500 Вт за хвилину його експлуатації ви зможете приготувати 1,3 кг фаршу. Додатково в комплекті поставляються три грати різного діаметру за допомогою яких ви зможете регулювати ступінь помелу м'яса для приготування різних м'ясних страв. А за допомогою насадки &ldquo;кеббе&rdquo; та насадки для сосисок ви зможете порадувати своїх близьких ароматними ковбасами домашнього приготування. Корпус м'ясорубки MS-2017 виконаний із міцного пластику.</p>
 <p>За допомогою м'ясорубки MS2017 ви зможете буквально за хвилини приготувати якісний однорідний фарш легко та без зусиль. Функція реверсу дозволяє вирішити проблему намотування жил на шнек. Достатньо зупинити мотор, натиснути кнопку реверсу, і причина засмічення буде усунена. Проста, зручна та надійна м'ясорубка MS-2017 стане вашою вірною помічницею на кухні.</p>
 <p><strong>Характеристики:</strong></p>
@@ -24193,7 +24128,7 @@
         <param name="Состояние">Новое</param>
       </offer>
       <offer id="339848" available="true">
-        <name>Годинник наручний чоловічий SKMEI 1343AG ARMY GREEN, годинник тактичний протиударний. Колір: зелений</name>
+        <name>Годинник наручний чоловічий SKMEI 1343AG ARMY GREEN, годинник тактичний протиударний Green</name>
         <categoryId>151105</categoryId>
         <price>570</price>
         <currencyId>UAH</currencyId>
@@ -24238,13 +24173,13 @@
         <keyword>Часы наручные мужские</keyword>
         <keyword>Годинник наручний чоловічий SKMEI 1343AG ARMY</keyword>
         <keyword>Часы наручные мужские SKMEI 1343AG ARMY GREEN</keyword>
-        <keyword>годинник тактичний протиударний</keyword>
-        <keyword>часы тактические противоударные</keyword>
+        <keyword>годинник тактичний протиударний Green</keyword>
+        <keyword>часы тактические противоударные Green</keyword>
         <keyword>Годинник наручний чоловічий SKMEI</keyword>
         <keyword>Часы наручные мужские SKMEI</keyword>
         <keyword>Годинник наручний чоловічий SKMEI 1343AG</keyword>
         <keyword>Часы наручные мужские SKMEI 1343AG</keyword>
-        <keywords>Годинник наручний чоловічий, Часы наручные мужские, Годинник наручний чоловічий SKMEI 1343AG ARMY, Часы наручные мужские SKMEI 1343AG ARMY GREEN, годинник тактичний протиударний, часы тактические противоударные, Годинник наручний чоловічий SKMEI, Часы наручные мужские SKMEI, Годинник наручний чоловічий SKMEI 1343AG, Часы наручные мужские SKMEI 1343AG</keywords>
+        <keywords>Годинник наручний чоловічий, Часы наручные мужские, Годинник наручний чоловічий SKMEI 1343AG ARMY, Часы наручные мужские SKMEI 1343AG ARMY GREEN, годинник тактичний протиударний Green, часы тактические противоударные Green, Годинник наручний чоловічий SKMEI, Часы наручные мужские SKMEI, Годинник наручний чоловічий SKMEI 1343AG, Часы наручные мужские SKMEI 1343AG</keywords>
         <param name="Цвет корпуса">Черный</param>
         <param name="Производитель">Skmei</param>
         <param name="Страна производитель">Китай</param>
@@ -24260,7 +24195,7 @@
         <param name="Состояние">Новое</param>
       </offer>
       <offer id="339855" available="true">
-        <name>Годинник наручний чоловічий SKMEI 1343KH KHAKI, водостійкий тактичний годинник. Колір: хакі</name>
+        <name>Годинник наручний чоловічий SKMEI 1343KH KHAKI, водостійкий тактичний годинник хакі</name>
         <categoryId>151105</categoryId>
         <price>570</price>
         <currencyId>UAH</currencyId>
@@ -24305,13 +24240,13 @@
         <keyword>Часы наручные мужские</keyword>
         <keyword>Годинник наручний чоловічий SKMEI 1343KH KHAKI</keyword>
         <keyword>Часы наручные мужские SKMEI 1343KH KHAKI</keyword>
-        <keyword>водостійкий тактичний годинник</keyword>
-        <keyword>водостойкие тактические часы</keyword>
+        <keyword>водостійкий тактичний годинник хакі</keyword>
+        <keyword>водостойкие тактические часы хаки</keyword>
         <keyword>Годинник наручний чоловічий SKMEI</keyword>
         <keyword>Часы наручные мужские SKMEI</keyword>
         <keyword>Годинник наручний чоловічий SKMEI 1343KH</keyword>
         <keyword>Часы наручные мужские SKMEI 1343KH</keyword>
-        <keywords>Годинник наручний чоловічий, Часы наручные мужские, Годинник наручний чоловічий SKMEI 1343KH KHAKI, Часы наручные мужские SKMEI 1343KH KHAKI, водостійкий тактичний годинник, водостойкие тактические часы, Годинник наручний чоловічий SKMEI, Часы наручные мужские SKMEI, Годинник наручний чоловічий SKMEI 1343KH, Часы наручные мужские SKMEI 1343KH</keywords>
+        <keywords>Годинник наручний чоловічий, Часы наручные мужские, Годинник наручний чоловічий SKMEI 1343KH KHAKI, Часы наручные мужские SKMEI 1343KH KHAKI, водостійкий тактичний годинник хакі, водостойкие тактические часы хаки, Годинник наручний чоловічий SKMEI, Часы наручные мужские SKMEI, Годинник наручний чоловічий SKMEI 1343KH, Часы наручные мужские SKMEI 1343KH</keywords>
         <param name="Цвет корпуса">Черный</param>
         <param name="Производитель">Skmei</param>
         <param name="Страна производитель">Китай</param>
@@ -25071,7 +25006,7 @@
         <param name="Производитель">Без бренда</param>
       </offer>
       <offer id="460860" available="true">
-        <name>Портативна Bluetooth колонка TG339 5W з RGB підсвічуванням, Гучна блютуз колонка. Колір: червоний</name>
+        <name>Портативна Bluetooth колонка TG339 5W з RGB підсвічуванням, Гучна блютуз колонка Red</name>
         <categoryId>6371101</categoryId>
         <price>480</price>
         <currencyId>UAH</currencyId>
@@ -25125,13 +25060,13 @@
         <keyword>Портативная Bluetooth колонка</keyword>
         <keyword>Портативна Bluetooth колонка TG339 5W з RGB</keyword>
         <keyword>Портативная Bluetooth колонка TG339 5W с RGB</keyword>
-        <keyword>Гучна блютуз колонка</keyword>
-        <keyword>Громкая блютуз колонка</keyword>
+        <keyword>Гучна блютуз колонка Red</keyword>
+        <keyword>Громкая блютуз колонка Red</keyword>
         <keyword>Портативна Bluetooth колонка TG339</keyword>
         <keyword>Портативная Bluetooth колонка TG339</keyword>
         <keyword>Портативна Bluetooth колонка TG339 5W</keyword>
         <keyword>Портативная Bluetooth колонка TG339 5W</keyword>
-        <keywords>Портативна Bluetooth колонка, Портативная Bluetooth колонка, Портативна Bluetooth колонка TG339 5W з RGB, Портативная Bluetooth колонка TG339 5W с RGB, Гучна блютуз колонка, Громкая блютуз колонка, Портативна Bluetooth колонка TG339, Портативная Bluetooth колонка TG339, Портативна Bluetooth колонка TG339 5W, Портативная Bluetooth колонка TG339 5W</keywords>
+        <keywords>Портативна Bluetooth колонка, Портативная Bluetooth колонка, Портативна Bluetooth колонка TG339 5W з RGB, Портативная Bluetooth колонка TG339 5W с RGB, Гучна блютуз колонка Red, Громкая блютуз колонка Red, Портативна Bluetooth колонка TG339, Портативная Bluetooth колонка TG339, Портативна Bluetooth колонка TG339 5W, Портативная Bluetooth колонка TG339 5W</keywords>
         <param name="Производитель">T&amp;G</param>
         <param name="Цвет корпуса">Красный</param>
         <param name="Суммарная мощность звука">5</param>
@@ -26464,7 +26399,7 @@
         <picture>https://www.websklad.biz.ua/storage/64662/kpivfpuifpfpui.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/64671/rkvipivfpifuif.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/64680/rviravipvipiv.jpg</picture>
-        <quantity_in_stock>3</quantity_in_stock>
+        <quantity_in_stock>2</quantity_in_stock>
         <description><![CDATA[<p>Акумуляторна електробритва для стрижки бороди VGR V-310 - це надійний та ефективний пристрій, створений для тих, хто цінує акуратний та стильний вигляд своєї бороди. Цей водонепроникний триммер надає можливість підтримувати вашу бороду в ідеальному стані, дозволяючи легко регулювати довжину стрижки за допомогою різних насадок. Завдяки точним та гострим лезам, VGR V-310 забезпечує плавне та комфортне гоління, мінімізуючи подразнення шкіри.</p>
 <p>Цей електричний триммер працює на акумуляторі, що робить його портативним та зручним у використанні. Більш того, водонепроникна конструкція дозволяє вам використовувати його в душі або легко миється після використання. VGR V-310 - це ідеальне рішення для чоловіків, які бажають виглядати на найвищому рівні та підтримувати бороду в ідеальній формі, довіряючи це надійному інструменту.</p>
 <p><strong>Характеристики:</strong></p>
@@ -26661,7 +26596,7 @@
         <picture>https://www.websklad.biz.ua/storage/70317/rkuvakppavyauc.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/70325/rkuyvpkyprkfyvy.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/70332/rkpyvpuyvayfv.jpg</picture>
-        <quantity_in_stock>4</quantity_in_stock>
+        <quantity_in_stock>3</quantity_in_stock>
         <description><![CDATA[<p>Міксер Domotec R.6664 стане вашим незамінним помічником на кухні. Завдяки потужному мотору та кільком режимам швидкості, він легко впорається з будь-якими завданнями: від змішування інгредієнтів до замішування тіста. Компактний та стильний дизайн міксера ідеально впишеться в інтер'єр будь-якої кухні. Міксер обладнаний зручною ручкою та має стійку основу, що забезпечує комфорт та безпеку під час використання.&nbsp;</p>
 <p>Насадки, які легко знімаються, роблять обслуговування міксера простим і швидким. Завдяки різноманітним функціям він підходить як для приготування десертів, так і для створення основних страв. Міксер кухонний Domotec R.6664 поєднує в собі потужність, багатофункціональність та зручність у використанні. Компактний дизайн та стильний вигляд роблять його чудовим доповненням до вашої кухні.</p>
 <p><strong>Переваги:</strong></p>
@@ -27201,7 +27136,7 @@
         <param name="Количество скоростей">1</param>
       </offer>
       <offer id="585742" available="true">
-        <name>Електрична турка для кави Marado MA-1625, Побутова турка, Бюджетна турка. Колір: коричневий</name>
+        <name>Електрична турка для кави Marado MA-1625, Побутова турка Бюджетна Brown</name>
         <categoryId>6300406</categoryId>
         <price>360</price>
         <currencyId>UAH</currencyId>
@@ -27243,13 +27178,13 @@
         <keyword>Электрическая турка</keyword>
         <keyword>Електрична турка для кави Marado MA-1625</keyword>
         <keyword>Электрическая турка для кофе Marado MA-1625</keyword>
-        <keyword>Побутова турка</keyword>
-        <keyword>Бытовая турка</keyword>
-        <keyword>Бюджетна турка</keyword>
-        <keyword>Бюджетная турка</keyword>
+        <keyword>Побутова турка Бюджетна Brown</keyword>
+        <keyword>Бытовая турка Бюджетная Brown</keyword>
         <keyword>Електрична турка для кави</keyword>
         <keyword>Электрическая турка для кофе</keyword>
-        <keywords>Електрична турка, Электрическая турка, Електрична турка для кави Marado MA-1625, Электрическая турка для кофе Marado MA-1625, Побутова турка, Бытовая турка, Бюджетна турка, Бюджетная турка, Електрична турка для кави, Электрическая турка для кофе</keywords>
+        <keyword>Електрична турка для кави Marado</keyword>
+        <keyword>Электрическая турка для кофе Marado</keyword>
+        <keywords>Електрична турка, Электрическая турка, Електрична турка для кави Marado MA-1625, Электрическая турка для кофе Marado MA-1625, Побутова турка Бюджетна Brown, Бытовая турка Бюджетная Brown, Електрична турка для кави, Электрическая турка для кофе, Електрична турка для кави Marado, Электрическая турка для кофе Marado</keywords>
         <param name="Производитель">Marado</param>
         <param name="Цвет корпуса">Коричневый</param>
         <param name="Объем">300</param>
@@ -28109,7 +28044,7 @@
         <param name="Тип аккумулятора">Li-Ion</param>
       </offer>
       <offer id="634081" available="true">
-        <name>Акумуляторна машинка для стрижки VGR V-600. Колір: чорний</name>
+        <name>Акумуляторна машинка для стрижки VGR V-600 Black</name>
         <categoryId>28290204</categoryId>
         <price>900</price>
         <currencyId>UAH</currencyId>
@@ -28145,15 +28080,15 @@
 <p><strong>Комплектація:&nbsp;</strong>Машинка для стрижки, комплект аксесуарів, інструкція</p>]]></description>
         <keyword>Акумуляторна машинка</keyword>
         <keyword>Аккумуляторная машинка</keyword>
-        <keyword>Акумуляторна машинка для стрижки VGR V-600</keyword>
-        <keyword>Аккумуляторная машинка для стрижки VGR V-600</keyword>
+        <keyword>Акумуляторна машинка для стрижки VGR V-600 Black</keyword>
+        <keyword>Аккумуляторная машинка для стрижки VGR V-600 Black</keyword>
         <keyword>Акумуляторна машинка для стрижки</keyword>
         <keyword>Аккумуляторная машинка для стрижки</keyword>
         <keyword>Акумуляторна машинка для стрижки VGR</keyword>
         <keyword>Аккумуляторная машинка для стрижки VGR</keyword>
         <keyword>Акумуляторна машинка VGR</keyword>
         <keyword>Аккумуляторная машинка VGR</keyword>
-        <keywords>Акумуляторна машинка, Аккумуляторная машинка, Акумуляторна машинка для стрижки VGR V-600, Аккумуляторная машинка для стрижки VGR V-600, Акумуляторна машинка для стрижки, Аккумуляторная машинка для стрижки, Акумуляторна машинка для стрижки VGR, Аккумуляторная машинка для стрижки VGR, Акумуляторна машинка VGR, Аккумуляторная машинка VGR</keywords>
+        <keywords>Акумуляторна машинка, Аккумуляторная машинка, Акумуляторна машинка для стрижки VGR V-600 Black, Аккумуляторная машинка для стрижки VGR V-600 Black, Акумуляторна машинка для стрижки, Аккумуляторная машинка для стрижки, Акумуляторна машинка для стрижки VGR, Аккумуляторная машинка для стрижки VGR, Акумуляторна машинка VGR, Аккумуляторная машинка VGR</keywords>
         <param name="Производитель">VGR</param>
         <param name="Тип питания">Аккумулятор, Сеть 220 В</param>
         <param name="Цвет корпуса">Черный</param>
@@ -28169,7 +28104,7 @@
         <param name="Тип аккумулятора">Li-Ion</param>
       </offer>
       <offer id="634082" available="true">
-        <name>Акумуляторна машинка для стрижки VGR V-600. Колір: зелений</name>
+        <name>Акумуляторна машинка для стрижки VGR V-600 Green</name>
         <categoryId>28290204</categoryId>
         <price>900</price>
         <currencyId>UAH</currencyId>
@@ -28205,15 +28140,15 @@
 <p><strong>Комплектація:&nbsp;</strong>Машинка для стрижки, комплект аксесуарів, інструкція</p>]]></description>
         <keyword>Акумуляторна машинка</keyword>
         <keyword>Аккумуляторная машинка</keyword>
-        <keyword>Акумуляторна машинка для стрижки VGR V-600</keyword>
-        <keyword>Аккумуляторная машинка для стрижки VGR V-600</keyword>
+        <keyword>Акумуляторна машинка для стрижки VGR V-600 Green</keyword>
+        <keyword>Аккумуляторная машинка для стрижки VGR V-600 Green</keyword>
         <keyword>Акумуляторна машинка для стрижки</keyword>
         <keyword>Аккумуляторная машинка для стрижки</keyword>
         <keyword>Акумуляторна машинка для стрижки VGR</keyword>
         <keyword>Аккумуляторная машинка для стрижки VGR</keyword>
         <keyword>Акумуляторна машинка VGR</keyword>
         <keyword>Аккумуляторная машинка VGR</keyword>
-        <keywords>Акумуляторна машинка, Аккумуляторная машинка, Акумуляторна машинка для стрижки VGR V-600, Аккумуляторная машинка для стрижки VGR V-600, Акумуляторна машинка для стрижки, Аккумуляторная машинка для стрижки, Акумуляторна машинка для стрижки VGR, Аккумуляторная машинка для стрижки VGR, Акумуляторна машинка VGR, Аккумуляторная машинка VGR</keywords>
+        <keywords>Акумуляторна машинка, Аккумуляторная машинка, Акумуляторна машинка для стрижки VGR V-600 Green, Аккумуляторная машинка для стрижки VGR V-600 Green, Акумуляторна машинка для стрижки, Аккумуляторная машинка для стрижки, Акумуляторна машинка для стрижки VGR, Аккумуляторная машинка для стрижки VGR, Акумуляторна машинка VGR, Аккумуляторная машинка VGR</keywords>
         <param name="Производитель">VGR</param>
         <param name="Тип питания">Аккумулятор, Сеть 220 В</param>
         <param name="Цвет корпуса">Зелёный</param>
@@ -28229,7 +28164,7 @@
         <param name="Тип аккумулятора">Li-Ion</param>
       </offer>
       <offer id="634116" available="true">
-        <name>Акумуляторна машинка для стрижки VGR V-900 з дисплеєм бездротова для стрижки волосся. Колір: чорний</name>
+        <name>Акумуляторна машинка для стрижки VGR V-900 з дисплеєм бездротова для стрижки волосся Black</name>
         <categoryId>28290204</categoryId>
         <price>630</price>
         <currencyId>UAH</currencyId>
@@ -28274,12 +28209,12 @@
         <keyword>Акумуляторна машинка для стрижки VGR V-900</keyword>
         <keyword>Аккумуляторная машинка для стрижки VGR V-900</keyword>
         <keyword>Акумуляторна машинка для стрижки</keyword>
-        <keyword>беспроводная для стрижки волос</keyword>
+        <keyword>беспроводная для стрижки волос Black</keyword>
         <keyword>Акумуляторна машинка для стрижки VGR</keyword>
         <keyword>Аккумуляторная машинка для стрижки</keyword>
         <keyword>Акумуляторна машинка VGR</keyword>
         <keyword>Аккумуляторная машинка для стрижки VGR</keyword>
-        <keywords>Акумуляторна машинка, Аккумуляторная машинка, Акумуляторна машинка для стрижки VGR V-900, Аккумуляторная машинка для стрижки VGR V-900, Акумуляторна машинка для стрижки, беспроводная для стрижки волос, Акумуляторна машинка для стрижки VGR, Аккумуляторная машинка для стрижки, Акумуляторна машинка VGR, Аккумуляторная машинка для стрижки VGR</keywords>
+        <keywords>Акумуляторна машинка, Аккумуляторная машинка, Акумуляторна машинка для стрижки VGR V-900, Аккумуляторная машинка для стрижки VGR V-900, Акумуляторна машинка для стрижки, беспроводная для стрижки волос Black, Акумуляторна машинка для стрижки VGR, Аккумуляторная машинка для стрижки, Акумуляторна машинка VGR, Аккумуляторная машинка для стрижки VGR</keywords>
         <param name="Производитель">VGR</param>
         <param name="Тип питания">Аккумулятор</param>
         <param name="Цвет корпуса">Черный</param>
@@ -28705,7 +28640,7 @@
         <param name="Состояние">Новое</param>
       </offer>
       <offer id="634359" available="true">
-        <name>Епілятор VGR 5 в 1 V-752, 5 насадок. Колір: зелений</name>
+        <name>Епілятор VGR 5 в 1 V-752, 5 насадок Green</name>
         <categoryId>3314</categoryId>
         <price>1150</price>
         <currencyId>UAH</currencyId>
@@ -28750,13 +28685,13 @@
         <keyword>Эпилятор VGR</keyword>
         <keyword>Епілятор VGR 5 в 1 V-752</keyword>
         <keyword>Эпилятор VGR 5 в 1 V-752</keyword>
-        <keyword>5 насадок</keyword>
+        <keyword>5 насадок Green</keyword>
         <keyword>Епілятор</keyword>
         <keyword>Эпилятор</keyword>
         <keyword>Епілятор VGR 5 эпилятор</keyword>
         <keyword>Эпилятор VGR 5 белый</keyword>
         <keyword>Епілятор VGR эпилятор</keyword>
-        <keywords>Епілятор VGR, Эпилятор VGR, Епілятор VGR 5 в 1 V-752, Эпилятор VGR 5 в 1 V-752, 5 насадок, Епілятор, Эпилятор, Епілятор VGR 5 эпилятор, Эпилятор VGR 5 белый, Епілятор VGR эпилятор</keywords>
+        <keywords>Епілятор VGR, Эпилятор VGR, Епілятор VGR 5 в 1 V-752, Эпилятор VGR 5 в 1 V-752, 5 насадок Green, Епілятор, Эпилятор, Епілятор VGR 5 эпилятор, Эпилятор VGR 5 белый, Епілятор VGR эпилятор</keywords>
         <param name="Производитель">VGR</param>
         <param name="Цвет корпуса">Белый</param>
         <param name="Количество пинцетов">18</param>
@@ -28770,7 +28705,7 @@
         <param name="Состояние">Новое</param>
       </offer>
       <offer id="634362" available="true">
-        <name>Епілятор VGR 5 в 1 V-752, 5 насадок. Колір: червоний</name>
+        <name>Епілятор VGR 5 в 1 V-752, 5 насадок Red</name>
         <categoryId>3314</categoryId>
         <price>1150</price>
         <currencyId>UAH</currencyId>
@@ -28815,13 +28750,13 @@
         <keyword>Эпилятор VGR</keyword>
         <keyword>Епілятор VGR 5 в 1 V-752</keyword>
         <keyword>Эпилятор VGR 5 в 1 V-752</keyword>
-        <keyword>5 насадок</keyword>
+        <keyword>5 насадок Red</keyword>
         <keyword>Епілятор</keyword>
         <keyword>Эпилятор</keyword>
         <keyword>Епілятор VGR 5 эпилятор</keyword>
         <keyword>Эпилятор VGR 5 белый</keyword>
         <keyword>Епілятор VGR эпилятор</keyword>
-        <keywords>Епілятор VGR, Эпилятор VGR, Епілятор VGR 5 в 1 V-752, Эпилятор VGR 5 в 1 V-752, 5 насадок, Епілятор, Эпилятор, Епілятор VGR 5 эпилятор, Эпилятор VGR 5 белый, Епілятор VGR эпилятор</keywords>
+        <keywords>Епілятор VGR, Эпилятор VGR, Епілятор VGR 5 в 1 V-752, Эпилятор VGR 5 в 1 V-752, 5 насадок Red, Епілятор, Эпилятор, Епілятор VGR 5 эпилятор, Эпилятор VGR 5 белый, Епілятор VGR эпилятор</keywords>
         <param name="Производитель">VGR</param>
         <param name="Цвет корпуса">Белый</param>
         <param name="Количество пинцетов">18</param>
@@ -29732,7 +29667,7 @@
         <param name="Тип аккумулятора">Li-Ion</param>
       </offer>
       <offer id="681571" available="true">
-        <name>Тример VGR V-299. Колір: чорний</name>
+        <name>Тример VGR V-299 Black</name>
         <categoryId>28290204</categoryId>
         <price>1570</price>
         <currencyId>UAH</currencyId>
@@ -29771,15 +29706,15 @@
 </ul>]]></description>
         <keyword>Тример VGR V-299</keyword>
         <keyword>Триммер VGR V-299</keyword>
+        <keyword>Тример VGR V-299 Black</keyword>
+        <keyword>Триммер VGR V-299 Black</keyword>
         <keyword>Тример VGR</keyword>
         <keyword>Триммер VGR</keyword>
         <keyword>Тример</keyword>
         <keyword>Триммер</keyword>
         <keyword>Тример VGR V-299 набор для стрижки</keyword>
         <keyword>Триммер VGR V-299 набор для стрижки</keyword>
-        <keyword>Тример VGR набор для стрижки</keyword>
-        <keyword>Триммер VGR набор для стрижки</keyword>
-        <keywords>Тример VGR V-299, Триммер VGR V-299, Тример VGR, Триммер VGR, Тример, Триммер, Тример VGR V-299 набор для стрижки, Триммер VGR V-299 набор для стрижки, Тример VGR набор для стрижки, Триммер VGR набор для стрижки</keywords>
+        <keywords>Тример VGR V-299, Триммер VGR V-299, Тример VGR V-299 Black, Триммер VGR V-299 Black, Тример VGR, Триммер VGR, Тример, Триммер, Тример VGR V-299 набор для стрижки, Триммер VGR V-299 набор для стрижки</keywords>
         <param name="Производитель">VGR</param>
         <param name="Тип питания">Аккумулятор</param>
         <param name="Цвет корпуса">Черный</param>
@@ -30244,7 +30179,7 @@
         <keywords>Тример VGR V-227, Триммер VGR V-227, Тример VGR V-227 GOLD, Триммер VGR V-227 GOLD, Тример VGR, Триммер VGR, Тример, Триммер</keywords>
       </offer>
       <offer id="692060" available="true">
-        <name>Тример VGR V-299. Колір: синій</name>
+        <name>Тример VGR V-299 Blue</name>
         <categoryId>28290204</categoryId>
         <price>1450</price>
         <currencyId>UAH</currencyId>
@@ -30283,15 +30218,15 @@
 </ul>]]></description>
         <keyword>Тример VGR V-299</keyword>
         <keyword>Триммер VGR V-299</keyword>
+        <keyword>Тример VGR V-299 Blue</keyword>
+        <keyword>Триммер VGR V-299 Blue</keyword>
         <keyword>Тример VGR</keyword>
         <keyword>Триммер VGR</keyword>
         <keyword>Тример</keyword>
         <keyword>Триммер</keyword>
         <keyword>Тример VGR V-299 акумулятор</keyword>
         <keyword>Триммер VGR V-299 акумулятор</keyword>
-        <keyword>Тример VGR акумулятор</keyword>
-        <keyword>Триммер VGR акумулятор</keyword>
-        <keywords>Тример VGR V-299, Триммер VGR V-299, Тример VGR, Триммер VGR, Тример, Триммер, Тример VGR V-299 акумулятор, Триммер VGR V-299 акумулятор, Тример VGR акумулятор, Триммер VGR акумулятор</keywords>
+        <keywords>Тример VGR V-299, Триммер VGR V-299, Тример VGR V-299 Blue, Триммер VGR V-299 Blue, Тример VGR, Триммер VGR, Тример, Триммер, Тример VGR V-299 акумулятор, Триммер VGR V-299 акумулятор</keywords>
         <param name="Виробник">VGR</param>
         <param name="Тип живлення">Акумулятор, Мережа 220 В</param>
         <param name="Тип приладу">Тример</param>
@@ -30308,7 +30243,7 @@
         <param name="Тип двигуна">Роторный</param>
       </offer>
       <offer id="692103" available="true">
-        <name>Тример VGR V-974. Колір: золотий</name>
+        <name>Тример VGR V-974 Gold</name>
         <categoryId>28290204</categoryId>
         <price>1680</price>
         <currencyId>UAH</currencyId>
@@ -30345,14 +30280,16 @@
 </ul>]]></description>
         <keyword>Тример VGR V-974</keyword>
         <keyword>Триммер VGR V-974</keyword>
+        <keyword>Тример VGR V-974 Gold</keyword>
+        <keyword>Триммер VGR V-974 Gold</keyword>
         <keyword>Тример VGR</keyword>
         <keyword>Триммер VGR</keyword>
         <keyword>Тример</keyword>
         <keyword>Триммер</keyword>
-        <keywords>Тример VGR V-974, Триммер VGR V-974, Тример VGR, Триммер VGR, Тример, Триммер</keywords>
+        <keywords>Тример VGR V-974, Триммер VGR V-974, Тример VGR V-974 Gold, Триммер VGR V-974 Gold, Тример VGR, Триммер VGR, Тример, Триммер</keywords>
       </offer>
       <offer id="692104" available="true">
-        <name>Тример VGR V-974. Колір: зелений</name>
+        <name>Тример VGR V-974 Green</name>
         <categoryId>28290204</categoryId>
         <price>1680</price>
         <currencyId>UAH</currencyId>
@@ -30389,15 +30326,15 @@
 </ul>]]></description>
         <keyword>Тример VGR V-974</keyword>
         <keyword>Триммер VGR V-974</keyword>
+        <keyword>Тример VGR V-974 Green</keyword>
+        <keyword>Триммер VGR V-974 Green</keyword>
         <keyword>Тример VGR</keyword>
         <keyword>Триммер VGR</keyword>
         <keyword>Тример</keyword>
         <keyword>Триммер</keyword>
         <keyword>Тример VGR V-974 універсальна машинка для стрижки</keyword>
         <keyword>Триммер VGR V-974 універсальна машинка для стрижки</keyword>
-        <keyword>Тример VGR універсальна машинка для стрижки</keyword>
-        <keyword>Триммер VGR універсальна машинка для стрижки</keyword>
-        <keywords>Тример VGR V-974, Триммер VGR V-974, Тример VGR, Триммер VGR, Тример, Триммер, Тример VGR V-974 універсальна машинка для стрижки, Триммер VGR V-974 універсальна машинка для стрижки, Тример VGR універсальна машинка для стрижки, Триммер VGR універсальна машинка для стрижки</keywords>
+        <keywords>Тример VGR V-974, Триммер VGR V-974, Тример VGR V-974 Green, Триммер VGR V-974 Green, Тример VGR, Триммер VGR, Тример, Триммер, Тример VGR V-974 універсальна машинка для стрижки, Триммер VGR V-974 універсальна машинка для стрижки</keywords>
         <param name="Виробник">VGR</param>
         <param name="Тип приладу">Універсальна машинка для стрижки</param>
         <param name="Дитяча/тиха стрижка">Так</param>
@@ -30409,7 +30346,7 @@
         <param name="Тример для окантовки">Так</param>
       </offer>
       <offer id="692120" available="true">
-        <name>Тример VGR V-998. Колір: зелений</name>
+        <name>Тример VGR V-998 Green</name>
         <categoryId>28290204</categoryId>
         <price>670</price>
         <currencyId>UAH</currencyId>
@@ -30446,15 +30383,15 @@
 </ul>]]></description>
         <keyword>Тример VGR V-998</keyword>
         <keyword>Триммер VGR V-998</keyword>
+        <keyword>Тример VGR V-998 Green</keyword>
+        <keyword>Триммер VGR V-998 Green</keyword>
         <keyword>Тример VGR</keyword>
         <keyword>Триммер VGR</keyword>
         <keyword>Тример</keyword>
         <keyword>Триммер</keyword>
         <keyword>Тример VGR V-998 акумулятор</keyword>
         <keyword>Триммер VGR V-998 акумулятор</keyword>
-        <keyword>Тример VGR акумулятор</keyword>
-        <keyword>Триммер VGR акумулятор</keyword>
-        <keywords>Тример VGR V-998, Триммер VGR V-998, Тример VGR, Триммер VGR, Тример, Триммер, Тример VGR V-998 акумулятор, Триммер VGR V-998 акумулятор, Тример VGR акумулятор, Триммер VGR акумулятор</keywords>
+        <keywords>Тример VGR V-998, Триммер VGR V-998, Тример VGR V-998 Green, Триммер VGR V-998 Green, Тример VGR, Триммер VGR, Тример, Триммер, Тример VGR V-998 акумулятор, Триммер VGR V-998 акумулятор</keywords>
         <param name="Виробник">VGR</param>
         <param name="Тип живлення">Акумулятор, Мережа 220 В</param>
         <param name="Тип приладу">Універсальна машинка для стрижки</param>
@@ -30470,7 +30407,7 @@
         <param name="Тип двигуна">Роторный</param>
       </offer>
       <offer id="692337" available="true">
-        <name>Комплект 2 до 1 VGR V-600 V-900. Колір: чорний</name>
+        <name>Комплект 2 до 1 VGR V-600 V-900 Black</name>
         <categoryId>28290204</categoryId>
         <price>1450</price>
         <currencyId>UAH</currencyId>
@@ -30548,8 +30485,8 @@
 <li>Фірмова заводська упаковка.</li>
 </ul>]]></description>
         <keyword>Комплект</keyword>
-        <keyword>Комплект 2 до 1 VGR V-600 V-900</keyword>
-        <keyword>Комплект 2 в 1 VGR V-600 V-900</keyword>
+        <keyword>Комплект 2 до 1 VGR V-600 V-900 Black</keyword>
+        <keyword>Комплект 2 в 1 VGR V-600 V-900 Black</keyword>
         <keyword>Комплект 2 до 1 VGR</keyword>
         <keyword>Комплект 2 в 1 VGR</keyword>
         <keyword>Комплект 2 vgr</keyword>
@@ -30557,7 +30494,7 @@
         <keyword>Комплект 2 китай</keyword>
         <keyword>Комплект 2 новий</keyword>
         <keyword>Комплект 2 чорний</keyword>
-        <keywords>Комплект, Комплект 2 до 1 VGR V-600 V-900, Комплект 2 в 1 VGR V-600 V-900, Комплект 2 до 1 VGR, Комплект 2 в 1 VGR, Комплект 2 vgr, Комплект 2 набір для стрижки, Комплект 2 китай, Комплект 2 новий, Комплект 2 чорний</keywords>
+        <keywords>Комплект, Комплект 2 до 1 VGR V-600 V-900 Black, Комплект 2 в 1 VGR V-600 V-900 Black, Комплект 2 до 1 VGR, Комплект 2 в 1 VGR, Комплект 2 vgr, Комплект 2 набір для стрижки, Комплект 2 китай, Комплект 2 новий, Комплект 2 чорний</keywords>
         <param name="Виробник">VGR</param>
         <param name="Тип приладу">Набір для стрижки</param>
         <param name="Дитяча/тиха стрижка">Так</param>
@@ -30570,7 +30507,7 @@
         <param name="Колір">Чорний</param>
       </offer>
       <offer id="692349" available="true">
-        <name>Електробритва VGR V-344. Колір: фіолетовий</name>
+        <name>Електробритва VGR V-344 Purple</name>
         <categoryId>3314</categoryId>
         <price>630</price>
         <currencyId>UAH</currencyId>
@@ -30614,15 +30551,15 @@
 </ul>]]></description>
         <keyword>Електробритва VGR V-344</keyword>
         <keyword>Электробритва VGR V-344</keyword>
+        <keyword>Електробритва VGR V-344 Purple</keyword>
+        <keyword>Электробритва VGR V-344 Purple</keyword>
         <keyword>Електробритва VGR</keyword>
         <keyword>Электробритва VGR</keyword>
         <keyword>Електробритва</keyword>
         <keyword>Электробритва</keyword>
         <keyword>Електробритва VGR V-344 мережа</keyword>
         <keyword>Электробритва VGR V-344 мережа</keyword>
-        <keyword>Електробритва VGR мережа</keyword>
-        <keyword>Электробритва VGR мережа</keyword>
-        <keywords>Електробритва VGR V-344, Электробритва VGR V-344, Електробритва VGR, Электробритва VGR, Електробритва, Электробритва, Електробритва VGR V-344 мережа, Электробритва VGR V-344 мережа, Електробритва VGR мережа, Электробритва VGR мережа</keywords>
+        <keywords>Електробритва VGR V-344, Электробритва VGR V-344, Електробритва VGR V-344 Purple, Электробритва VGR V-344 Purple, Електробритва VGR, Электробритва VGR, Електробритва, Электробритва, Електробритва VGR V-344 мережа, Электробритва VGR V-344 мережа</keywords>
         <param name="Виробник">VGR</param>
         <param name="Тип живлення">Мережа 220 В, Акумулятор</param>
         <param name="Країна виробник">Китай</param>
@@ -30775,7 +30712,7 @@
         <picture>https://www.websklad.biz.ua/storage/100086/rkvaipifvifpkif.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/100087/rekairpkivfpifprki.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/100089/pkvipivfprivafi.jpg</picture>
-        <quantity_in_stock>5</quantity_in_stock>
+        <quantity_in_stock>4</quantity_in_stock>
         <description><![CDATA[<p>Налобний ліхтар NIGHT VISION FLUORESCENCE PLD-903-TG &mdash; це потужний та зручний пристрій для освітлення, створений для використання в будь-яких умовах. Він ідеально підійде для походів, риболовлі, ремонту або інших завдань, де потрібне яскраве світло та вільні руки. Оснащений 1 режимом освітлення, акумуляторами 2x18650, функцією збільшення (zoom) та зарядкою через Type-C, що забезпечує тривалу та комфортну експлуатацію.</p>
 <h2>Основні характеристики налобного ліхтаря PLD-903-TG:</h2>
 <ul>
@@ -32517,7 +32454,7 @@
         <param name="Функция автоотключения">Нет</param>
       </offer>
       <offer id="255325" available="true">
-        <name>Плита електрична Suntera SP-1930, побутова плита, плита домашня. Колір: чорний</name>
+        <name>Плита електрична Suntera SP-1930, побутова плита, плита домашня Black</name>
         <categoryId>641</categoryId>
         <price>790</price>
         <currencyId>UAH</currencyId>
@@ -32560,11 +32497,11 @@
         <keyword>Плита электрическая Suntera SP-1930</keyword>
         <keyword>побутова плита</keyword>
         <keyword>плита бытовая</keyword>
-        <keyword>плита домашня</keyword>
-        <keyword>плита домашняя</keyword>
+        <keyword>плита домашня Black</keyword>
+        <keyword>плита домашняя Black</keyword>
         <keyword>Плита електрична</keyword>
         <keyword>Плита электрическая</keyword>
-        <keywords>Плита електрична Suntera, Плита электрическая Suntera, Плита електрична Suntera SP-1930, Плита электрическая Suntera SP-1930, побутова плита, плита бытовая, плита домашня, плита домашняя, Плита електрична, Плита электрическая</keywords>
+        <keywords>Плита електрична Suntera, Плита электрическая Suntera, Плита електрична Suntera SP-1930, Плита электрическая Suntera SP-1930, побутова плита, плита бытовая, плита домашня Black, плита домашняя Black, Плита електрична, Плита электрическая</keywords>
         <param name="Производитель">Sea breeze</param>
         <param name="Общее количество конфорок">1</param>
         <param name="Количество электрических конфорок">1</param>
@@ -32897,7 +32834,7 @@
         <param name="Страна производитель">Германия</param>
         <param name="Материал лотка">металл</param>
       </offer>
-      <offer id="298623" available="true">
+      <offer id="298623" available="false">
         <name>Чайник Unique зі свистком UN-5306 2,7л мармур, для газових плит, чайник нержавіюча сталь Dark Gray</name>
         <categoryId>640</categoryId>
         <price>840</price>
@@ -32911,7 +32848,7 @@
         <picture>https://www.websklad.biz.ua/storage/26369/r3wdsaferfads.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/26377/reqwdasferdsa.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/26381/redasferdfds.jpg</picture>
-        <quantity_in_stock>1</quantity_in_stock>
+        <quantity_in_stock>0</quantity_in_stock>
         <description><![CDATA[<p>Чайник Unique UN-5306 створений для тих, хто цінує поєднання функціональності та стильного дизайну у повсякденному кухонному посуді. Виготовлений з екологічно чистої нержавної сталі з мармуровим покриттям, він гарантує довговічність та безпеку при використанні. Продумана конструкція з дев’ятишаровим дном забезпечує швидке закипання і рівномірний розподіл тепла, що дозволяє економити час і енергоресурси.</p>
 
 <h2>Ключові переваги</h2>
@@ -33610,7 +33547,7 @@
         <param name="Производитель">Без бренда</param>
       </offer>
       <offer id="337908" available="true">
-        <name>Годинник наручний чоловічий SKMEI 1155BAG RED CAMO, брендовий чоловічий годинник. Колір: червоний камуфляж</name>
+        <name>Годинник наручний чоловічий SKMEI 1155BAG RED CAMO, брендовий чоловічий годинник RED CAMO</name>
         <categoryId>151105</categoryId>
         <price>600</price>
         <currencyId>UAH</currencyId>
@@ -33653,13 +33590,13 @@
         <keyword>Часы наручные мужские</keyword>
         <keyword>Годинник наручний чоловічий SKMEI 1155BAG RED CAMO</keyword>
         <keyword>Часы наручные мужские SKMEI 1155BAG RED CAMO</keyword>
-        <keyword>брендовий чоловічий годинник</keyword>
-        <keyword>брендовые мужские часы</keyword>
+        <keyword>брендовий чоловічий годинник RED CAMO</keyword>
+        <keyword>брендовые мужские часы RED CAMO</keyword>
         <keyword>Годинник наручний чоловічий SKMEI</keyword>
         <keyword>Часы наручные мужские SKMEI</keyword>
         <keyword>Годинник наручний чоловічий SKMEI 1155BAG</keyword>
         <keyword>Часы наручные мужские SKMEI 1155BAG</keyword>
-        <keywords>Годинник наручний чоловічий, Часы наручные мужские, Годинник наручний чоловічий SKMEI 1155BAG RED CAMO, Часы наручные мужские SKMEI 1155BAG RED CAMO, брендовий чоловічий годинник, брендовые мужские часы, Годинник наручний чоловічий SKMEI, Часы наручные мужские SKMEI, Годинник наручний чоловічий SKMEI 1155BAG, Часы наручные мужские SKMEI 1155BAG</keywords>
+        <keywords>Годинник наручний чоловічий, Часы наручные мужские, Годинник наручний чоловічий SKMEI 1155BAG RED CAMO, Часы наручные мужские SKMEI 1155BAG RED CAMO, брендовий чоловічий годинник RED CAMO, брендовые мужские часы RED CAMO, Годинник наручний чоловічий SKMEI, Часы наручные мужские SKMEI, Годинник наручний чоловічий SKMEI 1155BAG, Часы наручные мужские SKMEI 1155BAG</keywords>
         <param name="Цвет корпуса">Черный</param>
         <param name="Производитель">Skmei</param>
         <param name="Страна производитель">Китай</param>
@@ -34793,7 +34730,7 @@
         <param name="Способ приготовления капуччино">автоматический</param>
       </offer>
       <offer id="460820" available="true">
-        <name>Портативна Bluetooth колонка TG359 7W з підсвічуванням RGB, акумуляторна колонка для музики. Колір: зелений</name>
+        <name>Портативна Bluetooth колонка TG359 7W з підсвічуванням RGB, акумуляторна колонка для музики Green</name>
         <categoryId>6371101</categoryId>
         <price>510</price>
         <currencyId>UAH</currencyId>
@@ -34840,13 +34777,13 @@
         <keyword>Портативная Bluetooth колонка</keyword>
         <keyword>Портативна Bluetooth колонка TG359 7W</keyword>
         <keyword>Портативная Bluetooth колонка TG359 7W с RGB</keyword>
-        <keyword>акумуляторна колонка для музики</keyword>
-        <keyword>аккумуляторная колонка для музыки</keyword>
+        <keyword>акумуляторна колонка для музики Green</keyword>
+        <keyword>аккумуляторная колонка для музыки Green</keyword>
         <keyword>Портативна Bluetooth колонка TG359</keyword>
         <keyword>Портативная Bluetooth колонка TG359</keyword>
         <keyword>Портативна Bluetooth</keyword>
         <keyword>Портативная Bluetooth колонка TG359 7W</keyword>
-        <keywords>Портативна Bluetooth колонка, Портативная Bluetooth колонка, Портативна Bluetooth колонка TG359 7W, Портативная Bluetooth колонка TG359 7W с RGB, акумуляторна колонка для музики, аккумуляторная колонка для музыки, Портативна Bluetooth колонка TG359, Портативная Bluetooth колонка TG359, Портативна Bluetooth, Портативная Bluetooth колонка TG359 7W</keywords>
+        <keywords>Портативна Bluetooth колонка, Портативная Bluetooth колонка, Портативна Bluetooth колонка TG359 7W, Портативная Bluetooth колонка TG359 7W с RGB, акумуляторна колонка для музики Green, аккумуляторная колонка для музыки Green, Портативна Bluetooth колонка TG359, Портативная Bluetooth колонка TG359, Портативна Bluetooth, Портативная Bluetooth колонка TG359 7W</keywords>
         <param name="Производитель">T&amp;G</param>
         <param name="Цвет корпуса">Зелёный</param>
         <param name="Суммарная мощность звука">5</param>
@@ -34863,7 +34800,7 @@
         <param name="Материал корпуса">Пластик</param>
       </offer>
       <offer id="460830" available="true">
-        <name>Портативна Bluetooth колонка TG359 7W з підсвічуванням RGB, акумуляторна колонка для музики. Колір: синій</name>
+        <name>Портативна Bluetooth колонка TG359 7W з підсвічуванням RGB, акумуляторна колонка для музики Blue</name>
         <categoryId>6371101</categoryId>
         <price>510</price>
         <currencyId>UAH</currencyId>
@@ -34910,13 +34847,13 @@
         <keyword>Портативная Bluetooth колонка</keyword>
         <keyword>Портативна Bluetooth колонка TG359 7W</keyword>
         <keyword>Портативная Bluetooth колонка TG359 7W с RGB</keyword>
-        <keyword>акумуляторна колонка для музики</keyword>
-        <keyword>аккумуляторная колонка для музыки</keyword>
+        <keyword>акумуляторна колонка для музики Blue</keyword>
+        <keyword>аккумуляторная колонка для музыки Blue</keyword>
         <keyword>Портативна Bluetooth колонка TG359</keyword>
         <keyword>Портативная Bluetooth колонка TG359</keyword>
         <keyword>Портативна Bluetooth</keyword>
         <keyword>Портативная Bluetooth колонка TG359 7W</keyword>
-        <keywords>Портативна Bluetooth колонка, Портативная Bluetooth колонка, Портативна Bluetooth колонка TG359 7W, Портативная Bluetooth колонка TG359 7W с RGB, акумуляторна колонка для музики, аккумуляторная колонка для музыки, Портативна Bluetooth колонка TG359, Портативная Bluetooth колонка TG359, Портативна Bluetooth, Портативная Bluetooth колонка TG359 7W</keywords>
+        <keywords>Портативна Bluetooth колонка, Портативная Bluetooth колонка, Портативна Bluetooth колонка TG359 7W, Портативная Bluetooth колонка TG359 7W с RGB, акумуляторна колонка для музики Blue, аккумуляторная колонка для музыки Blue, Портативна Bluetooth колонка TG359, Портативная Bluetooth колонка TG359, Портативна Bluetooth, Портативная Bluetooth колонка TG359 7W</keywords>
         <param name="Производитель">T&amp;G</param>
         <param name="Цвет корпуса">Зеленый</param>
         <param name="Суммарная мощность звука">5</param>
@@ -34933,7 +34870,7 @@
         <param name="Материал корпуса">Пластик</param>
       </offer>
       <offer id="480914" available="true">
-        <name>Машинка для стрижки волосся і бороди VGR V-097, Машинка для підстригання Окантувальна машинка. Колір: золотий</name>
+        <name>Машинка для стрижки волосся і бороди VGR V-097, Машинка для підстригання Окантувальна машинка Gold</name>
         <categoryId>28290204</categoryId>
         <price>690</price>
         <currencyId>UAH</currencyId>
@@ -34967,14 +34904,14 @@
         <keyword>Машинка для стрижки</keyword>
         <keyword>Машинка для стрижки волосся і бороди VGR V-097</keyword>
         <keyword>Машинка для стрижки волос и бороды VGR V-097</keyword>
-        <keyword>Машинка для підстригання Окантувальна машинка</keyword>
-        <keyword>Подстригательная Окантовочная машинка</keyword>
+        <keyword>Машинка для підстригання Окантувальна машинка Gold</keyword>
+        <keyword>Подстригательная Окантовочная машинка Gold</keyword>
         <keyword>Машинка для стрижки волосся</keyword>
         <keyword>Машинка для стрижки волос</keyword>
         <keyword>Машинка</keyword>
         <keyword>Машинка для стрижки VGR</keyword>
         <keyword>Машинка для стрижки набор для стрижки</keyword>
-        <keywords>Машинка для стрижки, Машинка для стрижки волосся і бороди VGR V-097, Машинка для стрижки волос и бороды VGR V-097, Машинка для підстригання Окантувальна машинка, Подстригательная Окантовочная машинка, Машинка для стрижки волосся, Машинка для стрижки волос, Машинка, Машинка для стрижки VGR, Машинка для стрижки набор для стрижки</keywords>
+        <keywords>Машинка для стрижки, Машинка для стрижки волосся і бороди VGR V-097, Машинка для стрижки волос и бороды VGR V-097, Машинка для підстригання Окантувальна машинка Gold, Подстригательная Окантовочная машинка Gold, Машинка для стрижки волосся, Машинка для стрижки волос, Машинка, Машинка для стрижки VGR, Машинка для стрижки набор для стрижки</keywords>
         <param name="Производитель">VGR</param>
         <param name="Тип питания">Аккумулятор, Сеть 220 В</param>
         <param name="Цвет корпуса">Золотистый</param>
@@ -35792,7 +35729,7 @@
         <param name="Формат времени">12 часов</param>
       </offer>
       <offer id="544571" available="true">
-        <name>Ультрафіолетова лампа для Манікюру UV LAMP Sun 6, Світлодіодна сушарка для гель лаку. Колір: рожевий</name>
+        <name>Ультрафіолетова лампа для Манікюру UV LAMP Sun 6, Світлодіодна сушарка для гель лаку Pink</name>
         <categoryId>161804</categoryId>
         <price>600</price>
         <currencyId>UAH</currencyId>
@@ -35839,13 +35776,13 @@
         <keyword>Ультрафиолетовая лампа</keyword>
         <keyword>Ультрафіолетова лампа для Манікюру UV LAMP Sun</keyword>
         <keyword>Ультрафиолетовая лампа для Маникюра UV LAMP Sun</keyword>
-        <keyword>Світлодіодна сушарка для гель лаку</keyword>
-        <keyword>Светодиодная сушилка для гель лака</keyword>
+        <keyword>Світлодіодна сушарка для гель лаку Pink</keyword>
+        <keyword>Светодиодная сушилка для гель лака Pink</keyword>
         <keyword>Ультрафіолетова лампа для Манікюру</keyword>
         <keyword>Ультрафиолетовая лампа для Маникюра</keyword>
         <keyword>Ультрафіолетова лампа для Манікюру UV</keyword>
         <keyword>Ультрафиолетовая лампа для Маникюра UV</keyword>
-        <keywords>Ультрафіолетова лампа, Ультрафиолетовая лампа, Ультрафіолетова лампа для Манікюру UV LAMP Sun, Ультрафиолетовая лампа для Маникюра UV LAMP Sun, Світлодіодна сушарка для гель лаку, Светодиодная сушилка для гель лака, Ультрафіолетова лампа для Манікюру, Ультрафиолетовая лампа для Маникюра, Ультрафіолетова лампа для Манікюру UV, Ультрафиолетовая лампа для Маникюра UV</keywords>
+        <keywords>Ультрафіолетова лампа, Ультрафиолетовая лампа, Ультрафіолетова лампа для Манікюру UV LAMP Sun, Ультрафиолетовая лампа для Маникюра UV LAMP Sun, Світлодіодна сушарка для гель лаку Pink, Светодиодная сушилка для гель лака Pink, Ультрафіолетова лампа для Манікюру, Ультрафиолетовая лампа для Маникюра, Ультрафіолетова лампа для Манікюру UV, Ультрафиолетовая лампа для Маникюра UV</keywords>
         <param name="Цвет">Розовый</param>
         <param name="Вид оборудования">УФ лампа</param>
         <param name="Мощность лампы для сушки ногтей">48</param>
@@ -38420,7 +38357,7 @@
         <param name="Страна производитель">Китай</param>
       </offer>
       <offer id="692373" available="true">
-        <name>Фен для волосся дорожній VGR V-432 GREEN, з концентратором 1000Вт, іонізація та 2 режими. Колір: зелений</name>
+        <name>Фен для волосся дорожній VGR V-432 з концентратором 1000Вт іонізація та 2 режими Green</name>
         <categoryId>617</categoryId>
         <price>570</price>
         <currencyId>UAH</currencyId>
@@ -38468,15 +38405,15 @@
 </ul>]]></description>
         <keyword>Фен для волосся</keyword>
         <keyword>Фен для волос</keyword>
-        <keyword>Фен для волосся дорожній VGR V-432 GREEN</keyword>
-        <keyword>Фен для волос дорожный VGR V-432 GREEN</keyword>
-        <keyword>з концентратором 1000Вт</keyword>
-        <keyword>с концентратором 1000Вт</keyword>
-        <keyword>іонізація та 2 режими</keyword>
-        <keyword>ионизация и 2 режима</keyword>
+        <keyword>Фен для волосся дорожній VGR V-432</keyword>
+        <keyword>Фен для волос дорожный VGR V-432 с концентратором</keyword>
         <keyword>Фен для волосся дорожній</keyword>
         <keyword>Фен для волос дорожный</keyword>
-        <keywords>Фен для волосся, Фен для волос, Фен для волосся дорожній VGR V-432 GREEN, Фен для волос дорожный VGR V-432 GREEN, з концентратором 1000Вт, с концентратором 1000Вт, іонізація та 2 режими, ионизация и 2 режима, Фен для волосся дорожній, Фен для волос дорожный</keywords>
+        <keyword>Фен для волосся дорожній VGR</keyword>
+        <keyword>Фен для волос дорожный VGR</keyword>
+        <keyword>Фен для волосся VGR</keyword>
+        <keyword>Фен для волос VGR</keyword>
+        <keywords>Фен для волосся, Фен для волос, Фен для волосся дорожній VGR V-432, Фен для волос дорожный VGR V-432 с концентратором, Фен для волосся дорожній, Фен для волос дорожный, Фен для волосся дорожній VGR, Фен для волос дорожный VGR, Фен для волосся VGR, Фен для волос VGR</keywords>
         <param name="Производитель">VGR</param>
         <param name="Цвет корпуса">Зелёный</param>
         <param name="Мощность фена">1000</param>
@@ -39409,7 +39346,7 @@
         <param name="Тип дна">Многослойное</param>
       </offer>
       <offer id="462219" available="true">
-        <name>Портативна колонка TG655 5W з RGB підсвічуванням та ремінцем, Bluetooth колонка для вулиці. Колір: чорний</name>
+        <name>Портативна колонка TG655 5W з RGB підсвічуванням та ремінцем, Bluetooth колонка для вулиці Black</name>
         <categoryId>6371101</categoryId>
         <price>570</price>
         <currencyId>UAH</currencyId>
@@ -39453,13 +39390,13 @@
         <keyword>Портативная колонка TG655</keyword>
         <keyword>Портативна колонка TG655 5W з RGB підсвічуванням</keyword>
         <keyword>Портативная колонка TG655 5W с RGB подсветкой</keyword>
-        <keyword>Bluetooth колонка для вулиці</keyword>
-        <keyword>Блютуз колонка для улицы</keyword>
+        <keyword>Bluetooth колонка для вулиці Black</keyword>
+        <keyword>Блютуз колонка для улицы Black</keyword>
         <keyword>Портативна колонка TG655 5W</keyword>
         <keyword>Портативная колонка TG655 5W</keyword>
         <keyword>Портативна колонка</keyword>
         <keyword>Портативная колонка</keyword>
-        <keywords>Портативна колонка TG655, Портативная колонка TG655, Портативна колонка TG655 5W з RGB підсвічуванням, Портативная колонка TG655 5W с RGB подсветкой, Bluetooth колонка для вулиці, Блютуз колонка для улицы, Портативна колонка TG655 5W, Портативная колонка TG655 5W, Портативна колонка, Портативная колонка</keywords>
+        <keywords>Портативна колонка TG655, Портативная колонка TG655, Портативна колонка TG655 5W з RGB підсвічуванням, Портативная колонка TG655 5W с RGB подсветкой, Bluetooth колонка для вулиці Black, Блютуз колонка для улицы Black, Портативна колонка TG655 5W, Портативная колонка TG655 5W, Портативна колонка, Портативная колонка</keywords>
         <param name="Производитель">T&amp;G</param>
         <param name="Цвет корпуса">Черный</param>
         <param name="Суммарная мощность звука">5</param>
@@ -39476,7 +39413,7 @@
         <param name="Материал корпуса">Пластик</param>
       </offer>
       <offer id="462221" available="true">
-        <name>Портативна колонка TG655 5W з RGB підсвічуванням та ремінцем, Гучна блютуз колонка. Колір: сірий</name>
+        <name>Портативна колонка TG655 5W з RGB підсвічуванням та ремінцем, Гучна блютуз колонка Gray</name>
         <categoryId>6371101</categoryId>
         <price>570</price>
         <currencyId>UAH</currencyId>
@@ -39520,13 +39457,13 @@
         <keyword>Портативная колонка TG655</keyword>
         <keyword>Портативна колонка TG655 5W з RGB підсвічуванням</keyword>
         <keyword>Портативная колонка TG655 5W с RGB подсветкой</keyword>
-        <keyword>Гучна блютуз колонка</keyword>
-        <keyword>Громкая блютуз колонка</keyword>
+        <keyword>Гучна блютуз колонка Gray</keyword>
+        <keyword>Громкая блютуз колонка Gray</keyword>
         <keyword>Портативна колонка TG655 5W</keyword>
         <keyword>Портативная колонка TG655 5W</keyword>
         <keyword>Портативна колонка</keyword>
         <keyword>Портативная колонка</keyword>
-        <keywords>Портативна колонка TG655, Портативная колонка TG655, Портативна колонка TG655 5W з RGB підсвічуванням, Портативная колонка TG655 5W с RGB подсветкой, Гучна блютуз колонка, Громкая блютуз колонка, Портативна колонка TG655 5W, Портативная колонка TG655 5W, Портативна колонка, Портативная колонка</keywords>
+        <keywords>Портативна колонка TG655, Портативная колонка TG655, Портативна колонка TG655 5W з RGB підсвічуванням, Портативная колонка TG655 5W с RGB подсветкой, Гучна блютуз колонка Gray, Громкая блютуз колонка Gray, Портативна колонка TG655 5W, Портативная колонка TG655 5W, Портативна колонка, Портативная колонка</keywords>
         <param name="Производитель">T&amp;G</param>
         <param name="Цвет корпуса">Серый</param>
         <param name="Суммарная мощность звука">5</param>
@@ -40662,7 +40599,7 @@
         <picture>https://www.websklad.biz.ua/storage/2105/uaivakuifaviv.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/2110/e4cuaivkcivfaivf.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/2115/ecuiavauaivf.jpg</picture>
-        <quantity_in_stock>2</quantity_in_stock>
+        <quantity_in_stock>1</quantity_in_stock>
         <description><![CDATA[<p>За допомогою міні швейної машини Ви без проблем зможете акуратно заштопати будь-яку річ і навіть що-небудь пошити. Перевагою міні швейної машинки є саме її розмір. Швейна машина на вигляд більше схожа на дитячу швейну машинку, але, проте, вона максимально функціональна і, до того ж, дуже легка, займає вона мінімум місця.</p>
 Ви навіть зможете взяти її з собою в подорож, оскільки живиться вона як від мережі, так і від звичайних батарейок. У комплект до швейної машини входить повноцінна педаль, а також запасні голки і котушки.</p>
 <p>Користуватися міні швейною машинкою навіть простіше, ніж повноцінною великою. Ви, без особливих зусиль зможете перевернути і поставити її зручніше, щоб точно контролювати процесшиття, що протікає. Міні швейна машинка стане відмінним подарунком, особливо для людей, чиєхоббі шиття, а також для швачки-початківця.</p>
@@ -40830,7 +40767,7 @@
         <picture>https://www.websklad.biz.ua/storage/90288/rvirrvkerkik.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/90291/reirvipkpfu.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/90297/erviririv.jpg</picture>
-        <quantity_in_stock>4</quantity_in_stock>
+        <quantity_in_stock>3</quantity_in_stock>
         <description><![CDATA[<p>Автомобільний пилосос «Vacuum cleaner car accessories» – це ефективне рішення для швидкого та якісного прибирання салону вашої машини. Завдяки потужному мотору та продуманому комплекту насадок він видаляє навіть найдрібніший пил та дрібне сміття з важкодоступних місць, забезпечуючи чистоту та комфорт у поїздках.</p>
 
 <h2>Аргументи на користь вибору</h2>
@@ -41134,7 +41071,7 @@
         <param name="Страна производитель">Китай</param>
       </offer>
       <offer id="419851" available="true">
-        <name>Портативна колонка з караоке мікрофоном та RGB підсвічуванням K12 10W Bluetooth. Колір: білий</name>
+        <name>Портативна колонка з караоке мікрофоном та RGB підсвічуванням K12 10W Bluetooth White</name>
         <categoryId>6371204</categoryId>
         <price>420</price>
         <currencyId>UAH</currencyId>
@@ -41447,7 +41384,7 @@
         <picture>https://www.websklad.biz.ua/storage/2441/r3wdfrwdasfew.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/2451/rqwadsrewads.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/2460/rwasdsr3wqads.jpg</picture>
-        <quantity_in_stock>2</quantity_in_stock>
+        <quantity_in_stock>1</quantity_in_stock>
         <description><![CDATA[<p>Заняття спортом стали невід'ємним атрибутом кожної людини, яка бажає підтримувати своє тіло у прийнятній фізичній формі.</p>
 <p>Еспандер трубчастий застосовується в домашніх умовах для збільшення сили рук і плечей. Можна використовувати і для ніг, грудей і спини. Ми пропонуємо еспандери з різним рівнем навантаження &ndash; для людей з будь-яким рівнем тренованості, від новачків до професіоналів.</p>
 <p><strong>Еспандер &nbsp;має низку відмінних рис:</strong></p>
@@ -41743,7 +41680,7 @@
         <param name="Функция автоотключения">Да</param>
       </offer>
       <offer id="634390" available="true">
-        <name>Дитячий цифровий фотоапарат X900 Rabbit Колір: блакитний</name>
+        <name>Дитячий цифровий фотоапарат X900 Rabbit Blue</name>
         <categoryId>1909</categoryId>
         <price>630</price>
         <currencyId>UAH</currencyId>
@@ -41781,14 +41718,15 @@
 </ul>]]></description>
         <keyword>Дитячий цифровий фотоапарат</keyword>
         <keyword>Детский цифровой фотоаппарат</keyword>
-        <keyword>Дитячий цифровий фотоапарат X900 Rabbit Колір:</keyword>
-        <keyword>Детский цифровой фотоаппарат X900 Rabbit</keyword>
+        <keyword>Дитячий цифровий фотоапарат X900 Rabbit Blue</keyword>
+        <keyword>Детский цифровой фотоаппарат X900 Rabbit Blue</keyword>
         <keyword>Дитячий цифровий фотоапарат X900</keyword>
         <keyword>Детский цифровой фотоаппарат X900</keyword>
         <keyword>Дитячий цифровий фотоапарат X900 Rabbit</keyword>
-        <keyword>Детский цифровой</keyword>
+        <keyword>Детский цифровой фотоаппарат X900 Rabbit</keyword>
         <keyword>Дитячий цифровий</keyword>
-        <keywords>Дитячий цифровий фотоапарат, Детский цифровой фотоаппарат, Дитячий цифровий фотоапарат X900 Rabbit Колір:, Детский цифровой фотоаппарат X900 Rabbit, Дитячий цифровий фотоапарат X900, Детский цифровой фотоаппарат X900, Дитячий цифровий фотоапарат X900 Rabbit, Детский цифровой, Дитячий цифровий</keywords>
+        <keyword>Детский цифровой</keyword>
+        <keywords>Дитячий цифровий фотоапарат, Детский цифровой фотоаппарат, Дитячий цифровий фотоапарат X900 Rabbit Blue, Детский цифровой фотоаппарат X900 Rabbit Blue, Дитячий цифровий фотоапарат X900, Детский цифровой фотоаппарат X900, Дитячий цифровий фотоапарат X900 Rabbit, Детский цифровой фотоаппарат X900 Rabbit, Дитячий цифровий, Детский цифровой</keywords>
       </offer>
       <offer id="635182" available="true">
         <name>Дитячий фотоапарат миттєвого друку YT008 PINK FLAMINGO з підтримкою microSD</name>
@@ -41875,7 +41813,7 @@
         <picture>https://www.websklad.biz.ua/storage/108950/pkivpivfpivpivfafi.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/108951/rkpviapivfpifpi.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/108952/pvpvuifpuivfpuivfaiuf.jpg</picture>
-        <quantity_in_stock>4</quantity_in_stock>
+        <quantity_in_stock>3</quantity_in_stock>
         <description><![CDATA[<p><span>Блендер 7041 &ndash; це ваш незамінний помічник на кухні, що легко справляється з будь-яким завданням! Завдяки потужному двигуну та гострим лезам з нержавіючої сталі він швидко та якісно подрібнить та змішає будь-які інгредієнти. Велика чаша об'ємом 3 літри дозволить вам приготувати достатню кількість страв для всієї родини чи великої компанії.</span></p>
 <p><span>З блендером 7041 ви зможете легко приготувати смачні та корисні смузі, ніжні супи-пюре, ароматні соуси, повітряні креми та багато іншого. Інтуїтивно зрозуміле керування та кілька швидкісних режимів дозволяють підібрати оптимальне налаштування для кожного рецепту. Міцний корпус та стійка основа забезпечують надійність та безпеку у використанні. Легко розбирається та миється, що робить догляд за блендером максимально простим та зручним. Відчуйте себе шеф-кухарем із блендером Domotec 7041!</span></p>
 <h2><strong>Позитивні якості:</strong></h2>
@@ -42174,7 +42112,7 @@
         <param name="Тип">Електрочайник</param>
       </offer>
       <offer id="190201" available="true">
-        <name>Набір для творчості в алюмінієвій валізі Єдиноріг 145 предметів, чемодан для малювання дитячий кейс. Колір рожевий</name>
+        <name>Набір для творчості в алюмінієвій валізі Єдиноріг 145 предметів, чемодан для малювання дитячий кейс Pink</name>
         <categoryId>21111105</categoryId>
         <price>690</price>
         <currencyId>UAH</currencyId>
@@ -42221,13 +42159,13 @@
         <keyword>Набор для творчества</keyword>
         <keyword>Набір для творчості в алюмінієвій валізі Єдиноріг</keyword>
         <keyword>Набор для творчества в алюминиевом чемодане</keyword>
-        <keyword>чемодан для малювання дитячий кейс</keyword>
-        <keyword>чемодан для рисования детский кейс</keyword>
+        <keyword>чемодан для малювання дитячий кейс Pink</keyword>
+        <keyword>чемодан для рисования детский кейс Pink</keyword>
         <keyword>Набір для творчості в алюмінієвій</keyword>
         <keyword>Набор для творчества в алюминиевом</keyword>
         <keyword>Набір</keyword>
         <keyword>Набор</keyword>
-        <keywords>Набір для творчості, Набор для творчества, Набір для творчості в алюмінієвій валізі Єдиноріг, Набор для творчества в алюминиевом чемодане, чемодан для малювання дитячий кейс, чемодан для рисования детский кейс, Набір для творчості в алюмінієвій, Набор для творчества в алюминиевом, Набір, Набор</keywords>
+        <keywords>Набір для творчості, Набор для творчества, Набір для творчості в алюмінієвій валізі Єдиноріг, Набор для творчества в алюминиевом чемодане, чемодан для малювання дитячий кейс Pink, чемодан для рисования детский кейс Pink, Набір для творчості в алюмінієвій, Набор для творчества в алюминиевом, Набір, Набор</keywords>
         <param name="Цвет">Розовый</param>
         <param name="Вид творчества">Рисование</param>
         <param name="Пол">Унисекс</param>
@@ -42239,7 +42177,7 @@
         <param name="Назначение">Для бумаги</param>
       </offer>
       <offer id="190570" available="true">
-        <name>Набір для творчості в алюмінієвій валізі Єдиноріг 145 предметів, чемодан для малювання дитячий кейс. Колір: блакитний</name>
+        <name>Набір для творчості в алюмінієвій валізі Єдиноріг 145 предметів, чемодан для малювання дитячий кейс Blue</name>
         <categoryId>21111105</categoryId>
         <price>690</price>
         <currencyId>UAH</currencyId>
@@ -42286,13 +42224,13 @@
         <keyword>Набор для творчества</keyword>
         <keyword>Набір для творчості в алюмінієвій валізі Єдиноріг</keyword>
         <keyword>Набор для творчества в алюминиевом чемодане</keyword>
-        <keyword>чемодан для малювання дитячий кейс</keyword>
-        <keyword>чемодан для рисования детский кейс</keyword>
+        <keyword>чемодан для малювання дитячий кейс Blue</keyword>
+        <keyword>чемодан для рисования детский кейс Blue</keyword>
         <keyword>Набір для творчості в алюмінієвій</keyword>
         <keyword>Набор для творчества в алюминиевом</keyword>
         <keyword>Набір</keyword>
         <keyword>Набор</keyword>
-        <keywords>Набір для творчості, Набор для творчества, Набір для творчості в алюмінієвій валізі Єдиноріг, Набор для творчества в алюминиевом чемодане, чемодан для малювання дитячий кейс, чемодан для рисования детский кейс, Набір для творчості в алюмінієвій, Набор для творчества в алюминиевом, Набір, Набор</keywords>
+        <keywords>Набір для творчості, Набор для творчества, Набір для творчості в алюмінієвій валізі Єдиноріг, Набор для творчества в алюминиевом чемодане, чемодан для малювання дитячий кейс Blue, чемодан для рисования детский кейс Blue, Набір для творчості в алюмінієвій, Набор для творчества в алюминиевом, Набір, Набор</keywords>
         <param name="Цвет">Голубой</param>
         <param name="Вид творчества">Рисование</param>
         <param name="Пол">Унисекс</param>
@@ -42708,7 +42646,7 @@
         <param name="Тип управління">Електронне</param>
       </offer>
       <offer id="21021" available="true">
-        <name>Дзеркало для макіяжу з 16 LED підсвічуванням Mirror White, Дзеркало, що світиться, для макіяжу. Колір: білий</name>
+        <name>Дзеркало для макіяжу з 16 LED підсвічуванням Mirror White, Дзеркало, що світиться, для макіяжу White</name>
         <categoryId>371033</categoryId>
         <price>320</price>
         <currencyId>UAH</currencyId>
@@ -42755,12 +42693,12 @@
         <keyword>Дзеркало для макіяжу з 16 LED підсвічуванням</keyword>
         <keyword>Зеркало для макияжа с 16 LED подсветкой Mirror</keyword>
         <keyword>Дзеркало</keyword>
-        <keyword>Светящееся зеркало для макияжа</keyword>
+        <keyword>Светящееся зеркало для макияжа White</keyword>
         <keyword>що світиться</keyword>
         <keyword>Зеркало</keyword>
-        <keyword>для макіяжу</keyword>
+        <keyword>для макіяжу White</keyword>
         <keyword>Зеркало для макияжа белый</keyword>
-        <keywords>Дзеркало для макіяжу, Зеркало для макияжа, Дзеркало для макіяжу з 16 LED підсвічуванням, Зеркало для макияжа с 16 LED подсветкой Mirror, Дзеркало, Светящееся зеркало для макияжа, що світиться, Зеркало, для макіяжу, Зеркало для макияжа белый</keywords>
+        <keywords>Дзеркало для макіяжу, Зеркало для макияжа, Дзеркало для макіяжу з 16 LED підсвічуванням, Зеркало для макияжа с 16 LED подсветкой Mirror, Дзеркало, Светящееся зеркало для макияжа White, що світиться, Зеркало, для макіяжу White, Зеркало для макияжа белый</keywords>
         <param name="Цвет">Белый</param>
         <param name="Производитель">Без бренда</param>
       </offer>
@@ -43431,7 +43369,7 @@
         <param name="Производитель">Без бренда</param>
       </offer>
       <offer id="542270" available="true">
-        <name>Ультрафіолетова лампа для Манікюру UV LAMP Sun 6, Світлодіодна сушарка для гель лаку. Колір: білий</name>
+        <name>Ультрафіолетова лампа для Манікюру UV LAMP Sun 6, Світлодіодна сушарка для гель лаку White</name>
         <categoryId>161804</categoryId>
         <price>600</price>
         <currencyId>UAH</currencyId>
@@ -43474,13 +43412,13 @@
         <keyword>Ультрафиолетовая лампа</keyword>
         <keyword>Ультрафіолетова лампа для Манікюру UV LAMP Sun</keyword>
         <keyword>Ультрафиолетовая лампа для Маникюра UV LAMP Sun</keyword>
-        <keyword>Світлодіодна сушарка для гель лаку</keyword>
-        <keyword>Светодиодная сушилка для гель лака</keyword>
+        <keyword>Світлодіодна сушарка для гель лаку White</keyword>
+        <keyword>Светодиодная сушилка для гель лака White</keyword>
         <keyword>Ультрафіолетова лампа для Манікюру</keyword>
         <keyword>Ультрафиолетовая лампа для Маникюра</keyword>
         <keyword>Ультрафіолетова лампа для Манікюру UV</keyword>
         <keyword>Ультрафиолетовая лампа для Маникюра UV</keyword>
-        <keywords>Ультрафіолетова лампа, Ультрафиолетовая лампа, Ультрафіолетова лампа для Манікюру UV LAMP Sun, Ультрафиолетовая лампа для Маникюра UV LAMP Sun, Світлодіодна сушарка для гель лаку, Светодиодная сушилка для гель лака, Ультрафіолетова лампа для Манікюру, Ультрафиолетовая лампа для Маникюра, Ультрафіолетова лампа для Манікюру UV, Ультрафиолетовая лампа для Маникюра UV</keywords>
+        <keywords>Ультрафіолетова лампа, Ультрафиолетовая лампа, Ультрафіолетова лампа для Манікюру UV LAMP Sun, Ультрафиолетовая лампа для Маникюра UV LAMP Sun, Світлодіодна сушарка для гель лаку White, Светодиодная сушилка для гель лака White, Ультрафіолетова лампа для Манікюру, Ультрафиолетовая лампа для Маникюра, Ультрафіолетова лампа для Манікюру UV, Ультрафиолетовая лампа для Маникюра UV</keywords>
         <param name="Цвет">Белый</param>
         <param name="Вид оборудования">УФ лампа</param>
         <param name="Мощность лампы для сушки ногтей">48</param>
@@ -44017,7 +43955,7 @@
         <param name="Производитель">Без бренда</param>
       </offer>
       <offer id="21022" available="true">
-        <name>Дзеркало для макіяжу з 16 LED підсвічуванням Mirror, косметичне дзеркало з підсвічуванням. Колір: рожевий</name>
+        <name>Дзеркало для макіяжу з 16 LED підсвічуванням Mirror, косметичне дзеркало з підсвічуванням Pink</name>
         <categoryId>371033</categoryId>
         <price>420</price>
         <currencyId>UAH</currencyId>
@@ -44061,13 +43999,13 @@
         <keyword>Зеркало для макияжа</keyword>
         <keyword>Дзеркало для макіяжу з 16 LED підсвічуванням</keyword>
         <keyword>Зеркало для макияжа с 16 LED подсветкой Mirror</keyword>
-        <keyword>косметичне дзеркало з підсвічуванням</keyword>
-        <keyword>косметическое зеркало с подсветкой</keyword>
+        <keyword>косметичне дзеркало з підсвічуванням Pink</keyword>
+        <keyword>косметическое зеркало с подсветкой Pink</keyword>
         <keyword>Дзеркало</keyword>
         <keyword>Зеркало</keyword>
         <keyword>Дзеркало для макіяжу косметические зеркала</keyword>
         <keyword>Зеркало для макияжа косметические зеркала</keyword>
-        <keywords>Дзеркало для макіяжу, Зеркало для макияжа, Дзеркало для макіяжу з 16 LED підсвічуванням, Зеркало для макияжа с 16 LED подсветкой Mirror, косметичне дзеркало з підсвічуванням, косметическое зеркало с подсветкой, Дзеркало, Зеркало, Дзеркало для макіяжу косметические зеркала, Зеркало для макияжа косметические зеркала</keywords>
+        <keywords>Дзеркало для макіяжу, Зеркало для макияжа, Дзеркало для макіяжу з 16 LED підсвічуванням, Зеркало для макияжа с 16 LED подсветкой Mirror, косметичне дзеркало з підсвічуванням Pink, косметическое зеркало с подсветкой Pink, Дзеркало, Зеркало, Дзеркало для макіяжу косметические зеркала, Зеркало для макияжа косметические зеркала</keywords>
         <param name="Цвет">Белый</param>
         <param name="Диаметр">130 мм</param>
         <param name="Питание">Батарейки</param>
@@ -45103,7 +45041,7 @@
         <keywords>Спецівниця Spice Spinner, Спецовница Spice Spinner, Спецівниця Spice Spinner Two-Tiered Spice, Спецовница Spice Spinner Two-Tiered Spice, Поворотна підставка для спецій, Поворотная подставка для специй, Карусель для спецій, Карусель для специй, Спецівниця Spice Spinner Two-Tiered, Спецовница Spice Spinner Two-Tiered</keywords>
       </offer>
       <offer id="581634" available="true">
-        <name>Портативний фітнес-блендер у вигляді пляшки на 420мл Juicer YC-02 міксер для смузі та коктейлів. Колір: блакитний</name>
+        <name>Портативний фітнес-блендер у вигляді пляшки на 420мл Juicer YC-02 міксер для смузі та коктейлів Blue</name>
         <categoryId>612</categoryId>
         <price>360</price>
         <currencyId>UAH</currencyId>
@@ -45687,7 +45625,7 @@
         <keywords>Іграшка трек, Игрушка трек, Іграшка трек для котика, Игрушка трек для котика, кошеня з кульками і трекбол пером Orange, котенка с шариками и пером трекбол Orange, Іграшка, Игрушка</keywords>
       </offer>
       <offer id="699365" available="true">
-        <name>Іграшка трек для котика, кошеня з кульками і трекбол пером. Колір: зелений</name>
+        <name>Іграшка трек для котика, кошеня з кульками і трекбол пером Green</name>
         <categoryId>150203</categoryId>
         <price>420</price>
         <currencyId>UAH</currencyId>
@@ -45709,11 +45647,11 @@
         <keyword>Игрушка трек</keyword>
         <keyword>Іграшка трек для котика</keyword>
         <keyword>Игрушка трек для котика</keyword>
-        <keyword>кошеня з кульками і трекбол пером</keyword>
-        <keyword>котенка с шариками и пером трекбол</keyword>
+        <keyword>кошеня з кульками і трекбол пером Green</keyword>
+        <keyword>котенка с шариками и пером трекбол Green</keyword>
         <keyword>Іграшка</keyword>
         <keyword>Игрушка</keyword>
-        <keywords>Іграшка трек, Игрушка трек, Іграшка трек для котика, Игрушка трек для котика, кошеня з кульками і трекбол пером, котенка с шариками и пером трекбол, Іграшка, Игрушка</keywords>
+        <keywords>Іграшка трек, Игрушка трек, Іграшка трек для котика, Игрушка трек для котика, кошеня з кульками і трекбол пером Green, котенка с шариками и пером трекбол Green, Іграшка, Игрушка</keywords>
       </offer>
       <offer id="699366" available="true">
         <name>Іграшка трек для котика, кошеня з кульками і трекбол пером Blue</name>

@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<yml_catalog date="2026-12-17 11:31">
+<yml_catalog date="2026-12-18 11:02">
   <shop>
     <name>Top Sale Ukraine</name>
     <company>Top Sale Ukraine</company>
@@ -594,7 +594,7 @@
         <picture>https://www.websklad.biz.ua/storage/6480/htefdgrtfdsfgrfdsfds.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/6485/ergfdbgrfesdgsdsfd.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/6490/twefgefsdaesdasd.jpg</picture>
-        <quantity_in_stock>3</quantity_in_stock>
+        <quantity_in_stock>2</quantity_in_stock>
         <description><![CDATA[<p>Машинка для стрижки волосся &ndash; річ незамінна для перукарень та салонів краси. Але технології йдуть вперед і тепер машинка для стрижки волосся доступна кожному, і дозволяє заощадити на стрижці!</p>
 <p>Набір для стрижки Gemei GM-6042 допоможе Вам забути про відвідування дорогих салонів та перукарень. Тепер будь-яку стильну зачіску ви створите буквально за лічені хвилини.</p>
 <p>Професійні машинки для стрижки волосся Gemei дозволяють в домашніх умовах зробити модну зачіску і підтримувати її без послуг перукаря. Встановіть потрібну довжину стрижки за допомогою регулятора та увімкніть машинку одним легким рухом. Міняти довжину стрижки максимально просто, як і доглядати машинку. Тример GEMEI GM-6042 дозволяє зробити стрижку різної довжини. Крім того, в комплекті йде спеціальна олія для змащування ножів машинки, а також щіточка для чищення Машинка для стрижки волосся Gemei GM-6042 має низький рівень шуму і вібрації, завдяки чому Ви не зазнаєте ніякого дискомфорту під час роботи з триммером.</p>
@@ -1485,7 +1485,7 @@
         <param name="Страна производитель">Китай</param>
         <param name="Состояние">Новое</param>
       </offer>
-      <offer id="159976" available="true">
+      <offer id="159976" available="false">
         <name>Тактичний Ліхтар Bailong BL-1831 T6 Police, надпотужний ліхтарик, ліхтарик із зарядкою від USB</name>
         <categoryId>150410</categoryId>
         <price>360</price>
@@ -1501,7 +1501,7 @@
         <picture>https://www.websklad.biz.ua/storage/15984/rkvypkyvpuyfp.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/15992/rekvapkypfuy-1.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/16002/rekvpuyfvyfuyfpy.jpg</picture>
-        <quantity_in_stock>1</quantity_in_stock>
+        <quantity_in_stock>0</quantity_in_stock>
         <description><![CDATA[<p>Супер яскравий ліхтар Police BL-1831-T6. Усередині знаходиться дуже потужний світлодіод фірми СREE Т6. Потужність світлового потоку даного світлодіода 1200 lumen !!! </p>
 <p>Ліхтар BL-1831 T6 має 5 режимів роботи: Турбо, Середній, Економ рівні яскравості, режим Стробоскоп (аварійне миготливе світло) та режим SOS. Направивши ліхтар у небо у режимі Стробоскоп або SOS, сторонній спостерігач зможе побачити промінь світла у радіусі 1000 метрів. Перемикання режимів здійснюється підлогою натисканням силіконової кнопки включення, яка знаходиться біля основи головки ліхтаря.</p>
 <p>Масштабування від 1 до 2000х здійснюється легким рухом однієї руки. Фокус променя змінюється висуванням головної частини ліхтаря від основи перед. Фокусувальна лінза дає можливість змінювати кут розсіювання світла від широкої плями до вузькоспрямованого променя.</p>
@@ -1725,7 +1725,7 @@
         <picture>https://www.websklad.biz.ua/storage/20766/yergdsfhrstrare.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/20775/y5erdsfhrsr.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/20782/y4ergdsfhfhrtsre.jpg</picture>
-        <quantity_in_stock>3</quantity_in_stock>
+        <quantity_in_stock>2</quantity_in_stock>
         <description><![CDATA[<p>Електробритва MG-687 призначена для ефективного та бережного гоління з використанням як сухої, так і вологого техніки. Три рухомі роторні головки з подвійними лезами щільно прилягають до шкіри, забезпечуючи точне видалення волосків і комфорт під час процедури. Завдяки системі повторення контурів обличчя бритва мінімізує подразнення, одночасно підтримуючи високу швидкість і якість гоління.</p>
 
 <h2>Чому користувачі обирають цю модель</h2>
@@ -3426,7 +3426,7 @@
         <picture>https://www.websklad.biz.ua/storage/28401/rwasdfedsafds.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/28410/wedasfrsdafds.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/28448/cuvfifukviavi.jpg</picture>
-        <quantity_in_stock>3</quantity_in_stock>
+        <quantity_in_stock>2</quantity_in_stock>
         <description><![CDATA[<p><span>Електрична м'ясорубка Rainberg призначена для виготовлення фаршу з м'яса, риби, грибів, нарізки овочів та фруктів, профілювання пісочного та пельменного тіста. Тип м'ясорубки &mdash; шнековий.</span><br /><br /><span>Дана модель забезпечена функцією "реверс": для запобігання ущільненню продуктів усередині м'ясорубки передбачено режим зворотного обертання шнека.</span><br /><span>Корпус м'ясорубки виготовлений із міцного пластику, на нижній частині корпусу розташовані прогумовані ніжки для додаткової стійкості.</span><br /><span>Потужність двигуна 3800 Вт, 2 гострі ножі з нержавіючої сталі. Головка корпусу із алюмінію. Набір ґрат для приготування фаршу. Низький рівень шуму. Хрестоподібний ніж із нержавіючої сталі.</span><br /><span>М'ясорубка незамінний прилад у домашньому побуті.</span><br /><span>Прекрасний пристрій, який заощадить максимум часу під час приготування фаршу та ковбас. Потужність м'ясорубки складає 3800 Вт, тобто за 1 хвилину його експлуатації ви зможете приготувати до 2 кг фаршу. /span></p>
 <ul>
 <li><span>Потужність 3800 Вт;</span></li>
@@ -5689,83 +5689,6 @@
         <param name="Зона использования">Для окантовки; Для бороды и усов; Для головы; Для интимных зон; Для тела</param>
         <param name="Тип аккумулятора">Li-Ion</param>
       </offer>
-      <offer id="382251" available="false">
-        <name>Професійний потужний фен з насадками VGR V-402 з концентратором та дифузором для сушіння та укладання волосся</name>
-        <categoryId>617</categoryId>
-        <price>1340</price>
-        <currencyId>UAH</currencyId>
-        <vendorCode>ws82963</vendorCode>
-        <picture>https://www.websklad.biz.ua/storage/38294/4cfyvapukyfafy.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/38297/4kcuayukavfyyv.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/38299/ckuayfvuavyfyv.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/38301/4kcfvapekucafyv.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/38303/kcfyvapukfyvafvy.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/38304/cfyayapeukcafvy.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/38306/cfyvukcfvafvy.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/38308/4kcfvayfukcfayv.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/38310/kcyfvafaukcayv.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/38312/kcvaykuayvf.jpg</picture>
-        <quantity_in_stock>0</quantity_in_stock>
-        <description><![CDATA[<p><b>Фен для волосся з дифузором VGR Hair Dryer V-402 2200W з подачею холодного повітря 3 режими температури.</b></p>
-<p>Мрія кожної жінки &ndash; здорове, блискуче, густе волосся. У гонитві за такою метою прекрасні володарки як довгого, так і короткого волосся витрачають чимало засобів і нервів. Адже хочеться надати гриві обсягу, слухняності, блиску, гладкості, привабливого і гармонійного вигляду.</p>
-<p>В арсеналі засобів для догляду за волоссям одна з передових позицій займає фен для волосся. Тому справжній професійний фен повинен відповідати вимогам абсолютно всіх. від майстрів у салоні, до домогосподарок.</p>
-<p><b>Професійний фен VGR V-402</b><span>&nbsp;</span>&mdash; це ідеальний фен, що зробить Ваше волосся ще більш шовковистим, доглянутим і красивим. Ця модель має високу потужність &mdash; 2200 Вт, тому укладання з його допомогою швидке та легке. Корпус фена зроблений з якісного термостійкого пластику.<br />Фен іонний для волосся з дифузором VGR Professional Hair Dryer V-402 має 3 налаштування нагріву та 2 налаштування швидкості.</p>
-<p>Він рівномірно розподіляє тепло, має ергономічну збалансовану та тиху продуктивність. Є кнопка подачі холодного повітря та подвійний пристрій захисту від перегріву.</p>
-<p><b>Професійний фен VGR V-402</b><span>&nbsp;</span>&mdash; це ідеальний фен, що зробить Ваше волосся ще більш шовковистим, доглянутим і красивим. Ця модель має високу потужність &mdash; 2200 Вт, тому укладання з його допомогою має бути швидким і легким. Корпус фена виготовлений з якісного термостійкого пластику.</p>
-<p><b>Особливості:</b></p>
-<ol>
-<li>Фен VGR Professional Hair Dryer V-402 має 3 налаштування нагріву та 2 налаштування швидкості;</li>
-<li>Це професійний фен для волосся з сучасним дизайном та великою потужністю 1800-2200 Вт;</li>
-<li>Він рівномірно розподіляє тепло, має ергономічну збалансовану та тиху продуктивність;</li>
-<li>Є кнопка подачі холодного повітря та подвійний пристрій захисту від перегріву.</li>
-</ol>
-<p><b>Характеристики:</b></p>
-<ul>
-<li>Матеріал корпусу: пластик;</li>
-<li>Вихідна потужність: 1800-2200 Вт;</li>
-<li>Частота: 50/60 Гц;</li>
-<li>Подача холодного повітря: так;</li>
-<li>Кількість швидкостей: 2;</li>
-<li>У температурних режимах: 3;</li>
-<li>Вигляд насадки: концентратор та дифузор;</li>
-<li>Довжина кабелю: 3 м;</li>
-<li>Габарити: 28 х 22 х 4.5 см;</li>
-<li>Вага: 855 р.</li>
-<li>Розмір: One size</li>
-<li>Колір: Рожевий, Чорний</li>
-</ul>
-<p><br /><b>Комплектація:</b></p>
-<ol>
-<li>Професійний фен VGR V-402;</li>
-<li>2х насадки;</li>
-<li>Інструкція Eng;</li>
-<li>Пакувальна (подарункова) коробка.</li>
-</ol>]]></description>
-        <keyword>Професійний потужний фен</keyword>
-        <keyword>Профессиональный мощный фен</keyword>
-        <keyword>Професійний потужний фен з насадками VGR V-402</keyword>
-        <keyword>Профессиональный мощный фен с насадками VGR V-402</keyword>
-        <keyword>Професійний потужний фен з насадками</keyword>
-        <keyword>Профессиональный мощный фен с насадками</keyword>
-        <keyword>Професійний потужний</keyword>
-        <keyword>Профессиональный мощный</keyword>
-        <keyword>Професійний потужний фен VGR</keyword>
-        <keyword>Профессиональный мощный фен VGR</keyword>
-        <keywords>Професійний потужний фен, Профессиональный мощный фен, Професійний потужний фен з насадками VGR V-402, Профессиональный мощный фен с насадками VGR V-402, Професійний потужний фен з насадками, Профессиональный мощный фен с насадками, Професійний потужний, Профессиональный мощный, Професійний потужний фен VGR, Профессиональный мощный фен VGR</keywords>
-        <param name="Производитель">VGR</param>
-        <param name="Цвет корпуса">Серый</param>
-        <param name="Мощность фена">2200</param>
-        <param name="Количество режимов работы">3</param>
-        <param name="Количество скоростей">2</param>
-        <param name="Количество температурных режимов">3</param>
-        <param name="Функция ионизации">Нет</param>
-        <param name="Холодный обдув">Да</param>
-        <param name="Режим Турбо">Да</param>
-        <param name="Тип">Фен</param>
-        <param name="Турмалиновое покрытие">Нет</param>
-        <param name="Состояние">Новое</param>
-        <param name="Тип питания">Сеть 220 В</param>
-      </offer>
       <offer id="390670" available="false">
         <name>Набір ножів універсальний кухонний Magio MG-1091, набір кухарських ножів, кухонні ножі</name>
         <categoryId>150203</categoryId>
@@ -6831,7 +6754,7 @@
         <param name="Особенности">FM-приемник, Зарядка плеера/смартфона</param>
         <param name="Материал корпуса">Пластик</param>
       </offer>
-      <offer id="460745" available="true">
+      <offer id="460745" available="false">
         <name>Портативна Bluetooth колонка TG619C FM-радіо USB/TF з ремінцем, колонка з акумулятором Green</name>
         <categoryId>6371101</categoryId>
         <price>600</price>
@@ -6847,7 +6770,7 @@
         <picture>https://www.websklad.biz.ua/storage/44388/hegrfdsaewfsgfesda.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/44395/hyt4esgsdfras.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/44400/hyergtewfsdaesdafesad.jpg</picture>
-        <quantity_in_stock>1</quantity_in_stock>
+        <quantity_in_stock>0</quantity_in_stock>
         <description><![CDATA[<p><strong>Портативна колонка з Bluetooth TG619C</strong><span>&nbsp;</span>- призначена для відтворення mp3 файлів із зовнішніх носіїв (<strong>USB-флеш пам'ять або microSD пам'ять</strong>), а також колонку можна підключати через порт<span>&nbsp;</span><strong>Bluetooth<span>&nbsp;</span></strong>до телефону або планшета та слухати музику.</p>
 <p><strong>Роз'єм AUX</strong><span>&nbsp;</span> дозволить вам користуватися портативною колонкою через телефон тим самим використовувати її як підсилювач звуку. Підтримка <span>&nbsp;</span><strong>FM-радіо</strong>, ви можете безпосередньо знайти радіостанцію в області прослуховування. Пряме зчитування <strong><span>&nbsp;</span>TF-карти та U-диска; SW</strong>.</p>
 <p>Дальність прийому<span>&nbsp;</span><strong>Bluetooth<span>&nbsp;</span></strong>може досягати<span>&nbsp;</span><strong>10 метрів</strong >. Підтримка лінії в аудіо-вході забезпечує функцію комп'ютерного динаміка.</p>
@@ -8027,7 +7950,7 @@
         <picture>https://www.websklad.biz.ua/storage/49125/kpavykfuyvapvyfvay.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/49132/ekpvyapyepuyuvy.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/49142/ukpyvakpuypkyuecypy.jpg</picture>
-        <quantity_in_stock>3</quantity_in_stock>
+        <quantity_in_stock>1</quantity_in_stock>
         <description><![CDATA[<p><strong>Машинка для стрижки волосся дітей<span>&nbsp;</span></strong><strong>VGR V-150&nbsp;</strong>- це дитяча машинка для стрижки, яка використовує керамічне лезо з R- образними зубами для стрижки дитячого волосся, не висмикуючи волосся і не дряпаючи шкіру. Має дуже низький рівень шуму та підходить для немовлят, дітей ясельного віку, дітей з аутизмом та сенсорно-чутливих дітей.</p>
 <p><strong>Бездротове використання та заряджання від USB:<span>&nbsp;</span></strong>після стрижки протягом ~60 хвилин, коли індикатор живлення загориться червоним, Вам необхідно зарядити його через USB-кабель протягом 5 годин.</p>
 <p><strong>Чудова водонепроникність:<span>&nbsp;</span></strong>дитяча машинка водонепроникна за стандартом<strong><span>&nbsp;</span>IPX-7</strong>, що означає можливість мити ріжучу головку у воді.</p>
@@ -14321,7 +14244,7 @@
         <picture>https://www.websklad.biz.ua/storage/81271/revapkivfpuifi.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/81276/oerrpvpuifi.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/81282/oervarkpif.jpg</picture>
-        <quantity_in_stock>3</quantity_in_stock>
+        <quantity_in_stock>2</quantity_in_stock>
         <description><![CDATA[<p><strong>VGR V-663 - це акумуляторна бездротова машинка для стрижки волосся і бороди з футуристичним дизайном і фантастичною точністю зрізу. У машинці зійшлося воєдино все найнеобхідніше для ідеальної стрижки: ніж зі сталі шириною 45 мм і висотою зрізу 0.5 мм, літій іонний акумулятор, збільшений час автономної роботи до 200 хвилин до 200 хвилин <span> дисплей</strong>.</p>
 <p><strong>Переваги:</strong></p>
 <ul>
@@ -17181,7 +17104,7 @@
         <param name="Тип прибора">Машинка для стрижки бороды и усов</param>
         <param name="Триммер для окантовки">Нет</param>
       </offer>
-      <offer id="681623" available="true">
+      <offer id="681623" available="false">
         <name>Електробритва VGR V-308 GOLD шейвер</name>
         <categoryId>3314</categoryId>
         <price>920</price>
@@ -17197,7 +17120,7 @@
         <picture>https://www.websklad.biz.ua/storage/98080/reirkikrkei.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/98081/krirkvirkive.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/98084/kuipkkkif.jpg</picture>
-        <quantity_in_stock>1</quantity_in_stock>
+        <quantity_in_stock>0</quantity_in_stock>
         <description><![CDATA[<p><strong>Електроритва VGR V308 GOLD </strong>&ndash; це компактний та потужний фольговий шейвер з подвійною системою лез, який забезпечує гладке та комфортне сухе гоління. Високошвидкісний двигун 7000 & 9000 RPM легко справляється з густою щетиною, а акумулятор 1500 mAh забезпечує вражаючі 159 хвилин автономної роботи. Міцна ABS-конструкція робить пристрій довговічним, а LED-дисплей допомагає контролювати заряд батареї. Знімна фольгова головка полегшує очищення, а невеликий розмір дозволяє брати шейвер у поїздки та використовувати за будь-яких умов.</p>
 <div>
 <h2><strong>Переваги</strong></h2>
@@ -17281,7 +17204,7 @@
         <picture>https://www.websklad.biz.ua/storage/98409/reikvikkvi.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/98411/kpikvkivkkf.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/98413/reivrkikif.jpg</picture>
-        <quantity_in_stock>2</quantity_in_stock>
+        <quantity_in_stock>1</quantity_in_stock>
         <description><![CDATA[<p>Шейвер &nbsp;VGR V-308&nbsp;в стильному зеленому корпусі &mdash; це сучасне рішення для ідеального гоління без роздратування. Завдяки високоякісній 3D-сітковій системі і регульованому двигуну з частотою до 9000 об/хв, пристрій забезпечує виключно гладкий результат навіть у важкодоступних зонах.</p>
 <p>Професіонали гідно оцінять можливість&nbsp;плавного регулювання між трьома швидкостями (9000/8000/7000 об/хв)&nbsp;&mdash; індивідуальний підхід до кожного типу волосся. Потужний літій-іонний акумулятор ємністю 1200 мАч гарантує до 150 хвилин автономної роботи, а швидка зарядка за 2 години дозволяє завжди бути готовим до роботи.</p>
 <p>Працює як у бездротовому, так і в дротовому режимі, що робить його універсальним для салонного та домашнього використання. Інтелектуальний LCD-дисплей відображає всю важливу інформацію: рівень заряду, вибрану швидкість, статус батареї та процес зарядки.</p>
@@ -18923,7 +18846,7 @@
         <picture>https://www.websklad.biz.ua/storage/99202/pkpivfpifpfpuk.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/99203/raspvifpifpif.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/99206/ravpvivifavif.jpg</picture>
-        <quantity_in_stock>2</quantity_in_stock>
+        <quantity_in_stock>1</quantity_in_stock>
         <description><![CDATA[<p>VGR V-001 &amp; V-977 &mdash; це преміальний набір для догляду за волоссям, що включає високопродуктивну машинку для стрижки волосся та триммер з регульованою швидкістю, керамічними лезами та тривалим часом роботи від акумулятора. Завдяки 14 насадкам-гребінцям, світлодіодним дисплеям, ергономічному дизайну та подвійним опціям зарядки, він забезпечує точні, професійні результати як для перукарів, так і для домашніх користувачів.</p>
 <p>Комплект VGR &mdash; це найкращий набір для догляду за собою для професіоналів та особистого використання. Цей преміальний набір включає машинку для стрижки волосся V-001 та триммер для волосся V-977, оснащені потужним двигуном BLDC, що забезпечує швидкість до 9000 об/хв для машинки та 8000 об/хв для тримера, гарантуючи точне та ефективне стриження. Оснащений 21-рівневим регулюванням швидкості, керамічними лезами з DLC-покриттям та регульованими важелями, цей комбінований набір гарантує точність, швидкість та тривалу роботу. Його світлодіодний дисплей надає важливу інформацію в реальному часі, таку як швидкість, час роботи та заряд акумулятора. Завдяки акумулятору 4600 мАг для машинки для стрижки та акумулятору 2500 мАг для тримера ви можете користуватися пристроєм до 300 хвилин після повної зарядки. Цей професійний набір для перукарів &mdash; ідеальний вибір для точності, довговічності та універсальності.</p>
 <h2><strong>VGR V-001 PRO (машинка):</strong></h2>
@@ -24618,73 +24541,6 @@
         <param name="Функция автоотключения">Да</param>
         <param name="Материал подошвы утюга">керамика</param>
       </offer>
-      <offer id="424084" available="false">
-        <name>Годинник наручний чоловічий SKMEI 1628BKW, чоловічий армійський водостійкий тактичний годинник</name>
-        <categoryId>151105</categoryId>
-        <price>480</price>
-        <currencyId>UAH</currencyId>
-        <vendorCode>ws47176</vendorCode>
-        <picture>https://www.websklad.biz.ua/storage/33535/t4esgerfdsaerfsadafsd.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/33540/euyvpfpuyvpuyvfk.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/33544/tresdferfasaferweasd.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/33548/ewfsdgerwfaerwasfdd.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/33553/k3cuaypuavpayfv.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/33556/kuayvypufyavuyfayv.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/33561/euvpyfpkpuyfvy.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/33566/e4uypvfprkypeuyvf.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/33572/ecuypvpyfepufyy.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/33579/ecuyvpuvuaefavyf.jpg</picture>
-        <quantity_in_stock>0</quantity_in_stock>
-        <description><![CDATA[<p>Годинник SKMEI 1628BKW — це стриманий цифровий аксесуар у класичному чорному виконанні, який поєднує практичність, лаконічний вигляд і міцність. Прямокутний корпус із матовим покриттям і рельєфними кнопками виглядає стильно та сучасно. Ця модель ідеально підходить як для повсякденного носіння в місті, так і для активного використання на природі чи у спортзалі.</p>
-
-<p>Функціонал моделі охоплює все необхідне: подвійний час, будильник, секундомір, таймер зворотного відліку, дату, день тижня, автоматичний календар, підсвітку та змінний формат часу (12/24 год). Завдяки водозахисту до 50 метрів, годинник витримує бризки, дощ і миття рук, не втрачаючи своєї надійності. SKMEI 1628BKW — це впевнений вибір для тих, хто цінує мінімалізм і функціональність у кожній деталі.</p>
-
-<h2>Характеристики:</h2>
-<ul>
-  <li>Тип: електронний</li>
-  <li>Дисплей: цифровий з LED-підсвіткою</li>
-  <li>Функції: подвійний час, будильник, секундомір, таймер, день тижня, дата, автокалендар, підсвітка</li>
-  <li>Формат часу: 12/24 години</li>
-  <li>Матеріал корпусу: міцний пластик</li>
-  <li>Матеріал ремінця: гнучкий поліуретан</li>
-  <li>Водозахист: до 50 метрів (WR50M)</li>
-  <li>Живлення: стандартна батарейка</li>
-</ul>
-
-<h2>Переваги:</h2>
-<ul>
-  <li>Універсальний дизайн у чорному кольорі</li>
-  <li>Зносостійкий корпус і зручний ремінець</li>
-  <li>Повний набір функцій для щоденного використання</li>
-  <li>Інтуїтивне керування кнопками</li>
-  <li>Підходить для спорту, навчання, роботи чи подорожей</li>
-  <li>Надійний рівень водозахисту для повсякденних умов</li>
-</ul>]]></description>
-        <keyword>Годинник наручний чоловічий</keyword>
-        <keyword>Часы наручные мужские</keyword>
-        <keyword>Годинник наручний чоловічий SKMEI 1628BKW</keyword>
-        <keyword>Часы наручные мужские SKMEI 1628BKW</keyword>
-        <keyword>чоловічий армійський водостійкий тактичний</keyword>
-        <keyword>мужские армейские водостойкие тактические часы</keyword>
-        <keyword>Годинник наручний чоловічий SKMEI</keyword>
-        <keyword>Часы наручные мужские SKMEI</keyword>
-        <keyword>Годинник наручний</keyword>
-        <keyword>Часы наручные</keyword>
-        <keywords>Годинник наручний чоловічий, Часы наручные мужские, Годинник наручний чоловічий SKMEI 1628BKW, Часы наручные мужские SKMEI 1628BKW, чоловічий армійський водостійкий тактичний, мужские армейские водостойкие тактические часы, Годинник наручний чоловічий SKMEI, Часы наручные мужские SKMEI, Годинник наручний, Часы наручные</keywords>
-        <param name="Цвет корпуса">Черный</param>
-        <param name="Производитель">Skmei</param>
-        <param name="Страна производитель">Китай</param>
-        <param name="Пол">Мужской</param>
-        <param name="Тип">Спортивные часы</param>
-        <param name="Тип механизма">Электронный</param>
-        <param name="Источник питания">Батарейка</param>
-        <param name="Циферблат">Цифровой</param>
-        <param name="Индикация">Арабские цифры</param>
-        <param name="Формат времени">12/24 часа</param>
-        <param name="Форма">Прямоугольная</param>
-        <param name="Материал">Пластик</param>
-        <param name="Состояние">Новое</param>
-      </offer>
       <offer id="424286" available="false">
         <name>Годинник наручний чоловічий SKMEI 1851AG, годинник наручний електронний тактичний, протиударний годинник</name>
         <categoryId>151105</categoryId>
@@ -25919,7 +25775,7 @@
         <param name="Состояние">Новое</param>
         <param name="Крепление">Ремешок</param>
       </offer>
-      <offer id="483717" available="true">
+      <offer id="483717" available="false">
         <name>Ліхтар налобний Police BL-6699 (204C), Налобний ліхтарик bailong, Налобний ліхтарик з usb зарядкою</name>
         <categoryId>150410</categoryId>
         <price>420</price>
@@ -25935,7 +25791,7 @@
         <picture>https://www.websklad.biz.ua/storage/47300/4tegrgstrefesd.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/47305/t4ergsdrefdafdsafds.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/47315/4tergdsesdgrgsd.jpg</picture>
-        <quantity_in_stock>1</quantity_in_stock>
+        <quantity_in_stock>0</quantity_in_stock>
         <description><![CDATA[<p>Налобний ліхтар Bailong Police BL 6699 T6 оснащений одним світлодіодом Cree XM-L T6 потужністю 28000W, який забезпечить яскравий світловий потік на дальній відстані (до 300м.). Даний ліхтар на лоб працює від двох акумуляторів 18650 Li-ion. Корпус даної моделі ліхтарика комбінований з металу та пластику, але, не дивлячись на це, корпус ліхтаря досить надійний і міцний.</p>
 <p>Має регульовану головку ліхтаря до 90 градусів. До того ж, слід зазначити, що ліхтар налобний Police 204C (BL-6699) дуже зручно сидить на голові за рахунок розміщення елемента живлення на потилиці, що забезпечує рівномірний розподіл ваги ліхтарика по всій голові. Джерелом живлення є два акумулятори 18650, який входить в комплект поставки. Світлодіодний ліхтар налобний Police 204С (BL-6699) - це відмінний ліхтар з дуже потужним світловим потоком, який знадобиться як у побуті, так і для інших завдань.</p>
 <p><strong>Характеристики налобного ліхтаря Bailong Police BL 6699 T6 (BL 204C T6):</strong></p>
@@ -30712,7 +30568,7 @@
         <picture>https://www.websklad.biz.ua/storage/100086/rkvaipifvifpkif.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/100087/rekairpkivfpifprki.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/100089/pkvipivfprivafi.jpg</picture>
-        <quantity_in_stock>4</quantity_in_stock>
+        <quantity_in_stock>3</quantity_in_stock>
         <description><![CDATA[<p>Налобний ліхтар NIGHT VISION FLUORESCENCE PLD-903-TG &mdash; це потужний та зручний пристрій для освітлення, створений для використання в будь-яких умовах. Він ідеально підійде для походів, риболовлі, ремонту або інших завдань, де потрібне яскраве світло та вільні руки. Оснащений 1 режимом освітлення, акумуляторами 2x18650, функцією збільшення (zoom) та зарядкою через Type-C, що забезпечує тривалу та комфортну експлуатацію.</p>
 <h2>Основні характеристики налобного ліхтаря PLD-903-TG:</h2>
 <ul>
@@ -31079,7 +30935,7 @@
         <param name="Тип нагревательного элемента">Скрытый нагревательный элемент</param>
         <param name="Функция автоотключения">Да</param>
       </offer>
-      <offer id="773953" available="true">
+      <offer id="773953" available="false">
         <name>Електрочайник Adler AD 1349 1Л 900Вт Gooseneck з точним контролем температури White</name>
         <categoryId>640</categoryId>
         <price>2240</price>
@@ -31094,7 +30950,7 @@
         <picture>https://www.websklad.biz.ua/storage/104217/pyvfpyvfpyppfyp.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/104220/uayfvvyfayfauy.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/104224/revaarvpvyfpyf.jpg</picture>
-        <quantity_in_stock>1</quantity_in_stock>
+        <quantity_in_stock>0</quantity_in_stock>
         <description><![CDATA[<p>Відкрийте для себе новий рівень зручності та вишуканості на кухні з електрочайником Adler AD 1349. Цей елегантний чайник ємністю 1,0 літра пропонує низку інноваційних функцій, які задовольнять потреби навіть найвибагливіших користувачів.</p>
 <p>Adler AD 1349 &ndash; це не просто електрочайник, це сучасний чайник, що поєднує в собі функціональність та елегантний дизайн. Завдяки широкому діапазону регулювання температури та інноваційним функціям цей чайник задовольнить потреби кожного користувача, забезпечуючи при цьому безпеку та комфорт використання.</p>
 <p>Чайник AD 1349 - Gooseneck &mdash; ідеальне рішення для любителів кави, які цінують точність та контроль над процесом заварювання. Оснащений функцією точного нагрівання води до певних температур: 91°C, 93°C або 96°C, він дозволяє ідеально налаштувати температуру для різних способів заварювання кави. Функція точного нагрівання води була спеціально розроблена для заварювання меленої кави у зернах. Завдяки можливості вибору однієї з трьох температур ви можете точно контролювати процес екстракції, що дозволяє отримати найкращий смак та аромат від кожної чашки кави.</p>
@@ -33042,7 +32898,7 @@
         <picture>https://www.websklad.biz.ua/storage/30431/euavifvifvi.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/30439/evpkeavfvvi.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/30451/fiapuifvavi.jpg</picture>
-        <quantity_in_stock>5</quantity_in_stock>
+        <quantity_in_stock>4</quantity_in_stock>
         <description><![CDATA[<p><strong>Налобний ліхтарик X-Balog BL-T07B-P90</strong><span>&nbsp;</span>- налобний акумуляторний ліхтар з лінзою для фокусування світлового потоку. Має три режими роботи: яскравий, економний та стробоскоп.</p>
 <p>Перевагою є міцний, стійкий до ударів, пошкоджень та вологи, анодований алюмінієвий корпус, який до того ж досить легкий, щоб тримати на голові без додаткового дискомфорту.</p>
 <p>Робота налобного ліхтаря виконується за рахунок акумуляторів, що заряджаються, які можна підзарядити як від прикурювача, так і мережі.</p>
@@ -33598,63 +33454,6 @@
         <keyword>Часы наручные мужские SKMEI 1155BAG</keyword>
         <keywords>Годинник наручний чоловічий, Часы наручные мужские, Годинник наручний чоловічий SKMEI 1155BAG RED CAMO, Часы наручные мужские SKMEI 1155BAG RED CAMO, брендовий чоловічий годинник RED CAMO, брендовые мужские часы RED CAMO, Годинник наручний чоловічий SKMEI, Часы наручные мужские SKMEI, Годинник наручний чоловічий SKMEI 1155BAG, Часы наручные мужские SKMEI 1155BAG</keywords>
         <param name="Цвет корпуса">Черный</param>
-        <param name="Производитель">Skmei</param>
-        <param name="Страна производитель">Китай</param>
-        <param name="Пол">Мужской</param>
-        <param name="Тип">Спортивные часы</param>
-        <param name="Тип механизма">Электронный</param>
-        <param name="Источник питания">Батарейка</param>
-        <param name="Циферблат">Цифровой</param>
-        <param name="Индикация">Арабские цифры</param>
-        <param name="Формат времени">12/24 часа</param>
-        <param name="Форма">Круглая</param>
-        <param name="Материал">Пластик</param>
-        <param name="Состояние">Новое</param>
-      </offer>
-      <offer id="337913" available="false">
-        <name>Наручні спортивні годинники SKMEI 1155BWT з прозорим корпусом та подвійним часом</name>
-        <categoryId>151105</categoryId>
-        <price>540</price>
-        <currencyId>UAH</currencyId>
-        <vendorCode>ws94636-6</vendorCode>
-        <picture>https://www.websklad.biz.ua/storage/31902/gtrefdserfads.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/31910/ecuipafpuckfipui.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/31921/grwafsdrwfaeasd.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/31929/gtrefdserfasd.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/31937/grwasdferfads.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/31943/gtrwesfaderdfads.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/31951/trefsadaerfads.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/31961/nukvaprirakvipuk.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/31970/4ukpvaririvar.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/31977/nukvirarkfkiv.jpg</picture>
-        <quantity_in_stock>0</quantity_in_stock>
-        <description><![CDATA[<p>Наручні годинники SKMEI 1155BWT — це спортивна модель з комбінованим аналогово-цифровим циферблатом, створена для активних чоловіків. Міцний прозорий корпус та ремінець з поліуретану забезпечують стильний зовнішній вигляд і надійність у повсякденному носінні. Годинники підходять для використання у спортзалі, на вулиці та в повсякденному житті завдяки водозахисту та широкому набору функцій.</p> 
-<h2>Переваги</h2> 
-<ul> 
-<li>Комбінація аналогового та цифрового відображення часу для зручності читання.</li> 
-<li>Міцний прозорий корпус і ремінець, що надають моделі сучасний і спортивний вигляд.</li> 
-<li>Функції будильника, секундоміра, календаря та подвійного часу з LED підсвіткою для комфортного використання в будь-який час доби.</li> 
-</ul> 
-<h2>Де використовується</h2> 
-<p>Годинники SKMEI 1155BWT підходять для спортивних занять, активного відпочинку та повсякденного носіння. Завдяки водозахисту до 50 метрів і вдалому поєднанню функцій, модель зручна для тривалого використання на вулиці й удома.</p> 
-<h2>Характеристики</h2> 
-<ul> 
-<li>Кварцовий механізм з аналогово-цифровим відображенням часу.</li> 
-<li>Водостійкість до 50 метрів (WR50).</li> 
-<li>Корпус із ударостійкого прозорого пластику та ремінець із поліуретану.</li> 
-</ul>]]></description>
-        <keyword>Наручні спортивні годинники</keyword>
-        <keyword>Наручные спортивные часы</keyword>
-        <keyword>Наручні спортивні годинники SKMEI 1155BWT</keyword>
-        <keyword>Наручные спортивные часы SKMEI 1155BWT</keyword>
-        <keyword>Наручні спортивні годинники SKMEI</keyword>
-        <keyword>Наручные спортивные часы SKMEI</keyword>
-        <keyword>Наручні спортивні</keyword>
-        <keyword>Наручные спортивные</keyword>
-        <keyword>Skmei</keyword>
-        <keyword>Наручні спортивні годинники спортивные часы</keyword>
-        <keywords>Наручні спортивні годинники, Наручные спортивные часы, Наручні спортивні годинники SKMEI 1155BWT, Наручные спортивные часы SKMEI 1155BWT, Наручні спортивні годинники SKMEI, Наручные спортивные часы SKMEI, Наручні спортивні, Наручные спортивные, Skmei, Наручні спортивні годинники спортивные часы</keywords>
-        <param name="Цвет корпуса">Белый</param>
         <param name="Производитель">Skmei</param>
         <param name="Страна производитель">Китай</param>
         <param name="Пол">Мужской</param>
@@ -35744,7 +35543,7 @@
         <picture>https://www.websklad.biz.ua/storage/64225/euivpprifpifv.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/64235/euivipfppif.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/64243/pkuviairrakvpkv.jpg</picture>
-        <quantity_in_stock>3</quantity_in_stock>
+        <quantity_in_stock>2</quantity_in_stock>
         <description><![CDATA[<p>Лампа нового покоління виготовлена ​​за найновішими технологіями та останніми розробками, модель призначена як для професійного, так і для домашнього використання. Перевага використання даної лампи полягає у високій швидкості полімеризації. Одна й та сама поверхня висушується вдвічі швидше, і один шар лаку можна висушити від 10 секунд (залежить від марки гель-лаку, колірного пігменту). Термін служби лампи становить понад 50 000 годин, що також значно вище, ніж показники ультрафіолетових ламп. LED технологія дозволяє заощаджувати на електриці до 10 разів! Лампа призначена для полімеризації всіх видів гелів для нарощування нігтів, а також для всіх видів гель-лаків. Прилад оснащений інфрачервоним датчиком, який дозволяє автоматично вмикати прилад без використання кнопок.</p>
 <p><strong>Переваги:</strong></p>
 <ul>
@@ -36547,7 +36346,7 @@
         <picture>https://www.websklad.biz.ua/storage/74893/papyvfauyvfaupyau.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/74901/pyvpucyfucapy.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/74909/ecuyyprfpufup.jpg</picture>
-        <quantity_in_stock>3</quantity_in_stock>
+        <quantity_in_stock>2</quantity_in_stock>
         <description><![CDATA[<p>Масажний пістолет<span>&nbsp;</span><b>Fascial Gun HG-320</b><span>&nbsp;</span>використовується для зменшення м'язового болю, поліпшення кровообігу, зняття болю в суглобах після тяжкого. тренування чи тривалої фізичної роботи. Його застосовують професійні спортсмени і люди, які страждають на розсіяний склероз, артрит і м'язову атрофію.</p>
 <p>Масажний пістолет<span>&nbsp;</span><b>Fascial Gun HG -320</b>&nbsp;використовує метод вібраційної терапії, що поєднує певну амплітуду, частоту вібрацій і крутний момент масажного елемента.</p>
 <p>Ефект досягається за рахунок впливу на внутрішні шари сухожиль, м'язової тканини та фасції, які не викликають болю. Масажер виконаний в ергономічній формі у вигляді пістолета, він комфортно сидить у руці, ним зручно користуватися. У комплекті є 4 насадки, для впливу на певні групи м'язів ніг, сідниць, спини, грудей, зап'ястя і кісточок. Оптимальна тривалість сеансу – 15 хвилин, працює від вбудованого акумулятора.</p>
@@ -36824,7 +36623,7 @@
         <picture>https://www.websklad.biz.ua/storage/74302/hrdgdsgsdadgss.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/74307/rgdsghsdhdfsdf.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/74315/rgdsggsdgrsdgd.jpg</picture>
-        <quantity_in_stock>2</quantity_in_stock>
+        <quantity_in_stock>1</quantity_in_stock>
         <description><![CDATA[<p>Соковитискач RAF R.2805 буде готувати для вас тільки справжні свіжі соки! Смачний морс або фреш з бананів, слив і абрикос - просте завдання для соковижималки з системою прямої подачі соку і автоматичним викидом м'якоті. Управління максимально просте, а регулювання потужності і велика ємність допоможуть вам одночасно обробляти велику кількість овочів і фруктів. Пам'ятайте, що кількість вітамінів і мінералів у справжньому свіжому соку в рази перевищує їх кількість у фабричному, тому фреш краще пити потроху і насолоджуватися його смаком і користю!</p>
 <p><strong>Переваги:</strong></p>
 <ul>
@@ -37332,7 +37131,7 @@
         <picture>https://www.websklad.biz.ua/storage/77904/vaipkivpkpivpivf.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/77911/vipivfpivpi.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/77919/kivpivfuiauifui.jpg</picture>
-        <quantity_in_stock>2</quantity_in_stock>
+        <quantity_in_stock>1</quantity_in_stock>
         <description><![CDATA[<p>Електроріз VGR V-378 &mdash; ваш ідеальний вибір для гладкого, комфортного та ефективного гоління з максимальною потужністю та зручністю! Леза з нержавіючої сталі забезпечують якісне гоління, а гіпоалергенна титанова плівка захищає чутливу шкіру. Літій-іонний акумулятор забезпечує тривалий час роботи, а швидке заряджання через USB-роз'єм Type-C дозволяє завжди залишатися готовим до використання. LED-дисплей контролює рівень заряду та стан пристрою. Регулювання обертів дозволяє точно настроїти пристрій максимальної ефективності. Водонепроникність за стандартом IPX6 забезпечує зручність використання у будь-яких умовах. Легкість у зберіганні завдяки захисній кришці та чохлу. Ідеальний вибір для домашнього використання та подорожей.</p>
 <h2>Характеристики:</h2>
 <ul>
@@ -37909,7 +37708,7 @@
         <param name="Зона использования">Для окантовки; Для бороды и усов; Для головы; Для интимных зон; Для тела</param>
         <param name="Тип аккумулятора">Li-Ion</param>
       </offer>
-      <offer id="681593" available="true">
+      <offer id="681593" available="false">
         <name>Акумуляторна машинка для стрижки VGR V-995 + 4 насадки, 2000 мАг, USB</name>
         <categoryId>28290204</categoryId>
         <price>610</price>
@@ -37925,7 +37724,7 @@
         <picture>https://www.websklad.biz.ua/storage/81628/hdsdgsagssa.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/81629/rdsgdsagsgs.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/81630/redsgdsagss.jpg</picture>
-        <quantity_in_stock>1</quantity_in_stock>
+        <quantity_in_stock>0</quantity_in_stock>
         <description><![CDATA[<p><span>Тример VGR 995: Ідеальна стрижка у ваших руках!</span></p>
 <ul>
 <li><strong>Висока точність стрижки.</strong></li>
@@ -40371,7 +40170,7 @@
         <param name="Гарантійний термін">3</param>
         <param name="Стан">Новий</param>
       </offer>
-      <offer id="582971" available="true">
+      <offer id="582971" available="false">
         <name>Набір харчових контейнерів Unique UN-1515 5 шт із нержавіючої сталі</name>
         <categoryId>150203</categoryId>
         <price>320</price>
@@ -40387,7 +40186,7 @@
         <picture>https://www.websklad.biz.ua/storage/70558/kpvipivfpfu.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/70565/rkvaipvaipivp.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/70575/rkvaipravpiviv.jpg</picture>
-        <quantity_in_stock>1</quantity_in_stock>
+        <quantity_in_stock>0</quantity_in_stock>
         <description><![CDATA[<p>Набір судків UNIQUE UN-1515 — це зручне рішення для організації зберігання та транспортування готової їжі. П’ять контейнерів різних розмірів дозволяють компактно впорядкувати відразу кілька страв, а герметичні силіконові кришки забезпечують захист від зовнішніх впливів, зберігаючи свіжість і аромат продуктів без додаткових домішок.</p>
 
 <h2>Що робить цю модель особливою</h2>
@@ -40583,7 +40382,7 @@
         <param name="Призначення">Побутове</param>
         <param name="Плавне регулювання температури">Так</param>
       </offer>
-      <offer id="4377" available="true">
+      <offer id="4377" available="false">
         <name>Швейна машинка 4в1 портативна Digital FHSM-201, швейна машинка пластик, дитяча швейна машинка</name>
         <categoryId>62707</categoryId>
         <price>470</price>
@@ -40599,7 +40398,7 @@
         <picture>https://www.websklad.biz.ua/storage/2105/uaivakuifaviv.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/2110/e4cuaivkcivfaivf.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/2115/ecuiavauaivf.jpg</picture>
-        <quantity_in_stock>1</quantity_in_stock>
+        <quantity_in_stock>0</quantity_in_stock>
         <description><![CDATA[<p>За допомогою міні швейної машини Ви без проблем зможете акуратно заштопати будь-яку річ і навіть що-небудь пошити. Перевагою міні швейної машинки є саме її розмір. Швейна машина на вигляд більше схожа на дитячу швейну машинку, але, проте, вона максимально функціональна і, до того ж, дуже легка, займає вона мінімум місця.</p>
 Ви навіть зможете взяти її з собою в подорож, оскільки живиться вона як від мережі, так і від звичайних батарейок. У комплект до швейної машини входить повноцінна педаль, а також запасні голки і котушки.</p>
 <p>Користуватися міні швейною машинкою навіть простіше, ніж повноцінною великою. Ви, без особливих зусиль зможете перевернути і поставити її зручніше, щоб точно контролювати процесшиття, що протікає. Міні швейна машинка стане відмінним подарунком, особливо для людей, чиєхоббі шиття, а також для швачки-початківця.</p>
@@ -44599,7 +44398,7 @@
       <offer id="726584" available="true">
         <name>Марміт Magio MG-1210 прямокутний 3л</name>
         <categoryId>240602</categoryId>
-        <price>1790</price>
+        <price>2150</price>
         <currencyId>UAH</currencyId>
         <vendorCode>ws51215</vendorCode>
         <picture>https://www.websklad.biz.ua/storage/109191/reairvairpavipivfuf.jpg</picture>
@@ -44935,63 +44734,6 @@
         <param name="Об`єм">3.9 л</param>
         <param name="Живлення">Мережа 220В</param>
       </offer>
-      <offer id="619370" available="false">
-        <name>GPS-трекер мобільна система оповіщення GF-07 із sim-картою</name>
-        <categoryId>632</categoryId>
-        <price>410</price>
-        <currencyId>UAH</currencyId>
-        <vendorCode>ws27197</vendorCode>
-        <picture>https://www.websklad.biz.ua/storage/77451/oeaprpvayvarvy.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/77452/oeappaoavpavi.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/77453/kpvayapyvfpuypyf.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/77454/ervaypvaypvaypavy.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/77455/revyapavyvayavyf.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/77456/rvayrvapfuyv.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/77457/rkvayavypryapvy.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/77458/nkpvivfpkpv.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/77459/ervavapkpfifv.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/77460/rvarkvrkvravi.jpg</picture>
-        <quantity_in_stock>0</quantity_in_stock>
-        <description><![CDATA[<p>GPS-трекер GF-07 - це не тільки мобільна система оповіщення з режимом охорони по датчику звуку, але і трекер стеження за транспортом, будь-яким об'єктом, що рухається. Може виступати у вигляді туристичного трекера, з якого, у разі екстреної ситуації, можна зателефонувати, натиснувши кнопку SOS, і через вбудований мікрофон повідомити важливу інформацію. Є можливість зателефонувати на сімку в трекері та через чутливий мікрофон почути, що відбувається в радіусі до 2,5-3 метрів. Працює за допомогою звичайної SIM картки. Передає свої координати на смартфон, а також надсилає туди отриману звукову інформацію.</p>
-<p>Трекер заряджається від USB-кабелю. При повній зарядці може працювати до 7 днів.</p>
-<p><strong>Характеристики GPS-трекера GF-07:</strong></p>
-<ul>
-<li>Застосування: Протиугінний засіб для автомобіля, мотоцикла, човна; моніторинг комерційного транспорту та вантажів; контроль за пересуванням дітей; контроль за пересуванням тварин</li>
-<li>Трекер надсилає смс на мобільний телефон про місцезнаходження з посиланням на Google-карту</li>
-<li>Режим сигналізації (кнопка SOS)</li>
-<li>Робота в автономному режимі: до 7 днів</li>
-<li>Способи передачі даних: GPS, GSM</li>
-<li>Батарея: 3.7В 400 мАг літій-іонний акумулятор</li>
-<li>Час очікування: 12 днів</li>
-<li>Робочий час: 4-7 днів</li>
-<li>Час безперервного прослуховування: 150-180 хв</li>
-<li>Робоча температура: -20°C до +45°C</li>
-<li>Діапазон вологості: 5%-95% без конденсації</li>
-<li>Смуга частот GSM: 850/900/1800/1900 МГц</li>
-</ul>
-<p><strong>Комплектація:</strong></p>
-<ul>
-<li>Трекер</li>
-<li>Зарядний кабель USB</li>
-<li>Інструкція англійською.</li>
-</ul>]]></description>
-        <keyword>GPS-трекер мобільна система</keyword>
-        <keyword>GPS-трекер мобильная система</keyword>
-        <keyword>GPS-трекер мобільна система оповіщення GF-07</keyword>
-        <keyword>GPS-трекер мобильная система оповещения GF-07</keyword>
-        <keyword>GPS-трекер мобільна система оповіщення</keyword>
-        <keyword>GPS-трекер мобильная система оповещения</keyword>
-        <keyword>GPS-трекер мобільна</keyword>
-        <keyword>GPS-трекер мобильная</keyword>
-        <keyword>GPS-трекер</keyword>
-        <keyword>GPS-трекер мобільна система sms</keyword>
-        <keywords>GPS-трекер мобільна система, GPS-трекер мобильная система, GPS-трекер мобільна система оповіщення GF-07, GPS-трекер мобильная система оповещения GF-07, GPS-трекер мобільна система оповіщення, GPS-трекер мобильная система оповещения, GPS-трекер мобільна, GPS-трекер мобильная, GPS-трекер, GPS-трекер мобільна система sms</keywords>
-        <param name="Виробник">SMS</param>
-        <param name="Тип GPS-приймача">GPS-трекер</param>
-        <param name="Стан">Новий</param>
-        <param name="Країна виробник">Китай</param>
-        <param name="Кількість каналів зв&apos;язку">1</param>
-      </offer>
       <offer id="213695" available="true">
         <name>Спецівниця Spice Spinner Two-Tiered Spice Organizer, Поворотна підставка для спецій, Карусель для спецій</name>
         <categoryId>64302</categoryId>
@@ -45292,14 +45034,14 @@
         <param name="Стан">Новий</param>
         <param name="Варіант установки">Настільний</param>
       </offer>
-      <offer id="784277" available="true">
+      <offer id="784277" available="false">
         <name>Набір торцевих ключів з тріскачками 108шт. Onex OX-250S ключі та набори торцевих головок</name>
         <categoryId>14200399</categoryId>
         <price>1790</price>
         <currencyId>UAH</currencyId>
         <vendorCode>ws18842</vendorCode>
         <picture>https://www.websklad.biz.ua/storage/106415/ucyfvaufyypuyfuy.jpg</picture>
-        <quantity_in_stock>1</quantity_in_stock>
+        <quantity_in_stock>0</quantity_in_stock>
         <description><![CDATA[<p><span>Набір торцевих ключів ONEX OX-250S, що складається зі 108 предметів, є універсальним інструментальним комплектом для різних ремонтних і монтажних робіт. Набір включає ключі і головки розміром 1/2" і 1/4", що робить його придатним для роботи з широким спектром кріпильних елементів. Інструменти виготовлені з міцної хромованадієвої сталі, яка забезпечує довговічність та стійкість до корозії. У комплекті є тріскачкові ключі з 72 зубцями для плавної роботи у вузьких та важкодоступних місцях. Всі елементи набору зручно упаковані у міцний пластиковий кейс для спрощеного зберігання та транспортування.</span></p>
 <ul>
 <li><span>Комплект із 108 предметів для виконання різних завдань.</span></li>

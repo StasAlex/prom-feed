@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<yml_catalog date="2026-12-18 11:02">
+<yml_catalog date="2026-12-19 10:32">
   <shop>
     <name>Top Sale Ukraine</name>
     <company>Top Sale Ukraine</company>
@@ -986,7 +986,7 @@
         <picture>https://www.websklad.biz.ua/storage/8276/euivafpafvi.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/8278/uafvifmavif.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/8280/ekuavkuafiv.jpg</picture>
-        <quantity_in_stock>4</quantity_in_stock>
+        <quantity_in_stock>2</quantity_in_stock>
         <description><![CDATA[<p>Професійний <strong>ліхтар POLICE BL-А72-P50</strong>&nbsp;фірми&nbsp;<strong>X-Balog</strong></p>
 <p><strong>На сьогодні найяскравіший на ринку</strong></p>
 <p>Джерелом світла в даній моделі є твердотільні світловипромінюючі діоди LED (виробництва американської компанії CREE). Вони забезпечують велику світловіддачу при малих габаритах і споживають на 90% менше енергії, ніж лампи розжарювання. Ліхтар із таким джерелом світла малочутливий до трясіння та вібрації.</p>
@@ -4881,7 +4881,7 @@
         <param name="Тип прибора">Машинка для стрижки бороды и усов</param>
         <param name="Триммер для окантовки">Нет</param>
       </offer>
-      <offer id="344281" available="true">
+      <offer id="344281" available="false">
         <name>Машинка триммер 4в1 VGR V-172 для стрижки волосся на акумуляторі зарядка USB, електробритва для голови</name>
         <categoryId>28290204</categoryId>
         <price>860</price>
@@ -4897,7 +4897,7 @@
         <picture>https://www.websklad.biz.ua/storage/33464/reucyavfpauyfvvy.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/33466/pcuayvmfauafyvvy.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/33677/trwfdafefad.jpg</picture>
-        <quantity_in_stock>1</quantity_in_stock>
+        <quantity_in_stock>0</quantity_in_stock>
         <description><![CDATA[<p>Інноваційний пристрій розроблений спеціально для справжніх чоловіків, різноманітне поєднання насадок та режимів гоління дозволяють реалізувати будь-які задуми для ідеального зовнішнього вигляду. З цим стайлером неохайна щетина стане доглянутою і стильною. достатньо лише одного руху руки. Безперечні переваги та приємна вартість зробили цю бритву бестселером продажів на світовому ринку.</p>
 <p>Набір для стрижки волосся<span>&nbsp;</span><b>VGR V-172</b><span>&nbsp;</span>є універсальною машинкою для стрижки з різними насадками. Насадка для стрижки волосся, насадка регулювання довжини 3-12 мм, триммер для носа, дизайнерський триммер, вузький триммер, сіткова бритва, насадка 3-4,5 мм. Леза з нержавіючої сталі, вбудований акумулятор та індикатор заряду. Відмінний набір на всі випадки життя замість кількох приладів Вам достатньо мати один такий.</p>
 <p><strong>Технічні характеристики<br /></strong></p>
@@ -5294,7 +5294,7 @@
         <param name="Зона использования">Для окантовки; Для бороды и усов; Для головы; Для интимных зон; Для тела</param>
         <param name="Тип аккумулятора">Li-Ion</param>
       </offer>
-      <offer id="374679" available="true">
+      <offer id="374679" available="false">
         <name>Багатофункціональний кухонний комбайн Rainberg RB-8080 Тістоміс, М&apos;ясорубка, Блендер, Потужний блендер</name>
         <categoryId>64301</categoryId>
         <price>5720</price>
@@ -5310,7 +5310,7 @@
         <picture>https://www.websklad.biz.ua/storage/33810/pekcfyvayvfvy.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/33817/e4ckfyvapuvfvyau.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/33824/ekcfyvavvyauvvya.jpg</picture>
-        <quantity_in_stock>1</quantity_in_stock>
+        <quantity_in_stock>0</quantity_in_stock>
         <description><![CDATA[<p><strong>Кухонний комбайн Rainberg RB 8080 - </strong>це потужний багатофункціональний прилад для кухні, який може виконувати безліч завдань, таких як нарізка, терка, перемішування, подрібнення, збивання, замішування та багато іншого. Він має потужність 4200 Вт і може справлятися з великими обсягами роботи. <strong></strong></p>
 <p><strong>Функції:</strong><strong></strong></p>
 <ul>
@@ -8273,84 +8273,6 @@
         <param name="Индикатор готовности">Да</param>
         <param name="Индикатор нагрева">Да</param>
         <param name="Состояние">Новое</param>
-      </offer>
-      <offer id="483022" available="false">
-        <name>LED Ліхтар налобний BL-W689-LM+2COB (white+red) датчик руху, Ліхтарик на голову із зарядкою</name>
-        <categoryId>150410</categoryId>
-        <price>220</price>
-        <currencyId>UAH</currencyId>
-        <vendorCode>ws52445</vendorCode>
-        <picture>https://www.websklad.biz.ua/storage/50812/uayvmpkyuvafpkuyvavyf.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/50819/ukpvakapkiavi.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/50825/uavayvfuafyavy.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/50831/vayfpvyauayvfvy.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/50837/rkpakipuakifi.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/50847/re4uipapkaeucpkuiv.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/50854/e4cuappkuaauifiuav.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/50863/nkpaaviapkukci.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/50873/rnukpvapreavpapiavkuc.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/50881/kupvaipkvaaipf.jpg</picture>
-        <quantity_in_stock>0</quantity_in_stock>
-        <description><![CDATA[<p><strong>Новинка 2022 індукційний налобний ліхтар нового покоління з датчиком руху</strong><span>&nbsp;&nbsp;&ndash; це ідеальний варіант для щоденного носіння у темний час, у побуті, на роботі, для катання, патрулювання, кемпінгу, навчання, полювання, походів, пошуку, нічної риболовлі, нічної їзди.</span></p>
-<p>Особливістю даного ліхтаря є включення світла за датчиком руху руки. Надяскраві світлодіоди, мала вага та м'яка регульована гумка роблять його дуже комфортним в експлуатації. Крім стрічок, що світяться, він оснащений бічним ліхтарем далекого світла.&nbsp;</p>
-<p><strong>Ідеальний подарунок для чоловіка!</strong></p>
-<p><strong>Переваги</strong></p>
-<ul>
-<li>Велика поверхня, що світиться, ширший світильник, не засліплює очі.</li>
-<li>Маленький розмір, простий у використанні та простий у перенесенні. Регульована на голову, ергономічний дизайн.</li>
-<li>Конструкція з подвійним перемикачем (перемикач датчика + вимикач живлення), 3 рівні затемнення (сильний світильник-слабкий світильник-спалах), які можна перемикати за бажанням.</li>
-<li>Вбудована літієва батарея, що перезаряджається, підтримує зарядку декількох usb-пристроїв.</li>
-</ul>
-<p><strong>Характеристика</strong></p>
-<ul>
-<li>Матеріал: високоякісний АБС-пластик, легкий та міцний.</li>
-<li>Колір чорний</li>
-<li>Напруга: 3,7 V</li>
-<li>Потужність: 10 Вт</li>
-<li>Намистини лампи: COB + XPG</li>
-<li>Люмени: 550 лм</li>
-<li>Заряджання: USB заряджання</li>
-<li>Використання батареї: Вбудований літієвий акумулятор</li>
-<li>Місткість акумулятора: 1200 мА</li>
-<li>Час зарядки: 3-5 годин</li>
-<li>Світло ing режим: 3 рівні яскравості&nbsp;</li>
-<li>Світло СОВ режим: 3 рівні яскравості</li>
-<li>Датчик руху &ndash; натискаєте на кнопку та утримуєте 2-3 секунди, і ліхтар переходить у режим з датчиком руху.&nbsp;</li>
-<li>Максимальний діапазон: 200-500 метрів</li>
-<li>Водонепроникність: IPX4</li>
-<li>Вага: 93 г</li>
-<li>Виробник Китай</li>
-</ul>
-<p><strong>Комплектація</strong></p>
-<ul>
-<li>Ліхтар</li>
-<li>USB кабель для заряджання</li>
-<li>Упаковка</li>
-</ul>]]></description>
-        <keyword>LED Ліхтар налобний</keyword>
-        <keyword>LED Фонарь налобный</keyword>
-        <keyword>LED Ліхтар налобний BL-W689-LM+2COB (white+red)</keyword>
-        <keyword>LED Фонарь налобный BL-W689-LM+2COB (white+red)</keyword>
-        <keyword>Ліхтарик на голову із зарядкою</keyword>
-        <keyword>Фонарик на голову с зарядкой</keyword>
-        <keyword>LED Ліхтар налобний BL-W689-LM+2COB</keyword>
-        <keyword>LED Фонарь налобный BL-W689-LM+2COB</keyword>
-        <keyword>LED Ліхтар</keyword>
-        <keyword>LED Фонарь</keyword>
-        <keywords>LED Ліхтар налобний, LED Фонарь налобный, LED Ліхтар налобний BL-W689-LM+2COB (white+red), LED Фонарь налобный BL-W689-LM+2COB (white+red), Ліхтарик на голову із зарядкою, Фонарик на голову с зарядкой, LED Ліхтар налобний BL-W689-LM+2COB, LED Фонарь налобный BL-W689-LM+2COB, LED Ліхтар, LED Фонарь</keywords>
-        <param name="Производитель">Bailong</param>
-        <param name="Тип заряда">Type-C</param>
-        <param name="Цвет">Черный</param>
-        <param name="Страна производитель">Китай</param>
-        <param name="Тип лампы">Светодиодная</param>
-        <param name="Материал корпуса">Металл, Пластик</param>
-        <param name="Дальность светового луча">1000 м</param>
-        <param name="Режимы работы фонаря">Максимальный, Средний, Мигающий</param>
-        <param name="Тип питания">Аккумулятор</param>
-        <param name="Особенности фонаря">Водонепроницаемый, Влагостойкий, Противоударный</param>
-        <param name="Тип фонаря">Налобный</param>
-        <param name="Состояние">Новое</param>
-        <param name="Крепление">Ремешок</param>
       </offer>
       <offer id="483358" available="true">
         <name>Ліхтар X-BALOG FLUORESCENCE G671/G25 PM30-TG, Надпотужний ліхтарик, Яскравий ліхтарик, Якісний ліхтарик</name>
@@ -11814,7 +11736,7 @@
         <param name="Минимальная воспроизводимая частота">20 Гц</param>
         <param name="Максимальная воспроизводимая частота">20000 Гц</param>
       </offer>
-      <offer id="596171" available="true">
+      <offer id="596171" available="false">
         <name>Плита індукційна настільна Domotec MS-5862 4000 Вт Електричні плити настільні двокомфоркові</name>
         <categoryId>641</categoryId>
         <price>2970</price>
@@ -11830,7 +11752,7 @@
         <picture>https://www.websklad.biz.ua/storage/74030/hrdsgsage.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/74041/rgsddgsdas.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/74065/eupyvpyfvpuyyfp-1.jpg</picture>
-        <quantity_in_stock>1</quantity_in_stock>
+        <quantity_in_stock>0</quantity_in_stock>
         <description><![CDATA[<p>Настільна електрична плита Domotec індукційна на дві конфорки з Led дисплеєм 2000 W + 2000 W ідеально підійде для дому та дачі.</p>
 <p>Плита на 2 конфорки - компактна і займає зовсім небагато місця, а джерелом живлення є електрика.</p>
 <p>Конфорки мають температурні режими і рівні потужності, що дозволяє проводити регулювання температуру від 80°С до 240°С.<br /><br />Процес приготування їжі займає менше часу, ніж на звичайних варильних панелях, завдяки швидкому розігріванню посуду .</p>
@@ -12490,7 +12412,7 @@
         <picture>https://www.websklad.biz.ua/storage/84596/pkpivpivpifp.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/84606/kppvifpufivp.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/84612/rkvipvifii.jpg</picture>
-        <quantity_in_stock>4</quantity_in_stock>
+        <quantity_in_stock>3</quantity_in_stock>
         <description><![CDATA[<p>Кухонний подрібнювач RAF R-7008 створений для тих, хто цінує швидкість і якість у приготуванні страв. Завдяки потужності 1600 Вт і місткій чаші об’ємом 6000 мл, цей апарат легко справляється з великими об’ємами продуктів, забезпечуючи рівномірне подрібнення. Дві регульовані швидкості дозволяють налаштувати пристрій під різні завдання, від тонкої нарізки до грубого подрібнення. Корпус із пластику та нержавної сталі не лише довговічний, але й простий у догляді, а стійка до корозії чаша з нержавної сталі гарантує надійність та гігієнічність використання. RAF R-7008 — відмінний інструмент для ефективної роботи на кухні.</p>
 
 <h2>Переваги використання</h2>
@@ -19856,7 +19778,7 @@
         <param name="Состояние">Новое</param>
         <param name="Функция автоотключения">Да</param>
       </offer>
-      <offer id="752826" available="true">
+      <offer id="752826" available="false">
         <name>Вакуумний пакувальник Silver Crest SV 125 C6 White</name>
         <categoryId>6300404</categoryId>
         <price>2240</price>
@@ -19872,7 +19794,7 @@
         <picture>https://www.websklad.biz.ua/storage/110690/thjfdfrdshrdsagra.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/110691/thfdshfdsgages.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/110692/jthfdshfrdshrars.jpg</picture>
-        <quantity_in_stock>1</quantity_in_stock>
+        <quantity_in_stock>0</quantity_in_stock>
         <description><![CDATA[<p>Вакуумний пакувальник Silver Crest SV 125 C6 &mdash; повністю автоматизований прилад для пакування різних продуктів, призначений для інтенсивної експлуатації. Запаковані харчові продукти залишаються свіжими до п'яти разів довше (сповільнюється окиснення), зберігаючи всі вітаміни та поживні речовини. Вакуум зберігає продукти від морозного опіку при глибокому заморожуванні.</p>
 <p>Модель компактна та не займає багато місця. Корпус пристрою виконаний із якісного харчового пластику. Пакувальник Silver Crest SV 125 C6 ідеально підходить для поділу великого обсягу їжі на менші порції. Вакуумна упаковка також відмінно збереже мариновані або приправлені спеціями продукти, зберігаючи їх насичений аромат. Приготування харчових продуктів у вакуумі дозволяє їм готуватися у власному соку, забезпечуючи неперевершений смак та зберігаючи соковитість</p>
 <h2><strong>Характеристики:</strong></h2>
@@ -20474,7 +20396,7 @@
         <picture>https://www.websklad.biz.ua/storage/5227/kcivaiaukifvaa.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/5238/3ucvaiaukcifvavi.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/5246/erwfsdagrtefds.jpg</picture>
-        <quantity_in_stock>5</quantity_in_stock>
+        <quantity_in_stock>4</quantity_in_stock>
         <description><![CDATA[<p>Блендер Domotec MS 9099 з кавомолкою &ndash; це чудовий стаціонарний блендер, який здатний подрібнити великі обсяги продуктів за кілька миттєвостей. Його великий глечик із пластику вміщує 1.5 л. Всередині глечик маса циркулює у горизонтальному та вертикальному напрямках, гарантуючи ретельне подрібнення.</p>
 <p>Блендер Domotec MS 9099 має потужність 250 Вт і чотири швидкості, завдяки чому Ви можете підбирати режим подрібнення для кожного продукту. Завдяки багатому функціоналу блендер швидко покришить овочі для салату або миттєво перетворить на пюре приготований суп. Зручність експлуатації цього пристрою підвищується тим, що його знімні частини можна вільно мити в посудомийній машині, позбавивши себе необхідності ручного миття.</p>
 <p>Блендер Domotec MS 9099 стаціонарний багатофункціональний &ndash; дозволяє подрібнити та змішати будь-які продукти. Але головною особливістю даного блендера Domotec MS 9099 є можливість подрібнення кави. Для цього в комплекті передбачена спеціальна насадка-кавомолка.</p>
@@ -21288,7 +21210,7 @@
         <picture>https://www.websklad.biz.ua/storage/11851/cfvykcufyv.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/11860/vyakcfyv.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/11866/3cavyakufvy.jpg</picture>
-        <quantity_in_stock>2</quantity_in_stock>
+        <quantity_in_stock>1</quantity_in_stock>
         <description><![CDATA[<p>Машинка для стрижки волосся VGR V-030 легка та компактна, майже не відчувається в руці. Працює від акумулятора. Заряджається дуже швидко і заряджання вистачає приблизно на дві години роботи.</p>
 <p>Безшумна. Корпус виготовлений із пластику. Швидкознімний ножовий блок виготовлений із нержавіючої сталі. З легкістю можна очистити чи замінити ніж, за потреби. Високоякісна сталь дозволяє виконувати точні роботи максимально близько до шкіри.</p>
 <p>В комплектацію входять насадки, щіточка для чищення, спеціальна олія для ножів, USB-кабель для заряджання.</p>
@@ -23646,7 +23568,7 @@
         <picture>https://www.websklad.biz.ua/storage/33440/keuyapkuvfvy.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/33443/peuafaufy.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/33446/ckfayvpfayv.jpg</picture>
-        <quantity_in_stock>2</quantity_in_stock>
+        <quantity_in_stock>1</quantity_in_stock>
         <description><![CDATA[<p>Силіконовий світильник Пінгвін &ndash; оригінальний нічник, який прикрасить не лише дитячу спальню, а й чудово впишеться в інтер'єр будь-якої кімнати. Лампа, хоч і виконана у вигляді фігурки Пінгвін, але вона така мила і чарівна, що не залишить байдужою жодну дитину, а своїм м'яким, приглушеним світлом огорне дитячу кімнату чарами, подарує малюкові море радості та солодкий сон.</p>
 <p>Лампа нічника розроблена спеціально для тактильного спілкування зі світильником. Його можна взяти в руки, пом'яти, принести в ліжко і просто поставити поряд. Це не просто силіконовий нічник, це і відмінна іграшка для дитини, з якою вона може не розлучатися не лише вдень, а й уночі. Через кілька днів це милий Пінгвін гарантовано стане головним героєм усіх ігор маленького непосиди, а батькам лише залишиться вимкнути нічник після того, як вимотана дитина спокійно засне.</p>
 <p>Пінгвін &ndash; це світлодіодний нічник, що має 7 режимів зміни кольору та один фіксований режим. Натиснувши кнопку увімкнення з нижньої сторони, сенсорний нічник почне світитися теплим білим світлом. У разі легкого дотику він почне змінювати колір по колу і працюватиме в такому режимі до наступного дотику. Другий дотик фіксує колір &ndash; Пінгвін буде світитися в одному світлі до наступного &ndash; третього дотику. Останній &ndash; вимикає лампу. А далі все спочатку.</p>
@@ -25147,7 +25069,7 @@
         <param name="Тип прибора">Машинка для стрижки бороды и усов</param>
         <param name="Триммер для окантовки">Нет</param>
       </offer>
-      <offer id="480837" available="true">
+      <offer id="480837" available="false">
         <name>Бездротова машинка для стрижки волосся VGR V-107 тример для бороди та вусів зі змінними насадками</name>
         <categoryId>28290204</categoryId>
         <price>800</price>
@@ -25163,7 +25085,7 @@
         <picture>https://www.websklad.biz.ua/storage/43165/ekapecukavyuavyfayvf.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/43173/euypapayvkuauvy.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/43188/4eupykeupyv.jpg</picture>
-        <quantity_in_stock>1</quantity_in_stock>
+        <quantity_in_stock>0</quantity_in_stock>
         <description><![CDATA[<p><strong>Характеристики:</strong></p>
 <ul>
 <li>Виробник:<strong><span>&nbsp;</span>VGR</strong>;</li>
@@ -27644,7 +27566,7 @@
         <picture>https://www.websklad.biz.ua/storage/73188/thdfgdsfgages.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/73202/hrdfgdgages.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/73213/htsdfggsages.jpg</picture>
-        <quantity_in_stock>2</quantity_in_stock>
+        <quantity_in_stock>1</quantity_in_stock>
         <description><![CDATA[<p>Функціональний та зручний фен Gemei відрізняється гарним дизайном та доступною ціною з великим набором функцій. Відрізняється високою якістю та надійністю, дбайливо сушить волосся. Це потужний і універсальний інструмент, за допомогою якого можна не тільки висушити, але і акуратно укласти ваше волосся. Завдяки потужності в 2800 Вт, повітря, що виходить, нагрівається практично миттєво. Ви можете регулювати швидкість потоку повітря та температуру нагріву.&nbsp;</p>
 <p>Потужний фен Gemei GM-1765 підійде як для аматорського, так і професійного використання. Фен забезпечить вам швидкий і простий догляд за волоссям, якої б довжини вони не були. Незважаючи на досить потужний мотор, прилад дуже дбайливо ставиться до волосся, при цьому ви самі зможете контролювати процес сушіння, вибравши один з трьох температурних режимів.</p>
 <p>&nbsp;Насадка-концентратор дозволяє спрямовувати повітряний потік на пасма, які потрібно зафіксувати для створення акуратної зачіски та завершення образу.&nbsp;Спеціальна петелька для підвішування допоможе у виборі місця для зберігання.&nbsp; Якщо ви дбаєте про красу і здоров'я вашого волосся і намагаєтеся правильно доглядати за ним, цей прилад допоможе вам</p>
@@ -28450,7 +28372,7 @@
         <picture>https://www.websklad.biz.ua/storage/74434/sdesafesfaefs.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/74442/tesdesafesfes.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/74450/gsdgesaeses.jpg</picture>
-        <quantity_in_stock>5</quantity_in_stock>
+        <quantity_in_stock>4</quantity_in_stock>
         <description><![CDATA[<p>Приведіть своє укладання в дію з нашим повітряним мультистайлером VGR V-494. Цей стайлер дає вам безліч опцій для створення різних зачісок, забезпечуючи при цьому високу потужність та зручність використання.</p>
 <p><strong>Основні характеристики:</strong></p>
 <p>Потужність та налаштування. Потужність повітряного мультистайлера становить 800 Вт, що забезпечує ефективне та швидке укладання волосся. Два налаштування нагріву та два налаштування швидкості дозволяють вибирати відповідний режим для вашого укладання.</p>
@@ -31215,7 +31137,7 @@
         <picture>https://www.websklad.biz.ua/storage/2591/tesdfgdsgtdsfgrsdas.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/2599/4esdfaersdfaezvfda.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/2607/r3waersaetfasdaes.jpg</picture>
-        <quantity_in_stock>2</quantity_in_stock>
+        <quantity_in_stock>1</quantity_in_stock>
         <description><![CDATA[<p>Тример для носа та вух GEMEI GM3001 2 в 1 добре виконує свої безпосередні функції. Він дозволяє за максимально короткий період усунути небажане волосся. З його допомогою можна усунути волосся на скронях або зробити окантовку потилиці. Пристрій має дві насадки, які дозволять створити унікальний образ. Стайлер має невеликі розміри, що дозволяє брати його із собою.</p>
 <p>Стайлер для носа та вух GEMEI GM3001&nbsp;2 в 1 має вбудований акумулятор, який дозволяє користуватися ним без підзарядки. Як тільки він розрядиться, можливо його підзарядити за допомогою кабелю. У свою чергу, він працює від електромережі. Це дозволяє використовувати його в будь-якому місці, а заряджати там, де є розетка.</p>
 <p>Тример для носа та вух GEMEI GM3001&nbsp;2 в 1 має леза, які виготовлені з нержавіючої сталі. Вона не піддається вологи, а це означає, що пристрій прослужить вам довгі роки. Його можна почистити за допомогою спеціальної щіточки, яка йде разом із пристроєм.</p>
@@ -32244,7 +32166,7 @@
         <param name="Ширина">215 мм</param>
         <param name="Функция автоотключения">Нет</param>
       </offer>
-      <offer id="255320" available="true">
+      <offer id="255320" available="false">
         <name>Плита електрична Suntera SP-1920, електроплита настільна одноконфоркова White</name>
         <categoryId>641</categoryId>
         <price>630</price>
@@ -32258,7 +32180,7 @@
         <picture>https://www.websklad.biz.ua/storage/23594/3jcfviakjcif.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/23602/ucfviakujcfi.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/23609/cufivvak3cjfi.jpg</picture>
-        <quantity_in_stock>1</quantity_in_stock>
+        <quantity_in_stock>0</quantity_in_stock>
         <description><![CDATA[<p>Електрична плитка з однією конфоркою – це компактне і ефективне рішення для приготування їжі в умовах обмеженого простору або додаткового робочого місця на кухні. Завдяки потужності 1 кВт, пристрій забезпечує швидкий і рівномірний нагрів, що дозволяє оптимально контролювати процес готування. Просте механічне управління за допомогою поворотних перемикачів робить експлуатацію зручною і інтуїтивно зрозумілою навіть для користувачів без досвіду.</p>
 
 <h2>Ваші вигоди при покупці</h2>
@@ -32574,7 +32496,7 @@
         <picture>https://www.websklad.biz.ua/storage/29777/kfyvaufyav.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/29783/cufyvaapukcvyafvyf.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/29787/kcfyaveufvy.jpg</picture>
-        <quantity_in_stock>2</quantity_in_stock>
+        <quantity_in_stock>1</quantity_in_stock>
         <description><![CDATA[<p><strong>Ліхтар акумуляторний X-Balog BL 8900-P50<span>&nbsp;</span></strong> працює в п'яти режимах: високий, середній і низький рівні яскравості світіння, режим Стробоскоп (аварійне миготливе світло) та режим SOS. Направивши ліхтар у небо в режимі Стробоскоп або SOS, сторонній спостерігач зможе побачити промінь світла у радіусі 1000 метрів.</p>
 <p>Zoom (масштабування) від 1х до 2000х проводиться легким рухом однієї руки. Фокус променя змінюється висуванням головної частини ліхтаря. Фокусувальна лінза дозволяє змінювати кут розсіювання світла від широкої плями до вузькоспрямованого променя.</p>
 <p>Ліхтар працює на потужному літій-іонному акумуляторі Li-ion 18650, що йде в комплекті.</p>
@@ -39636,7 +39558,7 @@
         <param name="Тип аккумулятора">Li-Ion</param>
         <param name="Тип пылесборника">Контейнер</param>
       </offer>
-      <offer id="692728" available="true">
+      <offer id="692728" available="false">
         <name>Велофара Q05, 500LM</name>
         <categoryId>342402</categoryId>
         <price>830</price>
@@ -39650,7 +39572,7 @@
         <picture>https://www.websklad.biz.ua/storage/87874/reeaprepaorepyvpv.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/87875/rerkevpvpvyfpvy.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/87876/pavyrvaoeravyrkv.jpg</picture>
-        <quantity_in_stock>2</quantity_in_stock>
+        <quantity_in_stock>0</quantity_in_stock>
         <description><![CDATA[<p>Велофара Q05 — це ефективне рішення для тих, хто цінує безпеку та комфорт під час їзди на велосипеді у темний час доби. Завдяки потужному світловому потоку в 500 люмен вона забезпечує чітке та яскраве освітлення дороги, дозволяючи своєчасно реагувати на перешкоди та бути помітним для інших учасників руху. Зручність у використанні досягається завдяки вбудованому літій-іонному акумулятору з сучасним зарядним інтерфейсом Type-C та індикатором заряду на корпусі. Компактні розміри та надійний пластиковий корпус роблять цей ліхтар універсальним аксесуаром для щоденних і заміських поїздок.</p>
 
 <h2>Що відрізняє від конкурентів</h2>
@@ -40296,7 +40218,7 @@
         <param name="Гарантійний термін">1</param>
         <param name="Стан">Новий</param>
       </offer>
-      <offer id="769132" available="true">
+      <offer id="769132" available="false">
         <name>Кухонний комбайн 3в1 Crownberg CB-3409 з блендером та м&apos;ясорубкою 2600Вт машина тістоміс планетарний 5л</name>
         <categoryId>612</categoryId>
         <price>4400</price>
@@ -40312,7 +40234,7 @@
         <picture>https://www.websklad.biz.ua/storage/103494/vairvaifpifpf.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/103498/rpvapifpuifpi.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/103502/kpvpvifpuipfi.jpg</picture>
-        <quantity_in_stock>1</quantity_in_stock>
+        <quantity_in_stock>0</quantity_in_stock>
         <description><![CDATA[<p>Універсальний кухонний комбайн 3-в-1 стане незамінним помічником на кухні. Він поєднує функції потужного тістомісу, м'ясорубки та блендера, дозволяючи з легкістю справлятися з приготуванням різноманітних страв. Надійні металеві деталі, плавне регулювання швидкості, режим "турбо", а також три насадки &mdash; все це забезпечує професійний результат у вас вдома.</p>
 <h2><strong>Переваги:</strong></h2>
 <ul>
@@ -40454,43 +40376,6 @@
         <param name="Формирование петли">Автоматическое</param>
         <param name="Количество петель">30</param>
         <param name="Производитель">UKC</param>
-      </offer>
-      <offer id="10921" available="false">
-        <name>Газова плита DOMOTEC MS-6601 на 1 конфорку. Колір: сірий</name>
-        <categoryId>641</categoryId>
-        <price>480</price>
-        <currencyId>UAH</currencyId>
-        <vendorCode>ws32546-1</vendorCode>
-        <picture>https://www.websklad.biz.ua/storage/4602/rgfdsgfdsarsdagfdsgdfr.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/4614/t4wegagsgasd.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/4635/t4wesfggdfshfdsfxsa.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/4644/4tegfdsrgrdhrds.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/4654/twesggdgrsgdsa.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/4661/tergffsfdhgsgrdgdrf.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/4668/rgfsdgsafdser4.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/4678/ergdsfsdhrfsfsgffg.jpg</picture>
-        <quantity_in_stock>0</quantity_in_stock>
-        <description><![CDATA[<p>Ідеальний варіант для приготування їжі на виїзді або на дачній ділянці. Особливо оцінять таганок любителі домашньої їжі. Призначений для приготування їжі в побутових умовах. Таганок має одну маленьку конфорку та ручку керування. Так як модель досить легка і компактна, ви легко зможете її брати з собою в будь-яку подорож.</p>
-<p>Настільна газова плита призначена для приготування їжі в побутових умовах від зрідженого (балонного) газу. Завдяки компактним розмірам газова плитка легко може бути транспортована з постійного житла до місць тимчасового проживання (на дачу, до гуртожитку тощо).Настільна плита економічна та надійна в роботі, зручна та проста в обслуговуванні.</p>
-<p><strong>Характеристики:</strong></p>
-<ul>
-<li>Теплова потужність: 0,54 кВт</li>
-<li>Витрата газу: 0,130 кг/год</li>
-<li>Номінальний тиск газу: 2800 Па (1 пальник)</li>
-<li>Тип газу: бутан G30 (LPG)</li>
-<li>Вага: 0,8 кг</li>
-<li>Колір: сірий (Порошкове покриття з молотковим ефектом)</li>
-<li>Габаритні розміри: 285 х 285 х 65 мм</li>
-</ul>]]></description>
-        <keyword>Газова плита DOMOTEC</keyword>
-        <keyword>Газовая плита DOMOTEC</keyword>
-        <keyword>Газова плита DOMOTEC MS-6601 на 1 конфорку</keyword>
-        <keyword>Газовая плита DOMOTEC MS-6601 на 1 конфорку</keyword>
-        <keyword>Газова плита DOMOTEC MS-6601</keyword>
-        <keyword>Газовая плита DOMOTEC MS-6601</keyword>
-        <keyword>Газова плита</keyword>
-        <keyword>Газовая плита</keyword>
-        <keywords>Газова плита DOMOTEC, Газовая плита DOMOTEC, Газова плита DOMOTEC MS-6601 на 1 конфорку, Газовая плита DOMOTEC MS-6601 на 1 конфорку, Газова плита DOMOTEC MS-6601, Газовая плита DOMOTEC MS-6601, Газова плита, Газовая плита</keywords>
       </offer>
       <offer id="20931" available="false">
         <name>Тренажер для віджимань Foldable Push Up, портативний тренажер для віджимань, платформа для віджимання</name>
@@ -41167,7 +41052,7 @@
         <param name="Объем">5</param>
         <param name="Производитель">Без бренда</param>
       </offer>
-      <offer id="5006" available="true">
+      <offer id="5006" available="false">
         <name>Еспандер гума для зарядок exercise pipe, еспандер гумовий джгут вправи, Фітнес гумки 5 в 1</name>
         <categoryId>200913</categoryId>
         <price>320</price>
@@ -41183,7 +41068,7 @@
         <picture>https://www.websklad.biz.ua/storage/2441/r3wdfrwdasfew.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/2451/rqwadsrewads.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/2460/rwasdsr3wqads.jpg</picture>
-        <quantity_in_stock>1</quantity_in_stock>
+        <quantity_in_stock>0</quantity_in_stock>
         <description><![CDATA[<p>Заняття спортом стали невід'ємним атрибутом кожної людини, яка бажає підтримувати своє тіло у прийнятній фізичній формі.</p>
 <p>Еспандер трубчастий застосовується в домашніх умовах для збільшення сили рук і плечей. Можна використовувати і для ніг, грудей і спини. Ми пропонуємо еспандери з різним рівнем навантаження &ndash; для людей з будь-яким рівнем тренованості, від новачків до професіоналів.</p>
 <p><strong>Еспандер &nbsp;має низку відмінних рис:</strong></p>
@@ -43179,7 +43064,7 @@
         <picture>https://www.websklad.biz.ua/storage/73488/euypvakvrnkpvayakvfy.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/73492/4ecupvayrakpvyaav.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/73498/euppfavypvyafpyvpvyau.jpg</picture>
-        <quantity_in_stock>3</quantity_in_stock>
+        <quantity_in_stock>2</quantity_in_stock>
         <description><![CDATA[<p>Лампа нового покоління виготовлена ​​за найновішими технологіями та останніми розробками, модель призначена як для професійного, так і для домашнього використання. Перевага використання даної лампи полягає у високій швидкості полімеризації. Одна й та сама поверхня висушується вдвічі швидше, і один шар лаку можна висушити від 10 секунд (залежить від марки гель-лаку, колірного пігменту). Термін служби лампи становить понад 50 000 годин, що також значно вище, ніж показники ультрафіолетових ламп. LED технологія дозволяє заощаджувати на електриці до 10 разів! Лампа призначена для полімеризації всіх видів гелів для нарощування нігтів, а також для всіх видів гель-лаків. Прилад оснащений інфрачервоним датчиком, який дозволяє автоматично вмикати прилад без використання кнопок.</p>
 <p><strong>Переваги:</strong></p>
 <ul>
@@ -45201,7 +45086,7 @@
         <currencyId>UAH</currencyId>
         <vendorCode>ws15522</vendorCode>
         <picture>https://www.websklad.biz.ua/storage/106311/pkyvpuyvfpyfu.jpg</picture>
-        <quantity_in_stock>3</quantity_in_stock>
+        <quantity_in_stock>1</quantity_in_stock>
         <description><![CDATA[<p>Лазерний рівень Laser Level у сумці з треногою та двома акумуляторами — це професійний інструмент для точного та зручного виконання будівельних і монтажних робіт. Комплект включає все необхідне для швидкого та надійного вирівнювання по горизонталі, вертикалі та під кутом, забезпечуючи високу точність і комфорт в експлуатації. Зелений лазер підвищує видимість лінії навіть при яскравому освітленні, а продумане комплектування дозволяє працювати без додаткових придбань.</p>
 
 <h2>Основні сильні сторони</h2>

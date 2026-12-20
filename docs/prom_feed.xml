@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<yml_catalog date="2026-12-19 10:32">
+<yml_catalog date="2026-12-20 10:40">
   <shop>
     <name>Top Sale Ukraine</name>
     <company>Top Sale Ukraine</company>
@@ -779,7 +779,7 @@
         <param name="Тип питания">Сеть 220 В</param>
         <param name="Производитель">Без бренда</param>
       </offer>
-      <offer id="26877" available="false">
+      <offer id="26877" available="true">
         <name>УМБ Power Bank Solar 90000 mAh мобільне зарядне з сонячною панеллю та лампою, Power Bank Charger Батарея</name>
         <categoryId>71109</categoryId>
         <price>480</price>
@@ -795,7 +795,7 @@
         <picture>https://www.websklad.biz.ua/storage/7072/kucfviaavfvif.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/7077/kciauiafucavfi.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/7081/3ucukvafaviauiv.jpg</picture>
-        <quantity_in_stock>0</quantity_in_stock>
+        <quantity_in_stock>3</quantity_in_stock>
         <description><![CDATA[<p><strong>УМБ портативне зарядне Power Bank Solar UKC 90000 mAh з LED ліхтарем на сонячній батареї</strong></p>
 <p>Solar Charger 90000mAh Power Bank&nbsp;унікальний пристрій, що поєднує в собі функції портативного заряду і яскравого LED ліхтарика з трьома режимами освітлення. Сонячний зарядний пристрій Power Bank 90000 mAh виручить у критичній ситуації та значно продовжить час автономної роботи ваших улюблених девайсів: смартфонів, плеєрів, планшетів, фотоапаратів та інших пристроїв. Спеціальні індикатори, розміщені на торці панелі, повідомлять про рівень заряду, що залишився.</p>
 <p>Solar Charger 90000 mAh Power Bank&ndash; пристрій, який поєднав у собі всі переваги компактних сонячних панелей, універсальних зовнішніх акумуляторів та LED ліхтарів. Корпус Power Bank 30000 mAh виконаний з міцного металу, також прилад має цілу низку систем захисту, які запобігають короткому замиканню, надлишковому рівні заряду, повному і мимовільному розряду, а також перегріву. Ліхтарик має 20 LED діодів, які забезпечують яскраве світло. Наявність трьох режимів освітлення повна яскравість, 50% яскравості дозволять вибрати оптимальний, а режим SOS подати сигнал.</p>
@@ -2381,7 +2381,7 @@
         <picture>https://www.websklad.biz.ua/storage/25047/ucvukcfvy.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/25051/kcfyvapkcfyv.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/25055/ucvykcfvy.jpg</picture>
-        <quantity_in_stock>2</quantity_in_stock>
+        <quantity_in_stock>1</quantity_in_stock>
         <description><![CDATA[<h2>Тостер Magio МG-284: функціональний та стильний помічник на кухні</h2>
 <p><span>Якщо ви шукаєте надійний та ефективний тостер, то Magio МG-284 стане чудовим вибором. Ця модель відрізняється не лише стильним дизайном та компактними розмірами, але й безліччю функцій, які допоможуть вам швидко та легко приготувати ідеальний тост.</span></p>
 <h2>Ключові особливості тостера Magio МG-284</h2>
@@ -3269,7 +3269,7 @@
         <param name="Тип нагревательного элемента">Скрытый нагревательный элемент</param>
         <param name="Функция автоотключения">Да</param>
       </offer>
-      <offer id="291300" available="false">
+      <offer id="291300" available="true">
         <name>М&apos;ясорубка електрична Rainberg RB-671 2200Вт, м&apos;ясорубка з насадками, електром&apos;ясорубка для шатківниці</name>
         <categoryId>63005</categoryId>
         <price>1790</price>
@@ -3285,7 +3285,7 @@
         <picture>https://www.websklad.biz.ua/storage/22426/ujfivaukcfiv.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/22434/jfivakcfivafkuf.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/22443/jfivauv.jpg</picture>
-        <quantity_in_stock>0</quantity_in_stock>
+        <quantity_in_stock>1</quantity_in_stock>
         <description><![CDATA[<p>Електрична м’ясорубка Rainberg RB-671 поєднує потужність і функціональність, забезпечуючи швидку та зручну переробку м’яса, риби, овочів і тіста. Ця модель створена для тих, хто цінує ефективність на кухні і прагне до багатофункціонального пристрою з надійним захистом і комфортною експлуатацією.</p>
 
 <h2>Чому користувачі обирають цю модель</h2>
@@ -4255,7 +4255,7 @@
         <param name="Тип миксера">Ручной</param>
         <param name="Страна производитель">Китай</param>
       </offer>
-      <offer id="331951" available="true">
+      <offer id="331951" available="false">
         <name>Кавомолка-мультимолька MAGIO MG-193, кавомолка потужна, подрібнювач кавових зерен</name>
         <categoryId>6300401</categoryId>
         <price>920</price>
@@ -4271,7 +4271,7 @@
         <picture>https://www.websklad.biz.ua/storage/31010/ipkfiaauifv.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/31017/uaifvpaivf.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/31023/k3jcfivaukcavi.jpg</picture>
-        <quantity_in_stock>1</quantity_in_stock>
+        <quantity_in_stock>0</quantity_in_stock>
         <description><![CDATA[<p>Мультімолка MG-193 створена для тих, хто цінує свіжі та натуральні інгредієнти в повсякденному приготуванні. Цей компактний кухонний гаджет дозволить вам швидко та ефективно подрібнювати каву, спеції, какао та інші продукти, зберігаючи їх насичений смак і аромат. Завдяки високим технічним параметрам і продуманому дизайну, мультімолка стане незамінним аксесуаром на вашій кухні, що полегшить приготування вишуканих страв і напоїв.</p>
 
 <h2>Чому користувачі обирають цю модель</h2>
@@ -4445,7 +4445,7 @@
         <param name="Индикатор нагрева">Да</param>
         <param name="Состояние">Новое</param>
       </offer>
-      <offer id="338703" available="false">
+      <offer id="338703" available="true">
         <name>Електрочайник MAGIO MG-494, чайник прозорий з підсвічуванням, чайник дисковий, електрочайник з підсвічуванням</name>
         <categoryId>640</categoryId>
         <price>2130</price>
@@ -4461,7 +4461,7 @@
         <picture>https://www.websklad.biz.ua/storage/31692/4uiavpeuifavvi.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/31700/fiavapauiavfiv.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/31710/cfavpukafyay-1.jpg</picture>
-        <quantity_in_stock>0</quantity_in_stock>
+        <quantity_in_stock>1</quantity_in_stock>
         <description><![CDATA[<p>Електричний чайник MG-494 об'ємом 1,7 літра поєднує сучасний дизайн з функціональністю та безпекою у використанні. Корпус із прозорого термостійкого скла не тільки візуально привабливий, а й гарантує чистоту води без сторонніх присмаків і шкідливих речовин. М’який механізм відкривання кришки запобігає розбризкуванню конденсату, а прихований нагрівальний елемент забезпечує швидке та рівномірне нагрівання рідини. Завдяки вбудованій системі захисту чайник автоматично вимикається при закипанні або відсутності води, що виключає ризики перегріву та короткого замикання.</p>
 
 <h2>Переваги використання</h2>
@@ -4798,7 +4798,7 @@
         <param name="Тип прибора">Машинка для стрижки бороды и усов</param>
         <param name="Триммер для окантовки">Нет</param>
       </offer>
-      <offer id="344263" available="true">
+      <offer id="344263" available="false">
         <name>Професійний шейвер VGR V-399 GOLD, бездротова електробритва, бритва триммер для бороди</name>
         <categoryId>3314</categoryId>
         <price>1030</price>
@@ -4814,7 +4814,7 @@
         <picture>https://www.websklad.biz.ua/storage/33021/3kcuaukafyvyv.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/33028/3kcufyavuvyfay.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/33035/e4kuayukavyffyv.jpg</picture>
-        <quantity_in_stock>1</quantity_in_stock>
+        <quantity_in_stock>0</quantity_in_stock>
         <description><![CDATA[<p><strong>Електроритва VGR Professional Dual Flexing Foil Shaver Gold&nbsp;</strong>- це незамінний інструмент для фінальної стрижки, який ідеально підходить як для гоління, так і для стрижки волосся на голові<strong>&nbsp;&laquo;під нуль&raquo ;</strong>. Незамінна річ для будь-якого перукаря, майстра чи барбера. Також це відмінний інструмент для гоління в домашніх умовах, а саме гоління щетини або гоління голови повністю наголо. Моделі колекції виконані в зручному незвичайному корпусі в золотому і сріблястому кольорах, що володіють приголомшливою ергономікою і відмінним функцією.
 <p>Особливістю моделі є наявність<span>&nbsp;</span><strong>двох сіток, що голять</strong>, що забезпечує чистий зріз волосся, немов бритвою-верстатом. сітки, що голять, рухливі, що дозволить Вам не тільки регулювати момент натискання, але й забезпечить чітке повторення контурів обличчя або голови для забезпечення максимального результату. Завдяки сучасному мотору з частотою коливань<strong><span>&nbsp;</span>8700 об/хв</strong>, зріз волосся буде дуже чистим.</p>
 <p>Також у комплекті поставляється окрема <span>&nbsp;</span><strong>змінна головка-картридж</strong><span>&nbsp;</span>з ширшими отворами в самій сітці, для гоління жорсткої щетини або гоління голови. Змінні головки мають спеціальні написи на задній частині корпусу: <strong><span>&nbsp;</span>"For Beard"</strong><span>&nbsp;</span>- для гоління бороди та вусів, а також<strong ><span>&nbsp;</span>"For Hair"</strong><span>&nbsp;</span> - для гоління голови. При необхідності сітку з великими отворами можна використовувати для гоління довшою або жорсткішою щетиною.</p>
@@ -6598,7 +6598,7 @@
         <param name="Особенности">FM-приемник, Зарядка плеера/смартфона</param>
         <param name="Материал корпуса">Пластик</param>
       </offer>
-      <offer id="460717" available="false">
+      <offer id="460717" available="true">
         <name>Портативна колонка TG642 з RGB підсвічуванням та ремінцем, гучна блютуз колонка. Колір: зелений</name>
         <categoryId>6371101</categoryId>
         <price>690</price>
@@ -6614,7 +6614,7 @@
         <picture>https://www.websklad.biz.ua/storage/40910/rnypyvvayfavyf.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/40913/euauavyavyfavvayfp.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/40916/uyvfvyavyfvy.jpg</picture>
-        <quantity_in_stock>0</quantity_in_stock>
+        <quantity_in_stock>1</quantity_in_stock>
         <description><![CDATA[<p>Портативна колонка TG642 з RGB підсвічуванням та ремінцем</p>
 <ul>
 <li>Bluetooth 5.0: швидке підключення та стабільний сигнал, сумісний з усіма пристроями Bluetooth.</li>
@@ -8373,7 +8373,7 @@
         <picture>https://www.websklad.biz.ua/storage/50987/yetrgdsftesdagestaes.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/50996/y4rgfdsrsgfgtsdgsgrsa.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/51006/4tesgdfesdaerwsfsdafds.jpg</picture>
-        <quantity_in_stock>2</quantity_in_stock>
+        <quantity_in_stock>1</quantity_in_stock>
         <description><![CDATA[<p>Налобний ліхтар дуже зручний у використанні, тому що залишає руки вільними і дозволяє легко вмикати та вимикати світло за допомогою жестів рукою, не вимагаючи натискання кнопок. Це особливо зручно, коли руки зайняті чи брудні.</p>
 <p>Такі ліхтарі потрібні рятувальникам, альпіністам, туристам або просто в побутових умовах. Вони також потрібні, якщо ви зібралися на рибалку, у похід або хочете обстежити, наприклад, печеру.</p>
 <p>Основа ліхтаря виготовлена ​​з міцного<span>&nbsp;</span><strong>пластику</strong>, стійкого до механічних пошкоджень і ударів, покритого вологозахисним пилом-відштовхувальною оболонкою.</p>
@@ -8915,7 +8915,7 @@
         <picture>https://www.websklad.biz.ua/storage/47405/euirkviufrkf.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/47410/ecuivifkprrkfpk.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/47416/ecuiucuakpifpif.jpg</picture>
-        <quantity_in_stock>3</quantity_in_stock>
+        <quantity_in_stock>2</quantity_in_stock>
         <description><![CDATA[<p>Задній велосипедний ліхтар на базі сучасних LED-технологій стане надійним супутником кожного велосипедиста. Він не лише підвищує вашу безпеку під час руху в темну пору доби, але й додає зручності завдяки вбудованому акумулятору та інноваційній лазерній проекції. Цей компактний пристрій гармонійно поєднує функціональність із продуманим дизайном, забезпечуючи оптимальне освітлення та ефективний захист на дорозі.</p>
 
 <h2>Що ви отримуєте</h2>
@@ -9338,7 +9338,7 @@
         <picture>https://www.websklad.biz.ua/storage/68271/rgsdgsdagesae.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/68280/yhrdfsghsghrag.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/68287/gtesgresaegwew.jpg</picture>
-        <quantity_in_stock>2</quantity_in_stock>
+        <quantity_in_stock>1</quantity_in_stock>
         <description><![CDATA[<p>Професійний триммер VGR Professional Black&Green V-906 із серії преміальних інструментів Voyager, випущений у 2024 році, ідеально підходить як для роботи з бородою, так і для стрижки волосся. Цей триммер оснащений відкритим Т-подібним ножовим блоком завширшки 40 мм, що забезпечує мінімальну висоту зрізу всього 0,1 мм. Завдяки відкритій конструкції ножового блоку, ви отримаєте чудовий огляд та повний контроль над процесом стрижки, що покращує точність та комфорт роботи.</p>
 <p>Особливістю даної моделі є покращена конструкція зубців глибиною 1,6 мм, що гарантує чистий і чіткий зріз навіть щільного та жорсткого волосся. Керамічне покриття з графітовим напиленням забезпечує довговічність та знижує нагрівання ножів під час роботи.</p>
 <p><strong>Переваги тримера:</strong></p>
@@ -10051,7 +10051,7 @@
         <param name="Страна-производитель товара">Китай</param>
         <param name="Тип аккумулятора">Li-Ion</param>
       </offer>
-      <offer id="562606" available="true">
+      <offer id="562606" available="false">
         <name>Міксер кухонний DOMOTEC R 6693 ручний універсальний 5 швидкостей 650W</name>
         <categoryId>612</categoryId>
         <price>610</price>
@@ -10067,7 +10067,7 @@
         <picture>https://www.websklad.biz.ua/storage/76306/euippivfuifauf.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/76309/ecuipuikpivfiv.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/76313/epuivpiuu.jpg</picture>
-        <quantity_in_stock>1</quantity_in_stock>
+        <quantity_in_stock>0</quantity_in_stock>
         <description><![CDATA[<p>Кухонний міксер DOMOTEC R 6693 — це надійний і функціональний інструмент, розроблений для ефективного рішення широкого спектру завдань на кухні. Його потужний двигун на 650 Вт з високим крутним моментом забезпечує стабільну роботу при замішуванні різних видів тіста та збиванні інгредієнтів. П’ять швидкісних режимів дозволяють підібрати оптимальний режим для будь-яких кулінарних процесів, забезпечуючи точний контроль і плавне змішування.</p>
 
 <h2>Що ви отримуєте</h2>
@@ -10115,69 +10115,6 @@
         <param name="Состояние">Новое</param>
         <param name="Тип миксера">Ручной</param>
         <param name="Страна производитель">Китай</param>
-      </offer>
-      <offer id="562610" available="false">
-        <name>Міксер ручний DOMOTEC R.6690 універсальний 5 швидкостей 200 Вт, Міксер блендер ручний</name>
-        <categoryId>612</categoryId>
-        <price>480</price>
-        <currencyId>UAH</currencyId>
-        <vendorCode>ws84673</vendorCode>
-        <picture>https://www.websklad.biz.ua/storage/67151/kpyvrkkrkyvpk.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/67159/karkyprkpuykfupe.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/67167/euaypvvyafrkk.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/67171/3kayvpavyfeuyfpav.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/67179/eppkypyfpu.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/67189/rkpayvpkyfuyfu.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/67199/rkuayrkkpf.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/67207/ypyfrpkyfyva.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/67216/kvayrkrkyf.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/67224/kvayrkrkakvy.jpg</picture>
-        <quantity_in_stock>0</quantity_in_stock>
-        <description><![CDATA[<p>Міксер Domotec R6690 – універсальне рішення для виконання широкого кола кухонних завдань. Завдяки п’яти швидкісним режимам і окремому «Турбо» режиму, ви отримаєте максимальний контроль над процесом змішування, дозволяючи готувати як легкі повітряні креми, так і щільне тісто. Простота заміни насадок за допомогою кнопки забезпечує зручність і економить час приготування. Цей міксер стане незамінним помічником на вашій кухні, легко справляючись із різними видами продуктів.</p>
-
-<h2>Основні сильні сторони</h2>
-<ul>
-<li>П’ять різних швидкісних режимів для оптимального контролю змішування</li>
-<li>Режим «Турбо» для швидкого та ефективного збивання</li>
-<li>Два типи насадок: вінчики для збивання і гачки для замішування тіста</li>
-<li>Проста і швидка заміна насадок натисканням однієї кнопки</li>
-<li>Тиха робота, що дозволяє використовувати прилад без дискомфорту</li>
-<li>Ручне керування для точного налаштування процесу</li>
-</ul>
-
-<h2>Оптимальні умови використання</h2>
-<p>Domotec R6690 ідеально підходить для різних кухонних операцій. Використовуйте вінчики для змішування сухих компонентів із рідинами, збивання яєчних білків, вершків, створення повітряних кремів і легких соусів. Гачки дозволяють ефективно замішувати тісто для тортів, пудингів та інших випічних виробів. Режими швидкості варіюються залежно від щільності інгредієнтів, що гарантує однорідність і якість готового продукту. Пристрій зручний для щоденного використання при приготуванні як простих, так і складних рецептів.</p>
-
-<h2>Характеристики</h2>
-<ul>
-<li>Тип керування: ручний</li>
-<li>Призначення: універсальне для змішування, збивання та замішування</li>
-<li>Кількість швидкісних режимів: 5</li>
-<li>Режим «Турбо» для інтенсивного збивання</li>
-<li>Наявність кнопки для швидкої заміни насадок</li>
-<li>Комплектація: міксер, вінчики для збивання, інструкція, упаковка</li>
-<li>Низький рівень шуму під час роботи</li>
-</ul>]]></description>
-        <keyword>Міксер ручний DOMOTEC</keyword>
-        <keyword>Ручной миксер кухонный</keyword>
-        <keyword>Міксер ручний DOMOTEC R.6690 універсальний</keyword>
-        <keyword>Ручной миксер кухонный DOMOTEC R.6690</keyword>
-        <keyword>Міксер блендер ручний</keyword>
-        <keyword>Миксер блендер ручной</keyword>
-        <keyword>Міксер ручний DOMOTEC R.6690</keyword>
-        <keyword>Ручной миксер кухонный DOMOTEC</keyword>
-        <keyword>Міксер ручний</keyword>
-        <keyword>Ручной миксер</keyword>
-        <keywords>Міксер ручний DOMOTEC, Ручной миксер кухонный, Міксер ручний DOMOTEC R.6690 універсальний, Ручной миксер кухонный DOMOTEC R.6690, Міксер блендер ручний, Миксер блендер ручной, Міксер ручний DOMOTEC R.6690, Ручной миксер кухонный DOMOTEC, Міксер ручний, Ручной миксер</keywords>
-        <param name="Виробник">Domotec</param>
-        <param name="Тип міксера">Ручний</param>
-        <param name="Живлення">Мережа 220В</param>
-        <param name="Споживана потужність">600</param>
-        <param name="Кількість швидкостей">5</param>
-        <param name="Кількість насадок">2</param>
-        <param name="Режим Турбо">Так</param>
-        <param name="Країна виробник">Китай</param>
-        <param name="Стан">Новий</param>
       </offer>
       <offer id="563242" available="false">
         <name>М&apos;ясорубка із соковижималкою Domotec MS-2018 2500Вт White</name>
@@ -10390,7 +10327,7 @@
         <param name="Состояние">Новое</param>
         <param name="Функция автоотключения">Да</param>
       </offer>
-      <offer id="563991" available="false">
+      <offer id="563991" available="true">
         <name>Міксер ручний з чашею Domotec R6637R 2 літри 250 Вт, Міксер стаціонарний з чашею з нержавіючої сталі</name>
         <categoryId>612</categoryId>
         <price>750</price>
@@ -10406,7 +10343,7 @@
         <picture>https://www.websklad.biz.ua/storage/71472/hrdfgesdgeasge.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/71483/hrfdgsdsdafds.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/71491/hrdsfgrsgesaefs.jpg</picture>
-        <quantity_in_stock>0</quantity_in_stock>
+        <quantity_in_stock>1</quantity_in_stock>
         <description><![CDATA[<p>Ручний міксер з чашею Domotec R6637R являє собою стаціонарний пристрій для замішування та збивання різних продуктів. Модель оснащена електродвигуном потужністю 250 Вт та 2-літровою металевою чашею, що забезпечує зручність роботи з об'ємними порціями. Керування здійснюється механічним важелем з 7 швидкостями та турбо-режимом для максимальної ефективності. Комплект включає чотири металеві насадки з нержавіючої сталі для різних кухонних завдань.</p>
 <h2>Аргументи на користь вибору</h2>
 <ul>
@@ -11432,78 +11369,6 @@
         <param name="Дополнительные функции">Защита от перегрева</param>
         <param name="Зона использования">Для окантовки; Для бороды и усов; Для головы; Для интимных зон; Для тела</param>
         <param name="Тип аккумулятора">Li-Ion</param>
-      </offer>
-      <offer id="595547" available="false">
-        <name>Фен - щітка стайлер Gemei GM-4835 багатофункціональний набір з насадками для волосся 10в1 Pink</name>
-        <categoryId>617</categoryId>
-        <price>1150</price>
-        <currencyId>UAH</currencyId>
-        <vendorCode>ws31177</vendorCode>
-        <picture>https://www.websklad.biz.ua/storage/72946/ervayravyraryprv.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/72955/revayppyvpyvpyfv.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/72966/reviaravirvkpif.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/72976/eiravipi.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/72985/revairppipi.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/72993/ervaipvpaviv.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/73004/vipvpivpiupi.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/73013/reaipipvirvve.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/73023/erviarpvpvifrkirku.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/73032/reyvaprvayrf.jpg</picture>
-        <quantity_in_stock>0</quantity_in_stock>
-        <description><![CDATA[<p>Перше враження про людину складається з її зовнішності, тому дуже важливо завжди добре виглядати. Особливу роль тут грає зачіска, адже волосся привертає основну увагу. Саме від фена залежить, наскільки вдалою вийде зачіска. Він не тільки сушить волосся, а й допомагає зафіксувати пасмо в потрібному місці та напрямку.</p>
-<p>Повітряний стайлер для волосся<span>&nbsp;</span><strong>Gemei GM 4835<span>&nbsp;</span></strong>10 в 1 - чудовий прилад для укладання волосся, за допомогою якого ви зможете робити різноманітні зачіски і завжди виглядати приголомшливо.</p>
-<p>Зовні він схожий на плойку і має 9 насадок: концентратор, насадка для об'єму, гребінець для випрямлення, щипці для завивки, прасок, конусна насадка та три круглі гребінці.</p>
-<p>Швидке нагрівання до 200C&deg;. Потужність 1000 Вт.</p>
-<p>Можна робити великі та дрібні, горизонтальні та спіральні локони, ретро-локони, а також надавати додатковий обсяг. Якщо у вас немає часу для укладання, на цей випадок передбачені спеціальні насадки для кучерявого або кучерявого волосся, які забезпечують їх швидке розплутування і випрямлення. Важливою додатковою функцією є іонізація, яка перешкоджає &laquo;намагнічуванню&raquo; волосся і надає додаткового блиску.</p>
-<p>Повітряний стайлер для волосся 10 в 1<span>&nbsp;</span><strong>Gemei GM 4835<span>&nbsp;</span></strong>&mdash; це незамінний прилад, який має бути присутнім в інвентарі кожної дівчини та жінки.</p>
-<p><strong>Характеристики:</strong></p>
-<ul>
-<li>Виробник: Gemei;</li>
-<li>Модель: GM 4835;</li>
-<li>Колір: фіолетовий;</li>
-<li>Тип: набір для укладання;</li>
-<li>Потужність: 50/60 Гц, 1000 Вт</li>
-<li>Захист від перегріву: так;</li>
-<li>Кількість швидкостей: 2;</li>
-<li>Температурний режим: 2;</li>
-<li>Тип живлення: мережа 220 В;</li>
-<li>Двигун постійного струму Long Life;</li>
-<li>360-градусний поворотний шнур;</li>
-<li>Насадки: 9 шт.;</li>
-<li>Шнур: 1,7 м;</li>
-<li>Блокуючий перемикач: так.</li>
-</ul>
-<p><strong>Комплектація:</strong></p>
-<ul>
-<li>Концентратор;</li>
-<li>Насадка для обсягу;</li>
-<li>гребінець для випрямлення;</li>
-<li>Щипці для завивки;</li>
-<li>Прасочка;</li>
-<li>Конусна насадка;</li>
-<li>Три круглі гребінці.</li>
-</ul>]]></description>
-        <keyword>Фен - щітка</keyword>
-        <keyword>Фен - щетка</keyword>
-        <keyword>Фен - щітка стайлер Gemei GM-4835</keyword>
-        <keyword>Фен - щетка стайлер Gemei GM-4835</keyword>
-        <keyword>Фен - щітка стайлер</keyword>
-        <keyword>Фен - щетка стайлер</keyword>
-        <keyword>Фен - щітка стайлер Gemei</keyword>
-        <keyword>Фен - щетка стайлер Gemei</keyword>
-        <keyword>Gemei</keyword>
-        <keyword>Фен - щітка Gemei</keyword>
-        <keywords>Фен - щітка, Фен - щетка, Фен - щітка стайлер Gemei GM-4835, Фен - щетка стайлер Gemei GM-4835, Фен - щітка стайлер, Фен - щетка стайлер, Фен - щітка стайлер Gemei, Фен - щетка стайлер Gemei, Gemei, Фен - щітка Gemei</keywords>
-        <param name="Производитель">Gemei</param>
-        <param name="Тип">Стайлеры воздушные</param>
-        <param name="Потребляемая мощность">1000</param>
-        <param name="Тип питания">Сеть 220 В</param>
-        <param name="Количество насадок">10</param>
-        <param name="Количество режимов работы">2</param>
-        <param name="Терморегулятор">Да</param>
-        <param name="Керамическое покрытие">Да</param>
-        <param name="Цвет корпуса">Красный</param>
-        <param name="Состояние">Новое</param>
       </offer>
       <offer id="595695" available="true">
         <name>Блендер заглибний багатофункціональний 6 в 1 Domotec MS-5107 800 Вт, Потужний блендер для дому</name>
@@ -13856,7 +13721,7 @@
         <picture>https://www.websklad.biz.ua/storage/79131/kuvipkpif.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/79137/krvaprvifpi.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/79145/rkviappivfi.jpg</picture>
-        <quantity_in_stock>4</quantity_in_stock>
+        <quantity_in_stock>3</quantity_in_stock>
         <description><![CDATA[<p><strong>Соковитискач RAF R.2857</strong>&ndash; це зручний та сучасний пристрій, який дозволить швидко та без зайвих зусиль приготувати свіжий натуральний сік. Завдяки відцентровій технології та потужному мотору в 150 Вт прилад ефективно витягує сік із фруктів та овочів, зберігаючи максимум вітамінів та корисних речовин.</p>
 <p><strong>Компактні розміри</strong> та продумана конструкція роблять RAF R.2857 чудовим вибором для будь-якої кухні.</p>
 <p><strong>Прилад</strong> запускається натисканням однієї кнопки та оснащений системою автоматичного блокування для безпечної експлуатації. Завдяки широкій завантажувальній горловині діаметром 75 мм можна завантажувати цілі фрукти та овочі, що значно заощаджує час на підготовку.</p>
@@ -14008,7 +13873,7 @@
         <param name="Тип управления">Механическое</param>
         <param name="Номинальное напряжение">220 В</param>
       </offer>
-      <offer id="613289" available="false">
+      <offer id="613289" available="true">
         <name>Пилосос контейнерний Domotec MS-4404 4500Вт</name>
         <categoryId>608</categoryId>
         <price>2130</price>
@@ -14024,7 +13889,7 @@
         <picture>https://www.websklad.biz.ua/storage/75657/rkviapkifpi.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/75658/rkvairkrfpivf.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/75659/kpvapkivprfpi.jpg</picture>
-        <quantity_in_stock>0</quantity_in_stock>
+        <quantity_in_stock>1</quantity_in_stock>
         <description><![CDATA[<p>Безмішковий циклонний пилосос<span>&nbsp;</span><strong>Domotec MS-4404</strong><span>&nbsp;</span>призначений для ефективного сухого прибирання приміщень. Замість мішка для збирання пилу в корпусі пристрою використовується спеціальний контейнер, який відокремлює пил та бруд від потоку повітря за рахунок потужного циклонічного вихору. Завдяки цьому забезпечується висока ефективність збирання навіть при заповненому контейнері.</p>
 <p><strong>Переваги:</strong></p>
 <ul>
@@ -14100,7 +13965,7 @@
         <picture>https://www.websklad.biz.ua/storage/77834/oerapvpvifi.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/77842/oervapvifpvfupi.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/77847/peuivpivfpip.jpg</picture>
-        <quantity_in_stock>1</quantity_in_stock>
+        <quantity_in_stock>2</quantity_in_stock>
         <description><![CDATA[<p>Сучасна сандвічниця з набором із 6 змінних форм відкриває нові можливості для приготування різноманітних страв у домашніх умовах. Вона здатна приготувати вафлі, сандвічі, пончики та горішки, а також форми для печива Мадлен і пані гриль. Інноваційна система автоматичного контролю температури забезпечує ідеальне прожарювання кожної страви, зберігаючи текстуру та насиченість смаку. Завдяки антипригарному покриттю пластин приготування стає більш здоровим та зручним, виключаючи необхідність додавання олії та полегшуючи догляд за приладом. Компактний пластик з термоізоляційними властивостями гарантує безпеку під час експлуатації, а індикатори живлення і готовності полегшують контроль процесу.</p>
 
 <h2>Переваги використання</h2>
@@ -15796,7 +15661,7 @@
         <param name="Зона использования">Для окантовки; Для бороды и усов; Для головы; Для интимных зон; Для тела</param>
         <param name="Тип аккумулятора">Li-Ion</param>
       </offer>
-      <offer id="635153" available="false">
+      <offer id="635153" available="true">
         <name>Професійна машинка для стрижки волосся триммер VGR V-291 з насадками, електробритва Blue</name>
         <categoryId>28290204</categoryId>
         <price>630</price>
@@ -15812,7 +15677,7 @@
         <picture>https://www.websklad.biz.ua/storage/78841/dfgdgdsas.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/78845/dfgdsadsfsdfds.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/78850/hrbdgdsdsasdfsd.jpg</picture>
-        <quantity_in_stock>0</quantity_in_stock>
+        <quantity_in_stock>1</quantity_in_stock>
         <description><![CDATA[<p>Професійна машинка для стрижки VGR V-291 підходить для стрижки волосся різної довжини, вона призначена для домашніх умов, а також для професійного використання в перукарнях, салонах краси, барбершопах.<br />VGR V-291 відмінно справляється зі стрижками будь-якої складності, дозволяє змоделювати форму бороди та вусів. Широкий список насадок закриє потреби навіть найвибагливішого користувача і дозволить заощадити кошти, позбавляючи необхідності походу в барбершоп.</p>
 <p>Машинки з комбінованим живленням працюють від акумулятора або розетки. Робота без дроту зручна при стрижці довгого волосся та позбавляє майстра приймати незручні положення. Також машинка може використовуватися як ведуча від USB, одночасно заряджаючи батарею, що дуже зручно для роботи майстра-перукаря, коли потрібно прийняти багато людей.</p>
 <p><strong>Особливості:</strong></p>
@@ -16194,7 +16059,7 @@
         <picture>https://www.websklad.biz.ua/storage/87182/rkuvpivpaivaiv.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/87186/rkvpivpivfiv.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/87191/rvpvipvip.jpg</picture>
-        <quantity_in_stock>1</quantity_in_stock>
+        <quantity_in_stock>2</quantity_in_stock>
         <description><![CDATA[<p>Фритюрниця Rainberg RB-2242 ідеально підходить для сімей, які люблять смажену їжу, але хочуть скоротити кількість жирів та калорій. Ця модель робить ідеальні хрусткі креветки, неймовірно смачний стейк та чіпси здоровішою їжею.</p>
 <p>Фритюрниця Rainberg RB-2242 використовує гаряче повітря для приготування їжі.<br />Ви можете насолоджуватися приготуванням їжі без олії або додати кілька крапель для створення хрусткої скоринки.</p>
 <p>Використання меншої кількості олії означає, що ви вживаєте більш здорову їжу, яка містить до 80% менше жиру, ніж їжа, приготовлена у традиційній фритюрниці.</p>
@@ -17674,7 +17539,7 @@
         <picture>https://www.websklad.biz.ua/storage/85103/reivprvppifpkv.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/85112/revairpvrr.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/85118/reviarvarvikv.jpg</picture>
-        <quantity_in_stock>1</quantity_in_stock>
+        <quantity_in_stock>2</quantity_in_stock>
         <description><![CDATA[<p>Професійний фен з потужністю 2000 Вт — це інструмент, який допоможе ефективно та швидко укласти волосся з урахуванням ваших індивідуальних потреб. Завдяки трьом режимам температури ви легко підберете оптимальний нагрів для різних типів волосся, зменшуючи ризик пошкоджень. Вбудований концентратор спрямовує потік повітря для точного моделювання зачіски, а вбудований захист від перегріву забезпечує безпеку використання навіть при довготривалій роботі.</p>
 
 <h2>Що ви отримуєте</h2>
@@ -20167,7 +20032,7 @@
         <param name="Тип прибора">Машинка для стрижки бороды и усов</param>
         <param name="Триммер для окантовки">Нет</param>
       </offer>
-      <offer id="6608" available="false">
+      <offer id="6608" available="true">
         <name>Кольцевая лампа 26 см, лампа для тик тока tiktok, селфи лампа с держателем для телефона</name>
         <categoryId>150410</categoryId>
         <price>300</price>
@@ -20183,7 +20048,7 @@
         <picture>https://www.websklad.biz.ua/storage/3690/ukcvaype4cukayvakjcu.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/3695/kcuayvcuayvkucvfy.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/3698/ucvaypek4cuyvaavy.jpg</picture>
-        <quantity_in_stock>0</quantity_in_stock>
+        <quantity_in_stock>1</quantity_in_stock>
         <description><![CDATA[<p><b>Особливості:</b></p>
 <ul>
 <li>Плавне регулювання яскравості та температури свічення зручним пультом</li>
@@ -22508,7 +22373,7 @@
         <param name="Тип нагревательного элемента">Скрытый нагревательный элемент</param>
         <param name="Функция автоотключения">Да</param>
       </offer>
-      <offer id="266166" available="false">
+      <offer id="266166" available="true">
         <name>Електрочайник Rainberg RB-2220 скляний дисковий прозорий. Чайник із підсвічуванням 2200 Вт White</name>
         <categoryId>640</categoryId>
         <price>640</price>
@@ -22524,7 +22389,7 @@
         <picture>https://www.websklad.biz.ua/storage/26860/k3cviaakcufvi.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/26868/k3cvaiakcfiv.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/26880/kcfviaukcfvi-1.jpg</picture>
-        <quantity_in_stock>0</quantity_in_stock>
+        <quantity_in_stock>1</quantity_in_stock>
         <description><![CDATA[<p>Дисковий електрочайник Rainberg RB-2220, що добре зарекомендував себе на ринках багатьох країн, здивує своєю функціональністю та оригінальним дизайном.</p>
 <p>Чайник Rainberg RB-2220 надійно та швидко справляється зі своїм основним завданням-кип'ятінням води.<span>&nbsp;</span><strong>Нагрівальний елемент виконаний з нержавіючої сталі і має закритий тип</strong>. Дана модель електричного чайника може обертатися на 360 градусів на своєму цоколі і оснащена світловою індикацією роботи, а корпус стійкий до впливу високих температур. ><span>&nbsp;</span>дуже красиво виглядає під час роботи.</p>
 <p>Корпус електрочайника Rainberg RB-2220 виготовлений зі скла та пластику високої якості. Чайник<span>&nbsp;</span><strong>має зручну та обтічну форму ручки</strong>, на якій розташовані кнопки увімк./вимк.</p>
@@ -23413,7 +23278,7 @@
         <picture>https://www.websklad.biz.ua/storage/30295/eASDRDADS.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/30308/easdferfdads.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/30315/rwasdfedad.jpg</picture>
-        <quantity_in_stock>2</quantity_in_stock>
+        <quantity_in_stock>3</quantity_in_stock>
         <description><![CDATA[<p><span>Фен MAGIO MG-169 &mdash; це ідеальний фен, що зробить Ваше волосся ще більш шовквістим, доглянутим і красивим. Ця модель має високу потужність &mdash; 2600 Вт, тому укладання з його допомогою має бути швидким і легким.</span></p>
 <p><span>Корпус фена зроблений з якісного термостійкого пластику, а завдяки покриттю Soft Touch рука не ковзає, що робить використання ще комфортнішим. При цьому є можливість регулювання трьох температурних режимів та двох швидкостей повітряного потоку, що дозволяє підбирати необхідні режими роботи під кожне укладання та тип волосся. Фен MAGIO MG-169 таким чином дбає про них і не дає пересушити.</span></p>
 <p><span>Подача холодного повітря дозволить закріпити зачіску та зробити її більш стійкою.</span></p>
@@ -23615,75 +23480,6 @@
         <param name="Состояние">Новое</param>
         <param name="Тип лампы">Светодиодная</param>
         <param name="Производитель">Без бренда</param>
-      </offer>
-      <offer id="331459" available="false">
-        <name>Ваги кухонні електронні Magio MG-698, Ваги для зважування продуктів, Ваги харчові</name>
-        <categoryId>15230411</categoryId>
-        <price>480</price>
-        <currencyId>UAH</currencyId>
-        <vendorCode>ws97195</vendorCode>
-        <picture>https://www.websklad.biz.ua/storage/34199/r3qwfr3ewsdfsd.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/34208/3werasdftrwedsf.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/34221/t4efdsgtesdfea.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/34227/3rwesdaftesfdasd.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/34233/rwefsdgtrwefds.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/34241/3qwasfdtrwesadfd.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/34249/3rwesdfgewrsadfsd.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/34257/4twesdgtesdgtesd.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/34271/kcavpkeupyva-1.jpg</picture>
-        <quantity_in_stock>0</quantity_in_stock>
-        <description><![CDATA[<p>Електронні кухонні ваги Magio MG-698 — це точне та надійне обладнання, призначене для комфортного вимірювання маси продуктів з максимальною навантаженням до 5 кг. Міцна скляна платформа забезпечує довговічність і стійкість до впливу хімічних речовин, а компактні розміри дозволяють використовувати ваги навіть на обмеженій за площею кухні.</p>
-
-<h2>Чим вирізняється ця модель</h2>
-<ul>
-<li>Плоска платформа з міцного скла розміром 15 х 20 см, стійка до кислот і лугів</li>
-<li>Точне зважування з кроком 1 грам і максимальною навантаженням до 5 кг</li>
-<li>Яскравий LCD-дисплей розміром 45 х 23 мм для зручного зчитування результатів</li>
-<li>Функція обнулення тари для точного вимірювання маси продуктів без врахування ваги посуду</li>
-<li>Вибір одиниць вимірювання для зручності використання</li>
-<li>Індикатор перевантаження та попередження про низький заряд батареї для безпеки і контролю роботи</li>
-<li>Автоматичне вимикання для економії енергії та збільшення терміну служби батарейки</li>
-<li>Живлення від однієї батарейки типу CR2032, що входить у комплект</li>
-</ul>
-
-<h2>Практичне використання</h2>
-<p>Електронні кухонні ваги Magio MG-698 створені для зручного і точного зважування найрізноманітніших продуктів — від дрібних інгредієнтів до великогабаритних і довгих товарів, таких як спагеті або великі упаковки. Завдяки функції обнулення тари, ви можете зважувати продукти прямо в посуді без додаткових розрахунків. Компактний дизайн і міцна скляна платформа роблять ваги не лише практичними, а й довговічними, а яскравий дисплей полегшує процес контролю ваги, навіть за умов недостатнього освітлення. Ваги ідеально підходять для активних кулінарів, які цінують точність і комфорт при приготуванні страв.</p>
-
-<h2>Характеристики</h2>
-<ul>
-<li>Тип: електронні кухонні ваги</li>
-<li>Конструкція: плоска платформа</li>
-<li>Матеріал платформи: міцне скло</li>
-<li>Розмір ваг: 15 х 20 см</li>
-<li>Максимальне навантаження: 5 кг</li>
-<li>Ціна поділу: 1 г</li>
-<li>Дисплей: LCD, розмір 45 х 23 мм</li>
-<li>Функції: вибір одиниць вимірювання, обнулення тари, індикатор перевантаження, індикатор низького заряду батареї, автоматичне вимкнення</li>
-<li>Тип елементів живлення: 1x CR2032 (у комплекті)</li>
-</ul>]]></description>
-        <keyword>Ваги кухонні електронні</keyword>
-        <keyword>Весы кухонные электронные</keyword>
-        <keyword>Ваги кухонні електронні Magio MG-698</keyword>
-        <keyword>Весы кухонные электронные Magio MG-698</keyword>
-        <keyword>Ваги для зважування продуктів</keyword>
-        <keyword>Кухонные весы для взвешивания продуктов</keyword>
-        <keyword>Ваги харчові</keyword>
-        <keyword>Весы пищевые</keyword>
-        <keyword>Ваги кухонні електронні Magio</keyword>
-        <keyword>Весы кухонные электронные Magio</keyword>
-        <keywords>Ваги кухонні електронні, Весы кухонные электронные, Ваги кухонні електронні Magio MG-698, Весы кухонные электронные Magio MG-698, Ваги для зважування продуктів, Кухонные весы для взвешивания продуктов, Ваги харчові, Весы пищевые, Ваги кухонні електронні Magio, Весы кухонные электронные Magio</keywords>
-        <param name="Производитель">Magio</param>
-        <param name="Материал корпуса">Стекло</param>
-        <param name="Цвет корпуса">Черный</param>
-        <param name="Страна производитель">Китай</param>
-        <param name="Вид кухонных весов">электронные</param>
-        <param name="Максимальный вес">5</param>
-        <param name="Конструкция тары">платформа</param>
-        <param name="Съемная тара">Нет</param>
-        <param name="Точность измерения">1</param>
-        <param name="Компенсация тары">Да</param>
-        <param name="Тип элементов питания">2 AA</param>
-        <param name="Состояние">Новое</param>
       </offer>
       <offer id="332489" available="true">
         <name>Пилосос Rainberg RB-658TB колбовий з регулятором потужності та турбощіткою 5L - 5200 Вт, пилосос домашній</name>
@@ -24799,7 +24595,7 @@
         <picture>https://www.websklad.biz.ua/storage/39098/rgfsffddsafdsasfd.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/39105/rgsdsdfsfd.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/39112/tedsfdsadsgwe.jpg</picture>
-        <quantity_in_stock>2</quantity_in_stock>
+        <quantity_in_stock>1</quantity_in_stock>
         <description><![CDATA[<ul>
 <li>1. Bluetooth 5.0, швидке підключення та стабільний сигнал, сумісний з усіма пристроями Bluetooth.</li>
 <li>2. 1200 мАг батарея протягом 10 годин гри в обсязі 2/3 на повну зарядку.</li>
@@ -28372,7 +28168,7 @@
         <picture>https://www.websklad.biz.ua/storage/74434/sdesafesfaefs.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/74442/tesdesafesfes.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/74450/gsdgesaeses.jpg</picture>
-        <quantity_in_stock>4</quantity_in_stock>
+        <quantity_in_stock>3</quantity_in_stock>
         <description><![CDATA[<p>Приведіть своє укладання в дію з нашим повітряним мультистайлером VGR V-494. Цей стайлер дає вам безліч опцій для створення різних зачісок, забезпечуючи при цьому високу потужність та зручність використання.</p>
 <p><strong>Основні характеристики:</strong></p>
 <p>Потужність та налаштування. Потужність повітряного мультистайлера становить 800 Вт, що забезпечує ефективне та швидке укладання волосся. Два налаштування нагріву та два налаштування швидкості дозволяють вибирати відповідний режим для вашого укладання.</p>
@@ -31121,7 +30917,7 @@
         <param name="Состояние">Новое</param>
         <param name="Производитель">Без бренда</param>
       </offer>
-      <offer id="5840" available="true">
+      <offer id="5840" available="false">
         <name>Тример Gemei GM-3001 для носа та вух, бездротова електробритва, тример для вусів, тример бездротовий</name>
         <categoryId>3314</categoryId>
         <price>300</price>
@@ -31137,7 +30933,7 @@
         <picture>https://www.websklad.biz.ua/storage/2591/tesdfgdsgtdsfgrsdas.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/2599/4esdfaersdfaezvfda.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/2607/r3waersaetfasdaes.jpg</picture>
-        <quantity_in_stock>1</quantity_in_stock>
+        <quantity_in_stock>0</quantity_in_stock>
         <description><![CDATA[<p>Тример для носа та вух GEMEI GM3001 2 в 1 добре виконує свої безпосередні функції. Він дозволяє за максимально короткий період усунути небажане волосся. З його допомогою можна усунути волосся на скронях або зробити окантовку потилиці. Пристрій має дві насадки, які дозволять створити унікальний образ. Стайлер має невеликі розміри, що дозволяє брати його із собою.</p>
 <p>Стайлер для носа та вух GEMEI GM3001&nbsp;2 в 1 має вбудований акумулятор, який дозволяє користуватися ним без підзарядки. Як тільки він розрядиться, можливо його підзарядити за допомогою кабелю. У свою чергу, він працює від електромережі. Це дозволяє використовувати його в будь-якому місці, а заряджати там, де є розетка.</p>
 <p>Тример для носа та вух GEMEI GM3001&nbsp;2 в 1 має леза, які виготовлені з нержавіючої сталі. Вона не піддається вологи, а це означає, що пристрій прослужить вам довгі роки. Його можна почистити за допомогою спеціальної щіточки, яка йде разом із пристроєм.</p>
@@ -31243,7 +31039,7 @@
         <param name="Зона использования">Для окантовки; Для бороды и усов; Для головы; Для интимных зон; Для тела</param>
         <param name="Тип аккумулятора">Li-Ion</param>
       </offer>
-      <offer id="6638" available="false">
+      <offer id="6638" available="true">
         <name>Тример для носа та вух GEMEI GM-3107 3в1, електробритва з насадками для бороди, триммер для бороди</name>
         <categoryId>3314</categoryId>
         <price>360</price>
@@ -31259,7 +31055,7 @@
         <picture>https://www.websklad.biz.ua/storage/4411/4ucivakivaivaivf.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/4421/ifavuvifaviavi.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/4427/uivafivfaivavif.jpg</picture>
-        <quantity_in_stock>0</quantity_in_stock>
+        <quantity_in_stock>1</quantity_in_stock>
         <description><![CDATA[<p><strong>Gemei GM 3107</strong>&nbsp;призначений для дбайливого видалення небажаних волосків у носі та вухах. Зручна головка забезпечує швидке, просте та комфортне підрівнювання без неприємних відчуттів.</p>
 <p>Удосконалена система захисту від порізів та висмикування волосків<br />Завдяки сучасним технологіям ріжучий елемент захищений спеціальною ультратонкою сіткою із закругленими кінчиками, які запобігають подразненню шкіри.</p>
 <p>Оптимальний кут нахилу тримера дозволяє легко підрівнювати волоски у вухах та носі &mdash; ви можете бути впевнені в ефективності видалення небажаного волосся. Високоточні прорізи в нерухомому ножі, що обертається, забезпечують ефективне і швидке підрівнювання волосся.</p>
@@ -32692,7 +32488,7 @@
         <picture>https://www.websklad.biz.ua/storage/29926/gtesdfedadfs.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/29932/rwasdfdesdadssd.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/29940/grfsdaefdads.jpg</picture>
-        <quantity_in_stock>5</quantity_in_stock>
+        <quantity_in_stock>4</quantity_in_stock>
         <description><![CDATA[<p><strong>Domotec MS 5220 600W</strong><span>&nbsp;</span>має відмінний дизайн і дозволяє виготовляти сік з м'яких та твердих овочів та фруктів. Оснащений широкою камерою подачі, яка дозволяє завантажувати плоди повністю, не вимагаючи попереднього різання.<br />Соковитискач має двокомпонентний корпус із високоякісної нержавіючої сталі та пластику. На дні є 4 присоски для уникнення ковзання. Пристрій має 2 режими швидкостей для різних фруктів та овочів, а також захист від неправильного складання.</p>
 <p>Дана модель легка та комфортна у використанні, всі елементи та деталі швидко знімаються та відмінно миються під проточною водою.<br />У комплект входить склянка.</p>
 <ul>
@@ -32885,7 +32681,7 @@
         <picture>https://www.websklad.biz.ua/storage/30500/ujviakucvauia.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/30507/uayvffyvpvy.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/30514/pkcyfvauvfyayvf.jpg</picture>
-        <quantity_in_stock>4</quantity_in_stock>
+        <quantity_in_stock>3</quantity_in_stock>
         <description><![CDATA[<p><span>Налобний ліхтар із USB зарядкою XQ-T1C 26LED - особливість моделі полягає в наявності гнучкого довгого світлодіода. Відсік для акумулятора розташований на потилиці та обладнаний індикатором заряду АКБ. Також на ньому розташовані два габаритні світлодіоди з окремою кнопкою для їх відключення. , на рибалці. Стане незамінним помічником для тих кому потрібне яскраве розсіяне світло на близькій відстані.</span><br /><br /><strong>Переваги:</strong></p>
 <ul>
 <li><span>Яскраве світло, довго світиться на одному заряді;</span></li>
@@ -35738,7 +35534,7 @@
         <picture>https://www.websklad.biz.ua/storage/75531/revorypkepk.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/75541/rkvarvyrkykuy.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/75548/orevavayorunk.jpg</picture>
-        <quantity_in_stock>5</quantity_in_stock>
+        <quantity_in_stock>3</quantity_in_stock>
         <description><![CDATA[<p><strong>VGR V-130</strong><span>&nbsp;</span>- це компактна машинка для стрижки волосся, оснащена ножами з високоміцної нержавіючої сталі, які мало схильні до зносу і механічних пошкоджень, що забезпечує якісну роботу ріжучих елементів протягом усього терміну служби Виробником передбачено чотири насадки, що дозволяють отримати необхідну довжину волосся діапазоні<span>&nbsp;</span><strong>від 3 до 12 мм</strong>, і важіль на корпусі для більш точного регулювання, що дає можливість створювати різноманітні стрижки.</p>
 <p><strong>Характеристики:</strong></p>
 <ul>
@@ -35869,7 +35665,7 @@
         <picture>https://www.websklad.biz.ua/storage/95594/kpivkpvrviekv.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/95596/reirvirkrke.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/95599/eirvirr.jpg</picture>
-        <quantity_in_stock>4</quantity_in_stock>
+        <quantity_in_stock>5</quantity_in_stock>
         <description><![CDATA[<p>Кухонний електричний міксер просто незамінний на вашій кухні. Він простий у роботі, але при цьому багатофункціональний. Прилад здатний збити продукт до будь-якої консистенції. Швидкість та якість змішування інгредієнтів залежить від потужності пристрою. За такої потужності ви зможете досить швидко приготувати крем або замісити тісто, налаштувавши пристрій на задану швидкість. Міксер має 5 режимів швидкостей. Також є режим &laquo;Турбо&raquo;, що збиває дуже швидко. Для зручності виконання різних функцій є 2 види насадок &ndash; віночки для збивання та гаки для тіста. Змінити їх можна простим натисканням кнопки.</p>
 <p><strong>Режими роботи:</strong></p>
 <p>1 : Для змішування сухих компонентів з рідинами, складання збитих яєчних білків і вершків у суміші, перемішування гравій, соусів та овочів-овочів<br />2 : Для змішування тортів, пудингів Для використання гачків при змішуванні тіста або більш важких тістечок міксів<br />3 : Для збивання крему, яєчних білків або цілих яєць</p>
@@ -36324,7 +36120,7 @@
         <param name="Материал корпуса">Пластик</param>
         <param name="Максимальная скорость вращения">2500 об/мин</param>
       </offer>
-      <offer id="585778" available="true">
+      <offer id="585778" available="false">
         <name>Акумуляторний масажер Fascial Gun KH-320 портативний ручний ударний м&apos;язовий пістолет 4 насадки сірий</name>
         <categoryId>162204</categoryId>
         <price>630</price>
@@ -36340,7 +36136,7 @@
         <picture>https://www.websklad.biz.ua/storage/71218/euapivfipvupf.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/71225/cupiivfpufup.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/71233/euivpuifpuif.jpg</picture>
-        <quantity_in_stock>1</quantity_in_stock>
+        <quantity_in_stock>0</quantity_in_stock>
         <description><![CDATA[<p>Масажний пістолет<span>&nbsp;</span><b>Fascial Gun HG-320</b><span>&nbsp;</span>використовується для зменшення м'язового болю, поліпшення кровообігу, зняття болю в суглобах після тяжкого. тренування чи тривалої фізичної роботи. Його застосовують професійні спортсмени і люди, які страждають на розсіяний склероз, артрит і м'язову атрофію.</p>
 <p>Масажний пістолет<span>&nbsp;</span><b>Fascial Gun HG -320</b>&nbsp;використовує метод вібраційної терапії, що поєднує певну амплітуду, частоту вібрацій і крутний момент масажного елемента.</p>
 <p>Ефект досягається за рахунок впливу на внутрішні шари сухожиль, м'язової тканини та фасції, які не викликають болю. Масажер виконаний в ергономічній формі у вигляді пістолета, він комфортно сидить у руці, ним зручно користуватися. У комплекті є 4 насадки, для впливу на певні групи м'язів ніг, сідниць, спини, грудей, зап'ястя і кісточок. Оптимальна тривалість сеансу – 15 хвилин, працює від вбудованого акумулятора.</p>
@@ -37370,7 +37166,7 @@
         <param name="Споживана потужність">750</param>
         <param name="Гарантійний термін">12</param>
       </offer>
-      <offer id="653603" available="false">
+      <offer id="653603" available="true">
         <name>Блендер Domotec R.314B занурювальний 5в1 800 Вт</name>
         <categoryId>64301</categoryId>
         <price>980</price>
@@ -37386,7 +37182,7 @@
         <picture>https://www.websklad.biz.ua/storage/80603/ravivpuk.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/80607/rvavaipvifpvifpi.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/80611/eavrvaiiavarviavi.jpg</picture>
-        <quantity_in_stock>0</quantity_in_stock>
+        <quantity_in_stock>1</quantity_in_stock>
         <description><![CDATA[<p><strong>Блендер ручний 5в1 R.314B</strong><span>&nbsp;</span>стане незамінним помічником на кухні. З його допомогою ви зможете легко та швидко:</p>
 <ul>
 <li>Подрібнювати різні продукти: овочі, фрукти, горіхи, зелень, м'ясо та багато іншого.</li>
@@ -39960,48 +39756,7 @@
         <param name="Ширина">215 мм</param>
         <param name="Функция автоотключения">Нет</param>
       </offer>
-      <offer id="581717" available="false">
-        <name>Іригатор для чищення зубів та порожнини рота Oral Irrigator з акумулятором та змінними насадками White</name>
-        <categoryId>330502</categoryId>
-        <price>360</price>
-        <currencyId>UAH</currencyId>
-        <vendorCode>ws12495</vendorCode>
-        <picture>https://www.websklad.biz.ua/storage/69074/t4wefgesdagesa.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/69082/gfgsgsagsa.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/69091/rtgfgrsddsfds.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/69095/tesfdgrsdfefsdfds.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/69103/tesgsdefsdsd.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/69106/twedgsdesafe.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/69114/tefsdfesdfsa.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/69121/hdfhdfgssa.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/69126/hrdfgsgesagse.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/69132/rdfgfsgsa.jpg</picture>
-        <quantity_in_stock>0</quantity_in_stock>
-        <description><![CDATA[<p>Портативний іригатор ротової порожнини Portable Oral Irrigator &ndash; високотехнологічний пристрій для підтримки максимальної гігієни ротової порожнини. Принцип дії ґрунтується на технології подачі пульсуючого струменя води під тиском, завдяки чому він ефективно проникає у проміжки між зубами, кишені та інші недоступні місця для звичайної зубної щітки та зубної нитки. Іригатор зубний ефективно видаляє зубний наліт, бактерії, залишки їжі, масажує ясна. Підвищує ефективність догляду за ротовою порожниною на 93% порівняно із звичайною зубною щіткою.</p>
-<p><strong>Характеристики:</strong></p>
-<ul>
-<li>Тип: іригатор для зубів / іригатор ротової порожнини;</li>
-<li>Живлення: вбудований Li-ion акумулятор;</li>
-<li>Час повної зарядки: 4 години;</li>
-<li>Індикація заряду;</li>
-<li>Потужність: 5 Вт;</li>
-<li>Частота пульсу: 1400-1800 разів/хв;</li>
-<li>Кількість режимів: 3;</li>
-<li>Кількість насадок: 2;</li>
-<li>Обертання насадок на 360&deg;</li>
-<li>Об'єм резервуару для води: 230 мл;</li>
-</ul>]]></description>
-        <keyword>Іригатор для чищення</keyword>
-        <keyword>Ирригатор для чистки</keyword>
-        <keyword>Іригатор для чищення зубів та порожнини рота Oral</keyword>
-        <keyword>Ирригатор для чистки зубов и полости рта Oral</keyword>
-        <keyword>Іригатор для чищення зубів</keyword>
-        <keyword>Ирригатор для чистки зубов</keyword>
-        <keyword>Іригатор</keyword>
-        <keyword>Ирригатор</keyword>
-        <keywords>Іригатор для чищення, Ирригатор для чистки, Іригатор для чищення зубів та порожнини рота Oral, Ирригатор для чистки зубов и полости рта Oral, Іригатор для чищення зубів, Ирригатор для чистки зубов, Іригатор, Ирригатор</keywords>
-      </offer>
-      <offer id="581718" available="false">
+      <offer id="581718" available="true">
         <name>Іригатор для чищення зубів та порожнини рота Oral Irrigator з акумулятором та змінними насадками Pink</name>
         <categoryId>330502</categoryId>
         <price>360</price>
@@ -40017,7 +39772,7 @@
         <picture>https://www.websklad.biz.ua/storage/79683/rkpivapripif.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/79694/rkpivpifpif.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/79703/rkvairkvprkvif.jpg</picture>
-        <quantity_in_stock>0</quantity_in_stock>
+        <quantity_in_stock>1</quantity_in_stock>
         <description><![CDATA[<p>Портативний іригатор ротової порожнини Portable Oral Irrigator &ndash; високотехнологічний пристрій для підтримки максимальної гігієни ротової порожнини. Принцип дії ґрунтується на технології подачі пульсуючого струменя води під тиском, завдяки чому він ефективно проникає у проміжки між зубами, кишені та інші недоступні місця для звичайної зубної щітки та зубної нитки. Іригатор зубний ефективно видаляє зубний наліт, бактерії, залишки їжі, масажує ясна. Підвищує ефективність догляду за ротовою порожниною на 93% порівняно із звичайною зубною щіткою.</p>
 <p><strong>Характеристики:</strong></p>
 <ul>
@@ -41123,7 +40878,7 @@
         <param name="Цвет">Разные цвета</param>
         <param name="Производитель">Без бренда</param>
       </offer>
-      <offer id="8759" available="false">
+      <offer id="8759" available="true">
         <name>Лазерна указка Green Laser Pointer JD-303, Лазери із зеленим променем лазера, Лазерна указка брелок</name>
         <categoryId>212001</categoryId>
         <price>360</price>
@@ -41139,7 +40894,7 @@
         <picture>https://www.websklad.biz.ua/storage/3472/k3caviapk3ucfiv.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/3481/kjcfvk3jcufi.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/3487/3ucfvakujcfi.jpg</picture>
-        <quantity_in_stock>0</quantity_in_stock>
+        <quantity_in_stock>1</quantity_in_stock>
         <description><![CDATA[<p>Лазер супер потужний Laser pointer YL-303 &ndash; потужна лазерна указка одна з найяскравіших з представлених на сьогоднішній день. Лазерна указка дозволяє в повноті бачити зелений промінь на відстані 10000 метрів. Вдалину світить дуже далеко і яскраво. Промінь лазера добре видно з боку. Їм зручно показувати на нічному небі зірки та їх сузір'я. Особливо ефективно цей лазер світить у тумані, при цьому зелений промінь, проходячи крізь дрібні крапельки туману, дуже добре видно.</p>
 <p><strong>УВАГА!!!</strong></p>
 <ul>
@@ -41555,64 +41310,6 @@
         <param name="Номінальна напруга">220 В</param>
         <param name="Об&apos;єм чаші">3 л</param>
         <param name="Призначення">Побутове</param>
-      </offer>
-      <offer id="707968" available="false">
-        <name>Автомобільний пилосос LT-113 потужність 120 Вт акумуляторний 30 хвилин роботи</name>
-        <categoryId>12125905</categoryId>
-        <price>690</price>
-        <currencyId>UAH</currencyId>
-        <vendorCode>ws15113</vendorCode>
-        <picture>https://www.websklad.biz.ua/storage/88180/thsdfrsdgdsgdsas.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/88182/rgsdghdrtdh.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/88184/htsdsggsdgss.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/88186/htshdssddgs.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/88188/jdhdfshdrsrsd.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/88190/tgdrdhgddsf.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/88191/esdgdhgdfhd.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/88193/fdshdsgdfds.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/88195/htrsdhdfshdfsh.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/88197/htshdshgdsdsx.jpg</picture>
-        <quantity_in_stock>0</quantity_in_stock>
-        <description><![CDATA[<p>З акумуляторним пилососом LT-113CG-T ви отримаєте максимальну свободу під час прибирання завдяки його бездротовій роботі. Пилосос обладнаний потужним акумулятором, який дає змогу працювати до 30 хвилин без підзаряджання. Його висока потужність всмоктування (120 Вт) забезпечить ефективне прибирання навіть у найбільш важкодоступних куточках автомобіля, видаляючи пил, пісок, бруд і волосся свійських тварин. До комплекту входять кілька насадок, включно зі щіткою для сидінь, насадкою для щілин і турбощіткою для килимів, що робить прибирання ще ефективнішим.</p>
-<p>Пилосос обладнаний багатоступеневою системою фільтрації, яка допомагає утримувати пил і бруд всередині пристрою. Фільтр легко очищається й миється, що продовжує термін експлуатації пилососа. Легкий і компактний дизайн дає змогу зручно зберігати його в багажнику автомобіля або в будь-якому іншому зручному місці.</p>
-<p>Цей пилосос стане незамінним помічником як для автомобілістів, так і для дачників і домашніх користувачів, забезпечуючи швидке та якісне прибирання без зайвих зусиль.</p>
-<h2><strong>Характеристики:</strong></h2>
-<ul>
-<li>Живлення: вбудований акумулятор</li>
-<li>Час роботи: до 30 хвилин</li>
-<li>Потужність всмоктування: 120 Вт</li>
-<li>Сила всмоктування: 8500 pa</li>
-<li>Система фільтрації: Багатоступенева, фільтр, що легко очищається</li>
-<li>Простий в експлуатації</li>
-<li>Колір: чорний</li>
-</ul>
-<h2><strong>Комплектація:</strong></h2>
-<ul>
-<li>Пилосос</li>
-<li>Щітка для сидій</li>
-<li>Насадка для щілин</li>
-<li>Турбощітка для килимів</li>
-<li>Подовжений шланг</li>
-<li>Зарядний кабель</li>
-</ul>]]></description>
-        <keyword>Автомобільний пилосос LT-113</keyword>
-        <keyword>Автомобильный пылесос LT-113</keyword>
-        <keyword>Автомобільний пилосос LT-113 потужність 120 Вт</keyword>
-        <keyword>Автомобильный пылесос LT-113 мощность 120 Вт</keyword>
-        <keyword>Автомобільний пилосос LT-113 потужність</keyword>
-        <keyword>Автомобильный пылесос LT-113 мощность</keyword>
-        <keyword>Автомобільний пилосос</keyword>
-        <keyword>Автомобильный пылесос</keyword>
-        <keyword>Автомобільний пилосос LT-113 web</keyword>
-        <keyword>Автомобильный пылесос LT-113 web</keyword>
-        <keywords>Автомобільний пилосос LT-113, Автомобильный пылесос LT-113, Автомобільний пилосос LT-113 потужність 120 Вт, Автомобильный пылесос LT-113 мощность 120 Вт, Автомобільний пилосос LT-113 потужність, Автомобильный пылесос LT-113 мощность, Автомобільний пилосос, Автомобильный пылесос, Автомобільний пилосос LT-113 web, Автомобильный пылесос LT-113 web</keywords>
-        <param name="Виробник">WEB</param>
-        <param name="Країна виробник">Китай</param>
-        <param name="Живлення">Акумулятор</param>
-        <param name="Об&apos;єм пилозбірника">0.35</param>
-        <param name="Стан">Новий</param>
-        <param name="Колір">Чорний</param>
-        <param name="Потужність">120 Вт</param>
       </offer>
       <offer id="711307" available="true">
         <name>Електрочайник SeaBreeze SB-013 1.8л 1500Вт</name>
@@ -43064,7 +42761,7 @@
         <picture>https://www.websklad.biz.ua/storage/73488/euypvakvrnkpvayakvfy.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/73492/4ecupvayrakpvyaav.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/73498/euppfavypvyafpyvpvyau.jpg</picture>
-        <quantity_in_stock>2</quantity_in_stock>
+        <quantity_in_stock>1</quantity_in_stock>
         <description><![CDATA[<p>Лампа нового покоління виготовлена ​​за найновішими технологіями та останніми розробками, модель призначена як для професійного, так і для домашнього використання. Перевага використання даної лампи полягає у високій швидкості полімеризації. Одна й та сама поверхня висушується вдвічі швидше, і один шар лаку можна висушити від 10 секунд (залежить від марки гель-лаку, колірного пігменту). Термін служби лампи становить понад 50 000 годин, що також значно вище, ніж показники ультрафіолетових ламп. LED технологія дозволяє заощаджувати на електриці до 10 разів! Лампа призначена для полімеризації всіх видів гелів для нарощування нігтів, а також для всіх видів гель-лаків. Прилад оснащений інфрачервоним датчиком, який дозволяє автоматично вмикати прилад без використання кнопок.</p>
 <p><strong>Переваги:</strong></p>
 <ul>
@@ -43561,7 +43258,7 @@
         <param name="Колір">Червоний</param>
         <param name="Вага">1.2 кг</param>
       </offer>
-      <offer id="4335" available="false">
+      <offer id="4335" available="true">
         <name>Алкотестер цифровий з мундштуками, Хороший алкотестер, Алкотестер алкоголю персональний, Цифровий драгер</name>
         <categoryId>150203</categoryId>
         <price>330</price>
@@ -43577,7 +43274,7 @@
         <picture>https://www.websklad.biz.ua/storage/1221/efsdareads.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/1222/3efsdagewsdaesaesd.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/1223/rfasdgersages.jpg</picture>
-        <quantity_in_stock>0</quantity_in_stock>
+        <quantity_in_stock>1</quantity_in_stock>
         <description><![CDATA[<p><span>Цифровий алкотестер з мундштуками являє собою компактну модель алкометра для персонального використання. Продувка в даному алкотестері проводиться за допомогою змінних мундштуків, що вигідно відрізняє цю модель від конкурентів. Мундштуки є багаторазовими. Вони виготовлені з пластмаси та легко піддаються миття, що дозволяє значно економити кошти на придбання мундштуків.</span></p>
 <p><strong><span>Особливості:</span></strong></p>
 <ul>
@@ -44293,7 +43990,7 @@
         <picture>https://www.websklad.biz.ua/storage/109196/prkvaaipivfpifipu.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/109197/kpvairvarpffpifu.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/109199/prkvapkupuifpi.jpg</picture>
-        <quantity_in_stock>4</quantity_in_stock>
+        <quantity_in_stock>1</quantity_in_stock>
         <description><![CDATA[<p>Мармит Magio об'ємом 3 літри – це практичне рішення для підтримки тепла страв на святковому столі або в повсякденному житті. Його прямокутна форма та ергономічний дизайн дозволяють зручно розмістити мармит на будь-якому столі, забезпечуючи естетичний зовнішній вигляд і комфортне використання. Виготовлений з нержавіючої сталі, цей мармит прослужить довго, зберігаючи презентабельний вигляд і функціональність навіть при частому використанні.</p>
 
 <h2>Що ви отримуєте</h2>

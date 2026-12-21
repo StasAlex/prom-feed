@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<yml_catalog date="2026-12-20 10:40">
+<yml_catalog date="2026-12-21 12:47">
   <shop>
     <name>Top Sale Ukraine</name>
     <company>Top Sale Ukraine</company>
@@ -1549,7 +1549,7 @@
         <param name="Тип фонаря">Ручной</param>
         <param name="Цветовая температура">6500K</param>
       </offer>
-      <offer id="166922" available="true">
+      <offer id="166922" available="false">
         <name>Тактичний ліхтар ручний Bailong 8626, ліхтарик тактичний акумуляторний ручний, супер яскравий ліхтарик</name>
         <categoryId>150410</categoryId>
         <price>310</price>
@@ -1565,7 +1565,7 @@
         <picture>https://www.websklad.biz.ua/storage/16211/cukfama3jcvifvif.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/16217/kjcvfiak3jcvfi.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/16227/3jcvak3jcfviv.jpg</picture>
-        <quantity_in_stock>1</quantity_in_stock>
+        <quantity_in_stock>0</quantity_in_stock>
         <description><![CDATA[<p>Ліхтарі &laquo;Police&raquo; зазвичай використовують правоохоронні органи, рятувальні служби та мисливці. Адже у всіх ліхтарів, висока дальність свічення променя, вони надійні, ударостійкі, мають захист від вологи та пилу та у всіх корпус виконаний з анондованого алюмінію, який використовується в авіабудуванні.</p>
 <p>Цей ліхтар був спеціально розроблений для роботи у важких погодних та непередбачуваних умовах. Такі ліхтарі відмінно підходять для використання разом зі зброєю; мають відмінний захист від бруду; від попадання води та пилу. Також у них є спеціальні зубці, для руйнування дрібних перешкод, типу скла. Ці ліхтарі можна використовувати як для домашнього використання, так і для походів, наприклад на рибалку. Оснащені новим видом світлодіодів, вони забезпечують більшу силу свічення, порівняно з галогенними лампами та старими діодами, які, як правило, вже ніхто не використовує і не виробляє.</p>
 <p><strong>Опис:</strong></p>
@@ -3426,7 +3426,7 @@
         <picture>https://www.websklad.biz.ua/storage/28401/rwasdfedsafds.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/28410/wedasfrsdafds.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/28448/cuvfifukviavi.jpg</picture>
-        <quantity_in_stock>2</quantity_in_stock>
+        <quantity_in_stock>1</quantity_in_stock>
         <description><![CDATA[<p><span>Електрична м'ясорубка Rainberg призначена для виготовлення фаршу з м'яса, риби, грибів, нарізки овочів та фруктів, профілювання пісочного та пельменного тіста. Тип м'ясорубки &mdash; шнековий.</span><br /><br /><span>Дана модель забезпечена функцією "реверс": для запобігання ущільненню продуктів усередині м'ясорубки передбачено режим зворотного обертання шнека.</span><br /><span>Корпус м'ясорубки виготовлений із міцного пластику, на нижній частині корпусу розташовані прогумовані ніжки для додаткової стійкості.</span><br /><span>Потужність двигуна 3800 Вт, 2 гострі ножі з нержавіючої сталі. Головка корпусу із алюмінію. Набір ґрат для приготування фаршу. Низький рівень шуму. Хрестоподібний ніж із нержавіючої сталі.</span><br /><span>М'ясорубка незамінний прилад у домашньому побуті.</span><br /><span>Прекрасний пристрій, який заощадить максимум часу під час приготування фаршу та ковбас. Потужність м'ясорубки складає 3800 Вт, тобто за 1 хвилину його експлуатації ви зможете приготувати до 2 кг фаршу. /span></p>
 <ul>
 <li><span>Потужність 3800 Вт;</span></li>
@@ -4594,74 +4594,6 @@
         <param name="Тип прибора">Машинка для стрижки бороды и усов</param>
         <param name="Триммер для окантовки">Нет</param>
       </offer>
-      <offer id="344211" available="false">
-        <name>Електробритва портативна VGR V-353 професійна бритва шейвер для гоління триммер Green</name>
-        <categoryId>3314</categoryId>
-        <price>410</price>
-        <currencyId>UAH</currencyId>
-        <vendorCode>ws13611-1</vendorCode>
-        <picture>https://www.websklad.biz.ua/storage/37176/r3wfderfsdgfesfd.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/37183/keavprpkvpfypkpkf.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/37190/rwasdfderdsfads.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/37196/rwasdfderasdffgesd.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/37200/wasdferasdfaas.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/37209/wdvedfvgersdafsd.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/37211/rwasdfedffds.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/37219/rsfddfresdfgresd.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/37226/nukvryrkavyyafpyfpu.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/37235/5unrvkyakyvfrkv.jpg</picture>
-        <quantity_in_stock>0</quantity_in_stock>
-        <description><![CDATA[<p>Портативна бритва VGR V-353 &ndash; універсальний дорожній шейвер, який стане незамінним помічником у боротьбі за ідеальну зовнішність у будь-якому місці. Основною перевагою даного пристрою є не тільки те, що воно може працювати без мережі, але також те, що при використанні даної бритви ви назавжди забудете про роздратування &ndash; ідеальне рішення для чутливої шкіри. Бритва ідеально повторює кожен вигин обличчя, роблячи гоління бездоганним.</p>
-<p>Особливістю шейвера є наявність сітки, що голить, що забезпечує чистий зріз волосся, немов бритвою-верстатом. Крім того, пристрій має триммер для окантовки, за допомогою якого можна досягти ідеальних ліній. Сітка виготовлена з титанової фольги і є гіпоалергенною. Сітка-картридж легко змінюється за необхідності. Ножі незалежні та рухаються асинхронно, що значно покращує ефективність гоління. При необхідності ножі можуть бути замінені.</p>
-<p>Шейвер працює від Li-Ion акумулятора, який забезпечує 120 хвилин автономною роботою. Акумулятор може бути заряджений та заряджений у будь-який момент. Для заряджання шейвера можна використовувати будь-який зарядний пристрій від телефону, в комплекті постачається кабель USB та зарядний блок.</p>
-<p>Корпус бритви виконаний із якісного прозорого пластику. На корпусі є кнопка включення-вимикання, роз'єм для зарядки, LED-індикатор зарядки у відсотках, оповіщення про своєчасне очищення ножів від щетини та кнопка для від'єднання голівки, що голить. Для того щоб зняти головку потрібно докласти деяких зусиль. Це зроблено спеціально для того, щоб під час роботи ви випадково не від'єднали голівку та не пошкодили сітки з ножами. Водозахист за стандартом IPX5, що дозволяє використовувати шейвер, не побоюючись попадання води.</p>
-<p><strong>Особливості електробритви VGR V-353:</strong></p>
-<ul>
-<li>Тип живлення: акумулятор / мережа (комбіноване)</li>
-<li>Потужна та функціональна</li>
-<li>Водонепроникна</li>
-<li>Подвійна система гоління</li>
-<li>Гіпоалергенні сітки з титану</li>
-<li>Асинхронні незалежні ножі</li>
-<li>Термін роботи: 2 години</li>
-<li>Час заряджання: 2 години</li>
-<li>Мотор із частотою 7500 об/хв</li>
-<li>Потужність: 5 V</li>
-<li>Li-Ion акумулятор</li>
-<li>Заряджання від будь-якої зарядки для телефону</li>
-<li>Помірний рівень шуму під час роботи</li>
-</ul>
-<p><strong>Комплектація:</strong></p>
-<ul>
-<li>шейвер</li>
-<li>кабель USB</li>
-<li>захисна кришка</li>
-<li>щітка для чищення</li>
-<li>дорожній чохол</li>
-</ul>]]></description>
-        <keyword>Електробритва портативна VGR</keyword>
-        <keyword>Электробритва портативная VGR</keyword>
-        <keyword>Електробритва портативна VGR V-353 професійна</keyword>
-        <keyword>Электробритва портативная VGR V-353</keyword>
-        <keyword>Електробритва портативна VGR V-353</keyword>
-        <keyword>Электробритва портативная</keyword>
-        <keyword>Електробритва портативна</keyword>
-        <keyword>Электробритва</keyword>
-        <keyword>Електробритва</keyword>
-        <keyword>Электробритва портативная VGR машинка для стрижки</keyword>
-        <keywords>Електробритва портативна VGR, Электробритва портативная VGR, Електробритва портативна VGR V-353 професійна, Электробритва портативная VGR V-353, Електробритва портативна VGR V-353, Электробритва портативная, Електробритва портативна, Электробритва, Електробритва, Электробритва портативная VGR машинка для стрижки</keywords>
-        <param name="Цвет корпуса">Зелёный</param>
-        <param name="Производитель">VGR</param>
-        <param name="Количество бритвенных головок">2</param>
-        <param name="Плавающие бритвенные головки">Да</param>
-        <param name="Тип питания">Аккумулятор</param>
-        <param name="Тип электробритвы">роторная</param>
-        <param name="Возможность влажного бритья">Да</param>
-        <param name="Страна производитель">Китай</param>
-        <param name="Состояние">Новое</param>
-        <param name="Тип прибора">Машинка для стрижки бороды и усов</param>
-        <param name="Триммер для окантовки">Нет</param>
-      </offer>
       <offer id="344221" available="true">
         <name>Електробритва портативна чоловіча VGR V-357 професійна бритва Шейвер Yellow</name>
         <categoryId>3314</categoryId>
@@ -4746,7 +4678,7 @@
         <picture>https://www.websklad.biz.ua/storage/34173/kpvpivfp.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/34185/pkpivfppuivvf.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/34193/vpivfpvifpvi.jpg</picture>
-        <quantity_in_stock>2</quantity_in_stock>
+        <quantity_in_stock>1</quantity_in_stock>
         <description><![CDATA[<p><strong>Електробритва VGR V-357</span></strong>- це ідеальний інструмент як для гоління, так і для стрижки волосся "під нуль". Незамінний предмет для будь-якого перукаря, майстра чи барбера. А також відмінний інструмент для гоління у домашніх умовах. Модель виконана в прозорому корпусі в закругленому дизайні, із приголомшливою ергономікою та чудовим функціоналом.</p>
 <p>Особливістю шейвера є наявність двох сіток, що забезпечують чисте зрізання волосся, як бритвою-верстатом. Блискучі сітки рухливі, що дозволяє не тільки регулювати момент натискання, але й забезпечує чітке повторення контурів обличчя або голови для максимального якісного результату. Завдяки сучасному мотору з частотою коливань 7500 об/хв, стрижка волосся буде надзвичайно чистою.</p>
 <p>Головка для гоління складається з двох сіток та двох ножів. Сітки виготовлені з титанової фольги та гіпоалергенні. Сітковий картридж легко змінюється за необхідності. Ножі незалежні та рухаються асинхронно, що значно покращує ефективність гоління. За необхідності ножі також можуть бути замінені.</p>
@@ -6916,7 +6848,7 @@
         <picture>https://www.websklad.biz.ua/storage/44950/t4sdfgesdfa.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/44955/tesdfaerafdads.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/44963/t4egdefdseaffsd.jpg</picture>
-        <quantity_in_stock>2</quantity_in_stock>
+        <quantity_in_stock>1</quantity_in_stock>
         <description><![CDATA[<p>T&amp;G TG-658 Bluetooth Speaker - це компактна колонка, яка ідеально підходить для будь-якого випадку. Влаштовуєте ви вечірку вдома, відпочиваєте біля басейну або вирушаєте в похід на природу, TG-658 забезпечить вам якісний звук і тривалий час автономної роботи.</p>
 <p>TG-658 оснащена чипом декодування звуку Bluetooth 5.3, який забезпечує стабільне і надійне з'єднання з вашим смартфоном, планшетом або ноутбуком. Колонка також оснащена вбудованим мікрофоном, тому ви можете використовувати її для дзвінків у режимі гучного зв'язку.</p>
 <p>TG-658 оснащена динаміком потужністю 8 Вт, який забезпечує насичений і повний звук. У колонку також вбудований підсилювач басів, тому ви зможете насолоджуватися улюбленою музикою з чистими басами.</p>
@@ -7603,7 +7535,7 @@
         <picture>https://www.websklad.biz.ua/storage/44076/t4wr3ewrftewasdfgewatewsa.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/44081/hrdfsgrgrdfvgrsd.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/44092/tesgesdgrfdsfds.jpg</picture>
-        <quantity_in_stock>3</quantity_in_stock>
+        <quantity_in_stock>2</quantity_in_stock>
         <description><![CDATA[<ul>
 <li>Потужний акумулятор&nbsp; 2600 мАг. Час заряджання до 4 годин. Час безперервної роботи на повному заряді акумулятора 300 хвилин;</li>
 <li>Регулювання ножів від 0,5-2,5 мм із кроком 0,5 мм - допоможе підібрати потрібну довжину волосся при стрижці;</li>
@@ -8357,7 +8289,7 @@
         <param name="Тип фонаря">Ручной</param>
         <param name="Цветовая температура">6500K</param>
       </offer>
-      <offer id="484064" available="true">
+      <offer id="484064" available="false">
         <name>Ліхтар налобний акумуляторний Bailong HX-816 2COB(white+red) вологозахист, Ліхтар на голову для бігу</name>
         <categoryId>150410</categoryId>
         <price>360</price>
@@ -8373,7 +8305,7 @@
         <picture>https://www.websklad.biz.ua/storage/50987/yetrgdsftesdagestaes.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/50996/y4rgfdsrsgfgtsdgsgrsa.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/51006/4tesgdfesdaerwsfsdafds.jpg</picture>
-        <quantity_in_stock>1</quantity_in_stock>
+        <quantity_in_stock>0</quantity_in_stock>
         <description><![CDATA[<p>Налобний ліхтар дуже зручний у використанні, тому що залишає руки вільними і дозволяє легко вмикати та вимикати світло за допомогою жестів рукою, не вимагаючи натискання кнопок. Це особливо зручно, коли руки зайняті чи брудні.</p>
 <p>Такі ліхтарі потрібні рятувальникам, альпіністам, туристам або просто в побутових умовах. Вони також потрібні, якщо ви зібралися на рибалку, у похід або хочете обстежити, наприклад, печеру.</p>
 <p>Основа ліхтаря виготовлена ​​з міцного<span>&nbsp;</span><strong>пластику</strong>, стійкого до механічних пошкоджень і ударів, покритого вологозахисним пилом-відштовхувальною оболонкою.</p>
@@ -9269,7 +9201,7 @@
         <picture>https://www.websklad.biz.ua/storage/67862/hredgsages.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/67871/hredsfgdsgedsae.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/67880/hergdsrdsadfs.jpg</picture>
-        <quantity_in_stock>5</quantity_in_stock>
+        <quantity_in_stock>4</quantity_in_stock>
         <description><![CDATA[<p>Тример VGR V-296 потужний та надійний інструмент для стильних зачісок. Тример VGR V-296 &ndash; це ідеальний вибір для тих, хто цінує якість та ефективність стрижки волосся. Серед основних переваг виділяються 4 змінні насадки, які дозволяють створювати різноманітні зачіски. Крім того, машинка оснащена LED-дисплеєм, що відображає інформацію про заряд акумулятора, та забезпечує тривалий час роботи до 3 годин без підзарядки. Це робить цей інструмент ідеальним для професіоналів та любителів.</p>
 <p>Для ефективного використання пристрою рекомендується виконати такі дії: спочатку зарядити акумулятор, вибрати відповідну насадку та плавно вести машинкою по волоссю. Ці прості кроки допоможуть досягти бажаного результату. Для підтримки інструменту в кращому стані рекомендується використовувати мастило для лез, щітку для чищення. Це дозволить збільшити термін служби вашої машинки та забезпечити її надійну роботу.</p>
 <p>Тример VGR V-296, ви отримуєте надійного партнера для створення стильних зачісок найзручнішим та професійним способом!</p>
@@ -12991,7 +12923,7 @@
         <picture>https://www.websklad.biz.ua/storage/72163/rvyrvyryav.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/72171/rvyravyrvrkvy.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/72189/rkvarvayrtvavay.jpg</picture>
-        <quantity_in_stock>5</quantity_in_stock>
+        <quantity_in_stock>4</quantity_in_stock>
         <description><![CDATA[<p><strong>Занурювальний блендер RAF</strong><span>&nbsp;</span>&ndash; це <span>&nbsp;</span><strong>універсальний кухонний прилад, який стане незамінним помічником на вашій кухні</strong>. Завдяки <span>&nbsp;</span><strong>потужному двигуну 900 Вт</strong><span>&nbsp;</span>і<span>&nbsp;</span><strong>зручному механічному управлінню</strong>, цей блендер дозволяє швидко і ефективно змішувати, подрібнювати, взб</p>
 <p>Головна перевага<span>&nbsp;</span><strong>занурювального блендера</strong><span>&nbsp;</span>&ndash; це <span>&nbsp;</span><strong>мобільність</strong>. Він не прив'язаний до стаціонарної бази, тому ви можете використовувати його безпосередньо в каструлі, чаші, глибокій тарілці або іншій ємності. Це зручно, коли потрібно приготувати крем-суп, фруктове пюре або соус без зайвого бруду на кухні.</p>
 <p><strong>Основні переваги:</strong></p>
@@ -14241,7 +14173,7 @@
         <picture>https://www.websklad.biz.ua/storage/77558/ervavaipivpvi.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/77559/rkeavaviaviva.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/77560/jtfgrgdsgsdas.jpg</picture>
-        <quantity_in_stock>2</quantity_in_stock>
+        <quantity_in_stock>1</quantity_in_stock>
         <description><![CDATA[<p><span>Комплексний набір для догляду VGR PROFCOMPLEX&nbsp;зі знімними насадками.</span></p>
 <p><span></span><span>Багатофункціональний прилад для комплексного догляду за волоссям та тілом. У тримері для гоління використовуються якісні ножі з нержавіючої сталі, які чудово впораються з своєю задачею та підійдуть для будь якого типу волосся. Універсальний тример дуже простий у користуванні, зміннні насадки легко змінюються на насадку шейвер або інші які постачаються у комплекті.</span><span></span></p>
 <p><span>Тример обладнаний інтелектуальним світлодіодним дисплеєм, який зображає відсоток заряду батареї та стан заряджання. У поєднанні зі швидким заряджанням через USB він забезпечує&nbsp;до 150 хвилин використання. Автономність завдяки зручному заряджанні через ноутбук, блок живлення або будь-який USB-порт 5V/1A, гарантує, що ви завжди будете готові до першокласного догляду, д</span><span>ля зарядки в комплекті постачається USB-кабель.</span></p>
@@ -14816,7 +14748,7 @@
         <picture>https://www.websklad.biz.ua/storage/80796/ukpfpuivfafiai.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/80798/kuivpauivfapufau.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/80800/pkivpavifaifau.jpg</picture>
-        <quantity_in_stock>2</quantity_in_stock>
+        <quantity_in_stock>1</quantity_in_stock>
         <description><![CDATA[<p>Набір машинок VGR V-644 &ndash; це шикарне рішення для будь-якого стиліста, чи це перукар-початківець або професійний барбер. Такий набір стане чудовим подарунком для будь-якого перукаря. Технологічні та функціональні моделі машинки та тримера дозволять вам працювати з легкістю та насолоду, адже це сучасний професійний інструмент, в якому передбачено все, що потрібно для якісної та комфортної роботи.</p>
 <h2>Машинка для стрижки</h2>
 <p>Модель оснащена незнімним ножовим блоком шириною 46 мм. Ножовий блок встановлений спеціальний механізм плавного зміни довжини стрижки волосся від 0.8 до 2 мм. Таким чином, Ви можете максимально точно підбирати необхідну довжину зрізу волосся, створюючи максимально плавні переходи без сходинок. Ножі виготовлені з високоякісної нержавіючої сталі, мають хороший ресурс і стійкість до вироблення.</p>
@@ -15661,7 +15593,7 @@
         <param name="Зона использования">Для окантовки; Для бороды и усов; Для головы; Для интимных зон; Для тела</param>
         <param name="Тип аккумулятора">Li-Ion</param>
       </offer>
-      <offer id="635153" available="true">
+      <offer id="635153" available="false">
         <name>Професійна машинка для стрижки волосся триммер VGR V-291 з насадками, електробритва Blue</name>
         <categoryId>28290204</categoryId>
         <price>630</price>
@@ -15677,7 +15609,7 @@
         <picture>https://www.websklad.biz.ua/storage/78841/dfgdgdsas.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/78845/dfgdsadsfsdfds.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/78850/hrbdgdsdsasdfsd.jpg</picture>
-        <quantity_in_stock>1</quantity_in_stock>
+        <quantity_in_stock>0</quantity_in_stock>
         <description><![CDATA[<p>Професійна машинка для стрижки VGR V-291 підходить для стрижки волосся різної довжини, вона призначена для домашніх умов, а також для професійного використання в перукарнях, салонах краси, барбершопах.<br />VGR V-291 відмінно справляється зі стрижками будь-якої складності, дозволяє змоделювати форму бороди та вусів. Широкий список насадок закриє потреби навіть найвибагливішого користувача і дозволить заощадити кошти, позбавляючи необхідності походу в барбершоп.</p>
 <p>Машинки з комбінованим живленням працюють від акумулятора або розетки. Робота без дроту зручна при стрижці довгого волосся та позбавляє майстра приймати незручні положення. Також машинка може використовуватися як ведуча від USB, одночасно заряджаючи батарею, що дуже зручно для роботи майстра-перукаря, коли потрібно прийняти багато людей.</p>
 <p><strong>Особливості:</strong></p>
@@ -16457,71 +16389,6 @@
         <param name="Производитель">VGR</param>
         <param name="Тип питания">Аккумулятор</param>
         <param name="Цвет корпуса">Желтый</param>
-        <param name="Количество насадок">6</param>
-        <param name="Минимальная длина стрижки">1</param>
-        <param name="Максимальная длина стрижки">12</param>
-        <param name="Состояние">Новое</param>
-        <param name="Тип прибора">Набор для стрижки</param>
-        <param name="Страна производитель">Китай</param>
-        <param name="Материал лезвий">Нержавеющая сталь</param>
-        <param name="Дополнительные функции">Защита от перегрева</param>
-        <param name="Зона использования">Для окантовки; Для бороды и усов; Для головы; Для интимных зон; Для тела</param>
-        <param name="Тип аккумулятора">Li-Ion</param>
-      </offer>
-      <offer id="681578" available="false">
-        <name>Тример VGR V-935 GREEN</name>
-        <categoryId>28290204</categoryId>
-        <price>1510</price>
-        <currencyId>UAH</currencyId>
-        <vendorCode>ws91541-1</vendorCode>
-        <picture>https://www.websklad.biz.ua/storage/82293/sdgdsfxzgsghs.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/82297/eavirvaikpiv.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/82302/pkivfppvfpuifpi.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/82308/kvipvifpipvfp.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/82313/kvpviivaviavi.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/82319/kvipvifpipvifpiv.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/82324/rkavipvipavi.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/82331/rkvaifpivfpvipaivfaiv.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/82337/pkivfpvifpivvpifv.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/82342/raipviifuf.jpg</picture>
-        <quantity_in_stock>0</quantity_in_stock>
-        <description><![CDATA[<p>Бездротовий триммер для стрижки VGR V-935 GOLD є стильною професійною моделлю з відмінним дизайном, відмінною ергономікою і великою функціональністю. Сучасна модель, яка включає практичність і технологічність, безсумнівно, сподобається будь-якому стилісту. Модель дуже проста у використанні, тому відмінно підійде як для професійного, так і домашнього використання. Якщо подивитися на всі тримери VGR, то ця модель дуже помітна та яскраво виділяється з модельного ряду.</p>
-<p>Модель VGR V-935 оснащена незнімним ножовим блоком Т-подібної форми шириною 40 мм. Верхнє рухоме лезо виготовлене з кераміки, а лезо нижнього ножа виготовлено з нержавіючої порошкової сталі з покриттям DLC. Нагадаємо, це спеціальне вуглецеве покриття, яке відрізняється алмазоподібними властивостями. Завдяки технології DLC ножі значно довше залишаються гострими, точними і мають м'який зріз будь-якого, навіть найжорсткішого волосся.</p>
-<p>Тример працює від вбудованого Li-Ion акумулятора ємністю 2000mAh, що забезпечує машинку автономною роботою протягом 180 хвилин. Повна зарядка триватиме 3 години. Літієвий акумулятор без ефекту пам'яті, тому його можна заряджати ніколи незалежно від рівня заряду. Таким чином модель ідеально підходить на потік, а у вас завжди під рукою буде заряджений інструмент. Тример не працює від шнура під час заряджання.</p>
-<p>Модель VGR V-935 оснащена потужним роторним двигуном із високою частотою роботи. Модель має систему контролю частоти роботи двигуна, щоб забезпечити постійну потужність на швидкості 7000 оборотів. Висока швидкість двигуна забезпечує чистий зріз за будь-якої інтенсивності роботи. На корпусі знаходиться спеціальний індикатор LED, на якому відображається розрахунковий час роботи від акумулятора.</p>
-<p>Дизайн тримера сучасний, оригінальний, з гарною ергономікою. Корпус моделі виготовлений із металу, але при цьому машинка має невелику вагу. Інтерфейс для заряджання USB-C є універсальним, завдяки чому Ви зможете її заряджати будь-яким адаптером живлення.&nbsp;</p>
-<h2><strong>Характеристики:</strong></h2>
-<ul>
-<li>Тип:&nbsp;триммер чоловічий /&nbsp;машинка для стрижки vgr</li>
-<li>Потужність: 7&nbsp;Вт</li>
-<li>Насадки: 5&nbsp;шт&nbsp;</li>
-<li>Регулювання ножів: ні</li>
-<li>Тип живлення: акумулятор 2000 мАч</li>
-<li>Тип акумулятора тримера:&nbsp;li-ion;</li>
-<li>Час до повного заряду акумулятора: 3&nbsp;години</li>
-<li>Час роботи від акумулятора: 180хвилин</li>
-<li>Регулювання довжини тримера: змінні насадки</li>
-</ul>
-<h2><strong>Комплектація:</strong></h2>
-<ul>
-<li>Машинка для стрижки VGR V-935 GOLD</li>
-<li>Комплект аксесуарів</li>
-<li>Упаковка</li>
-</ul>]]></description>
-        <keyword>Тример VGR V-935</keyword>
-        <keyword>Триммер VGR V-935</keyword>
-        <keyword>Тример VGR V-935 GREEN</keyword>
-        <keyword>Триммер VGR V-935 GREEN</keyword>
-        <keyword>Тример VGR</keyword>
-        <keyword>Триммер VGR</keyword>
-        <keyword>Тример</keyword>
-        <keyword>Триммер</keyword>
-        <keyword>Тример VGR V-935 набор для стрижки</keyword>
-        <keyword>Триммер VGR V-935 набор для стрижки</keyword>
-        <keywords>Тример VGR V-935, Триммер VGR V-935, Тример VGR V-935 GREEN, Триммер VGR V-935 GREEN, Тример VGR, Триммер VGR, Тример, Триммер, Тример VGR V-935 набор для стрижки, Триммер VGR V-935 набор для стрижки</keywords>
-        <param name="Производитель">VGR</param>
-        <param name="Тип питания">Аккумулятор</param>
-        <param name="Цвет корпуса">Зелёный</param>
         <param name="Количество насадок">6</param>
         <param name="Минимальная длина стрижки">1</param>
         <param name="Максимальная длина стрижки">12</param>
@@ -17805,7 +17672,7 @@
         <picture>https://www.websklad.biz.ua/storage/82975/jfgdgdsagsas.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/82981/htdfsgrdsgdsags.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/82986/htdfshdsgsdrh.jpg</picture>
-        <quantity_in_stock>2</quantity_in_stock>
+        <quantity_in_stock>1</quantity_in_stock>
         <description><![CDATA[<p>Бездротова машинка триммер<span>&nbsp;</span><strong>VGR V-009</strong><span>&nbsp;</span>поєднує в собі машинку для стрижки волосся і бороди зі змінними 4 насадками (1 мм, 2 мм, 3 мм, 4 мм. Використовуючи сам триммер без насадки, ви зможете створити рівні контури стрижки, підголити баки або вибрати шию.</p>
 <p>Крім того, його можна використовувати для видалення надмірної рослинності на тілі. Ергономічний, легкий і компактний дизайн дозволяє легко володіти інструментом навіть новачкові.</p>
 <p>Машинка для стрижки волосся<span>&nbsp;</span><strong>VGR-009<span>&nbsp;</span></strong> відрізняється міцним корпусом, стійким до дії вібрації, низьким рівнем шуму, стильним дизайном , плавним ходом гострих лез, зручністю та тривалим терміном експлуатації. Леза виконані з високоякісної нержавіючої сталі, що забезпечує максимально довгу гостроту та комфортність використання. У комплекті йде зарядний шнур USB, а також щіточка для очищення та олія для лез.</p>
@@ -21571,7 +21438,7 @@
         <param name="Индикатор нагрева">Да</param>
         <param name="Состояние">Новое</param>
       </offer>
-      <offer id="214790" available="true">
+      <offer id="214790" available="false">
         <name>Фрезер для манікюру та педикюру Drill Pro Nail Drill, 30000 об/хв, фрезер для нігтів White</name>
         <categoryId>161804</categoryId>
         <price>920</price>
@@ -21587,7 +21454,7 @@
         <picture>https://www.websklad.biz.ua/storage/17992/wadsewasd.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/17996/esddwasd.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/18003/qasdd3wasd.jpg</picture>
-        <quantity_in_stock>1</quantity_in_stock>
+        <quantity_in_stock>0</quantity_in_stock>
         <description><![CDATA[<p>Фрезер для манікюру і педикюру Nail Polisher Drill Pro Nail Drill модель ZS-601 призначений для професійної обробки нігтів. Пристрій оснащено потужним мотором з максимальною швидкістю обертання 30000 об/хв, плавним регулюванням швидкості та функцією реверсу. Керувати фрезером можна як вручну, так і за допомогою ножної педалі, що підвищує зручність роботи.</p>
 
 <h2>Практичні переваги</h2>
@@ -23278,7 +23145,7 @@
         <picture>https://www.websklad.biz.ua/storage/30295/eASDRDADS.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/30308/easdferfdads.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/30315/rwasdfedad.jpg</picture>
-        <quantity_in_stock>3</quantity_in_stock>
+        <quantity_in_stock>2</quantity_in_stock>
         <description><![CDATA[<p><span>Фен MAGIO MG-169 &mdash; це ідеальний фен, що зробить Ваше волосся ще більш шовквістим, доглянутим і красивим. Ця модель має високу потужність &mdash; 2600 Вт, тому укладання з його допомогою має бути швидким і легким.</span></p>
 <p><span>Корпус фена зроблений з якісного термостійкого пластику, а завдяки покриттю Soft Touch рука не ковзає, що робить використання ще комфортнішим. При цьому є можливість регулювання трьох температурних режимів та двох швидкостей повітряного потоку, що дозволяє підбирати необхідні режими роботи під кожне укладання та тип волосся. Фен MAGIO MG-169 таким чином дбає про них і не дає пересушити.</span></p>
 <p><span>Подача холодного повітря дозволить закріпити зачіску та зробити її більш стійкою.</span></p>
@@ -23417,7 +23284,7 @@
         <param name="Подача пара из носика">Так</param>
         <param name="Швидкість подачі пари">3 г/хв</param>
       </offer>
-      <offer id="321674" available="true">
+      <offer id="321674" available="false">
         <name>Силіконовий нічник Пінгвін із сенсорним керуванням 7 кольорів</name>
         <categoryId>6370701</categoryId>
         <price>480</price>
@@ -23433,7 +23300,7 @@
         <picture>https://www.websklad.biz.ua/storage/33440/keuyapkuvfvy.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/33443/peuafaufy.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/33446/ckfayvpfayv.jpg</picture>
-        <quantity_in_stock>1</quantity_in_stock>
+        <quantity_in_stock>0</quantity_in_stock>
         <description><![CDATA[<p>Силіконовий світильник Пінгвін &ndash; оригінальний нічник, який прикрасить не лише дитячу спальню, а й чудово впишеться в інтер'єр будь-якої кімнати. Лампа, хоч і виконана у вигляді фігурки Пінгвін, але вона така мила і чарівна, що не залишить байдужою жодну дитину, а своїм м'яким, приглушеним світлом огорне дитячу кімнату чарами, подарує малюкові море радості та солодкий сон.</p>
 <p>Лампа нічника розроблена спеціально для тактильного спілкування зі світильником. Його можна взяти в руки, пом'яти, принести в ліжко і просто поставити поряд. Це не просто силіконовий нічник, це і відмінна іграшка для дитини, з якою вона може не розлучатися не лише вдень, а й уночі. Через кілька днів це милий Пінгвін гарантовано стане головним героєм усіх ігор маленького непосиди, а батькам лише залишиться вимкнути нічник після того, як вимотана дитина спокійно засне.</p>
 <p>Пінгвін &ndash; це світлодіодний нічник, що має 7 режимів зміни кольору та один фіксований режим. Натиснувши кнопку увімкнення з нижньої сторони, сенсорний нічник почне світитися теплим білим світлом. У разі легкого дотику він почне змінювати колір по колу і працюватиме в такому режимі до наступного дотику. Другий дотик фіксує колір &ndash; Пінгвін буде світитися в одному світлі до наступного &ndash; третього дотику. Останній &ndash; вимикає лампу. А далі все спочатку.</p>
@@ -23481,7 +23348,7 @@
         <param name="Тип лампы">Светодиодная</param>
         <param name="Производитель">Без бренда</param>
       </offer>
-      <offer id="332489" available="true">
+      <offer id="332489" available="false">
         <name>Пилосос Rainberg RB-658TB колбовий з регулятором потужності та турбощіткою 5L - 5200 Вт, пилосос домашній</name>
         <categoryId>608</categoryId>
         <price>3740</price>
@@ -23497,7 +23364,7 @@
         <picture>https://www.websklad.biz.ua/storage/31830/e4ucaviapkuifvaiv.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/31835/kcuifvauivfiv.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/31844/kjcuvifaukvifai.jpg</picture>
-        <quantity_in_stock>1</quantity_in_stock>
+        <quantity_in_stock>0</quantity_in_stock>
         <description><![CDATA[<p>Пристрій для швидкого та ефективного прибирання домашніх та інших приміщень.</p>
 <p>Потужний електромотор забезпечує сильне всмоктування всіх частинок пилу та гризі всередину пилозбірника.</p>
 <p><br /><strong>Основні особливості контейнерного пилососу Rainberg RB-658:</strong></p>
@@ -24513,7 +24380,7 @@
         <param name="Материал">Пластик</param>
         <param name="Состояние">Новое</param>
       </offer>
-      <offer id="441096" available="true">
+      <offer id="441096" available="false">
         <name>Нічник INSPIRE N70 APP 6W 2000 mAh, зарядний пристрій з підсвічуванням та вбудованим динаміком</name>
         <categoryId>6370701</categoryId>
         <price>980</price>
@@ -24529,7 +24396,7 @@
         <picture>https://www.websklad.biz.ua/storage/42001/4edsfgdsgadsafdssd.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/42008/tefsdasdgafdsafds.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/42016/wefsadtewfdsfdsads.jpg</picture>
-        <quantity_in_stock>1</quantity_in_stock>
+        <quantity_in_stock>0</quantity_in_stock>
         <description><![CDATA[<p>Інноваційний нічник Ракушка INSPIRE N70 об'єднує сучасні світлові технології з функціональністю мультимедійного пристрою, створюючи унікальний продукт для вашого комфорту. Завдяки підтримці керування через мобільний додаток, цей нічник пропонує безмежні варіанти індивідуалізації освітлення та додаткові можливості, які роблять його незамінним у вашому домі або офісі.</p>
 
 <h2>Раціональні причини обрати нічник Ракушка INSPIRE N70</h2>
@@ -24729,7 +24596,7 @@
         <param name="Особенности">FM-приемник, Зарядка плеера/смартфона</param>
         <param name="Материал корпуса">Пластик</param>
       </offer>
-      <offer id="480225" available="true">
+      <offer id="480225" available="false">
         <name>Електробритва VGR V-325, тример бездротовий, машинка чоловіча для гоління, тример для вусів</name>
         <categoryId>3314</categoryId>
         <price>560</price>
@@ -24745,7 +24612,7 @@
         <picture>https://www.websklad.biz.ua/storage/47505/3ckuiavauivavvif.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/47512/n4eukpviaviavifiv.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/47518/nkupkpavaiavi.jpg</picture>
-        <quantity_in_stock>1</quantity_in_stock>
+        <quantity_in_stock>0</quantity_in_stock>
         <description><![CDATA[<p>Водонепроникна електробритва VGR V-325 стане незамінним помічником для сучасного чоловіка в боротьбі за ідеальну зовнішність у будь-якому місці. Основним перевагою електричної бритви є те, що при використанні даної бритви ви назавжди забудете про роздратування &ndash; це ідеальне рішення для чутливої ​​шкіри. Бритва ідеально повторює кожен вигин обличчя, роблячи гоління бездоганним. Ви зможете використати її на обличчі, шиї і навіть на підборідді, забувши назавжди про те, що гоління – ndash; це не зручно. Бездротову електробритву легко брати з собою у поїздку, адже вона компактна і чудово поміститься у будь-яку сумку. Бритва працює як від мережі, так і від акумулятора.</p>
 <p>Клас водостійкості IPX5 дозволяє легко очищати бритву під струменем води.</p>
 <p><strong>Характеристики:&nbsp;</strong>VGR V-325</p>
@@ -25071,79 +24938,6 @@
         <param name="Зона использования">Для окантовки; Для бороды и усов; Для головы; Для интимных зон; Для тела</param>
         <param name="Тип аккумулятора">Li-Ion</param>
       </offer>
-      <offer id="480926" available="false">
-        <name>Машинка для стрижки волосся VGR V-120 тример електробритва для бороди з великими насадками від мережі</name>
-        <categoryId>28290204</categoryId>
-        <price>540</price>
-        <currencyId>UAH</currencyId>
-        <vendorCode>ws55436</vendorCode>
-        <picture>https://www.websklad.biz.ua/storage/48410/n5e4uyvpecuyvpy.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/48414/regdsfefsdgag.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/48417/e4kuavykavyucayvfayv.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/48419/e4upeuypeuyvaauyfv.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/48423/ne4upvaye4uyvpeyvf.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/48425/rne4uvyakcuaypcuayvyv.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/48429/yrdhfgfddsfgdsf.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/48436/yrgdfsgragreassad.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/48440/ytgfdzfdsafdsagds.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/48444/4erdfsdsfgrhfgd.jpg</picture>
-        <quantity_in_stock>0</quantity_in_stock>
-        <description><![CDATA[<p>Машинка триммер VGR V 120 поєднує машинку для стрижки волосся і бороди зі змінними насадками (від 3 до 20 мм). Використовуючи сам триммер без насадки, ви зможете створити рівні контури стрижки, підголити баки або вибрати шию.</p>
-<p>Крім того, його можна використовувати для видалення небажаного волосся на тілі. Ергономічний, легкий і компактний дизайн дозволяє легко володіти інструментом навіть новачкові.</p>
-<p>Головною перевагою даної моделі є наявність насадок - 3, 6, 9, 12, 16, 20 мм, а також насадки з правим та лівим ухилом для зручного моделювання бороди.</p>
-<p>У комплекті є гребінець, щіточка для очищення та олія для лез.</p>
-<p><strong>ОСОБЛИВОСТІ:</strong></p>
-<ul>
-<li>Зі змінними насадками можна надати ідеальну форму бороді та вусам;</li>
-<li>Обладнана лезами з нержавіючої сталі, що гарантують акуратний рівний зріз, вона акуратно зрізає волоски, не залишаючи якихось слідів на чутливій шкірі;</li>
-<li>Вона функціональна і проста в управлінні;</li>
-<li>Машинка працює від мережі;</li>
-<li>Петелька для підвішування плойки;</li>
-<li>Має стильний дизайн;</li>
-<li>Зручно лягає в руці і має легку вагу;</li>
-<li>Ідеальний помічник у відрядженнях.</li>
-</ul>
-<p><strong>ХАРАКТЕРИСТИКИ:</strong></p>
-<ul>
-<li>Модель: VGR V 120;</li>
-<li>Тип: Машинка для стрижки;</li>
-<li>Тип живлення: від мережі 220 Вт;</li>
-<li>Габарити (ДхШхГ): 18,5 x 6,8 x 5,2 см;</li>
-<li>Ріжучі леза з кераміки високою точністю;</li>
-<li>Тип чищення: сухий;</li>
-<li>Регулювання довжини: змінні насадки;</li>
-<li>Кількість змінних насадок: 8 (3, 6, 9, 12, 16, 20 мм, з правим ухилом, з лівим ухилом)</li>
-<li>Встановлення довжини стрижки: від 3 до 20 мм;</li>
-<li>Петелька для підвішування плойки;</li>
-<li>Вага: 0,43 кг;</li>
-<li>Довжина шнура: 2 м.:</li>
-<li>Колір: чорний.</li>
-</ul>]]></description>
-        <keyword>Машинка для стрижки</keyword>
-        <keyword>Машинка для стрижки волосся VGR V-120 тример</keyword>
-        <keyword>Машинка для стрижки волос VGR V-120 триммер</keyword>
-        <keyword>Машинка для стрижки волосся</keyword>
-        <keyword>Машинка для стрижки волос</keyword>
-        <keyword>Машинка для стрижки волосся VGR</keyword>
-        <keyword>Машинка для стрижки волос VGR</keyword>
-        <keyword>Машинка</keyword>
-        <keyword>Машинка для стрижки VGR</keyword>
-        <keyword>Машинка для стрижки набор для стрижки</keyword>
-        <keywords>Машинка для стрижки, Машинка для стрижки волосся VGR V-120 тример, Машинка для стрижки волос VGR V-120 триммер, Машинка для стрижки волосся, Машинка для стрижки волос, Машинка для стрижки волосся VGR, Машинка для стрижки волос VGR, Машинка, Машинка для стрижки VGR, Машинка для стрижки набор для стрижки</keywords>
-        <param name="Производитель">VGR</param>
-        <param name="Тип питания">Сеть 220 В</param>
-        <param name="Цвет корпуса">Серый</param>
-        <param name="Количество насадок">8</param>
-        <param name="Минимальная длина стрижки">3</param>
-        <param name="Максимальная длина стрижки">20</param>
-        <param name="Состояние">Новое</param>
-        <param name="Тип прибора">Набор для стрижки</param>
-        <param name="Страна производитель">Китай</param>
-        <param name="Материал лезвий">Нержавеющая сталь</param>
-        <param name="Дополнительные функции">Защита от перегрева</param>
-        <param name="Зона использования">Для окантовки; Для бороды и усов; Для головы; Для интимных зон; Для тела</param>
-        <param name="Тип аккумулятора">Li-Ion</param>
-      </offer>
       <offer id="481525" available="true">
         <name>Машинка для стрижки волосся VGR V-985, Машинка для стрижки, Підстригальна машинка</name>
         <categoryId>28290204</categoryId>
@@ -25216,76 +25010,6 @@
         <param name="Дополнительные функции">Защита от перегрева</param>
         <param name="Зона использования">Для окантовки; Для бороды и усов; Для головы; Для интимных зон; Для тела</param>
         <param name="Тип аккумулятора">Li-Ion</param>
-      </offer>
-      <offer id="482030" available="false">
-        <name>Професійний фен для волосся VGR V-452 потужністю 2000-2400 Вт та холодним обдуванням, Хороший фен для волосся</name>
-        <categoryId>617</categoryId>
-        <price>920</price>
-        <currencyId>UAH</currencyId>
-        <vendorCode>ws24698</vendorCode>
-        <picture>https://www.websklad.biz.ua/storage/49211/e4cuypuyvfaufku3c.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/49218/t4wegsgrdsfgrgr.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/49225/ecuyapuvype4upkcuep4cu.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/49230/4eupuypeucayapuaucj3uk2.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/49236/e4cuypkuypkueyfuc.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/49242/re3cucu3ckpue3cakuc.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/49247/e3kcufyuayv3kuaaukcy.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/49250/4ecpppkucayvuaavyf.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/49254/e34uaucavpucavvy.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/49300/t4wesgfdsgrgreh5.jpg</picture>
-        <quantity_in_stock>0</quantity_in_stock>
-        <description><![CDATA[<p>Фен<strong><span>&nbsp;</span>VGR V-452 -</strong><span>&nbsp;</span>це ідеальний фен, який зробить Ваше волосся ще більш шовковистим, доглянутим. Дана модель має високу потужність, тому укладання з його допомогою має бути швидким і легким. Корпус фена виготовлений з якісного термостійкого пластику. При цьому є можливість регулювання трьох температурних режимів та двох швидкостей повітряного потоку, що дозволяє підбирати необхідні режими роботи під кожне укладання та тип волосся. Фен у такий спосіб дбає про них і не дає пересушити.</p>
-<p><strong>Характеристики:</strong></p>
-<ul>
-<li>Бренд:<span>&nbsp;</span><strong>VGR</strong>;</li>
-<li>Модель: <span>&nbsp;</span><strong>V-452</strong>;</li>
-<li>Колір: синій та фіолетовий градієнт;</li>
-<li>Потужність:<span>&nbsp;</span><strong>2000-2400 Вт</strong>;</li>
-<li>Вхід: AC 220-240V 50/60Hz;</li>
-<li>Кількість швидкостей:<span>&nbsp;</span><strong>2</strong>;</li>
-<li>Кількість температурних режимів:<span>&nbsp;</span><strong>3</strong>;</li>
-<li>Обертів/хвилину:<span>&nbsp;</span><strong>20 000</strong>;</li>
-<li>Джерело живлення: електрична штепсельна вилка європейського стандарту;</li>
-<li>Довжина кабелю: 2,5 м;</li>
-<li>Холодне повітря: Так;</li>
-<li>Пітелька для підвішування: Так;</li>
-<li>Двигун: AC;</li>
-<li>Захист від перегріву: Так;</li>
-<li>Матеріал виробу: пластик (ABS/PC);</li>
-<li>Розмір блоку: 28 х 20,5 х 9 см;</li>
-<li>Вага виробу: 766 р.</li>
-</ul>
-<p><strong>Комплектація:</strong></p>
-<ul>
-<li>Фен<span>&nbsp;</span><strong>VGR V-452</strong>;</li>
-<li>Насадка-концентратор (2 штуки);</li>
-<li>Інструкція (англійською мовою);</li>
-<li>Фірмова коробка.</li>
-</ul>]]></description>
-        <keyword>Професійний фен</keyword>
-        <keyword>Профессиональный фен</keyword>
-        <keyword>Професійний фен для волосся VGR V-452 потужністю</keyword>
-        <keyword>Профессиональный фен для волос VGR V-452</keyword>
-        <keyword>Хороший фен для волосся</keyword>
-        <keyword>Хороший фен для волос</keyword>
-        <keyword>Професійний фен для волосся</keyword>
-        <keyword>Профессиональный фен для волос</keyword>
-        <keyword>Професійний фен для волосся VGR</keyword>
-        <keyword>Профессиональный фен для волос VGR</keyword>
-        <keywords>Професійний фен, Профессиональный фен, Професійний фен для волосся VGR V-452 потужністю, Профессиональный фен для волос VGR V-452, Хороший фен для волосся, Хороший фен для волос, Професійний фен для волосся, Профессиональный фен для волос, Професійний фен для волосся VGR, Профессиональный фен для волос VGR</keywords>
-        <param name="Производитель">VGR</param>
-        <param name="Цвет корпуса">Голубой</param>
-        <param name="Мощность фена">2400</param>
-        <param name="Количество режимов работы">3</param>
-        <param name="Количество скоростей">2</param>
-        <param name="Количество температурных режимов">3</param>
-        <param name="Функция ионизации">Да</param>
-        <param name="Холодный обдув">Да</param>
-        <param name="Режим Турбо">Да</param>
-        <param name="Тип">Фен</param>
-        <param name="Турмалиновое покрытие">Нет</param>
-        <param name="Состояние">Новое</param>
-        <param name="Тип питания">Сеть 220 В</param>
       </offer>
       <offer id="482095" available="false">
         <name>Епілятор жіночий з триммером VGR V-703 5в1 для видалення волосся на тілі акумуляторна пемза масажна насадка</name>
@@ -25557,7 +25281,7 @@
         <param name="Состояние">Новое</param>
         <param name="Крепление">Ремешок</param>
       </offer>
-      <offer id="484075" available="true">
+      <offer id="484075" available="false">
         <name>Налобний світлодіодний ліхтар K372-2COB з датчиком руху та USB зарядкою</name>
         <categoryId>150410</categoryId>
         <price>330</price>
@@ -25573,7 +25297,7 @@
         <picture>https://www.websklad.biz.ua/storage/50466/e4cppcufeucpeucf.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/50468/euypkucyvpuvafvy.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/50471/oeappavipifu.jpg</picture>
-        <quantity_in_stock>2</quantity_in_stock>
+        <quantity_in_stock>0</quantity_in_stock>
         <description><![CDATA[<p>Налобний ліхтар K372-2COB з датчиком руху — це надійне та зручне рішення для безручного освітлення в будь-яких умовах. Оснащений світлодіодами COB білого та червоного світіння, він забезпечує яскраве та рівномірне світло, а наявність шести режимів роботи дозволяє швидко підібрати комфортний рівень освітлення. Зручна функція датчика руху значно спрощує використання у темний час, а акумулятор із зарядкою USB-Type C забезпечить тривалу роботу без необхідності постійної заміни батарейок.</p>
 
 <h2>Переваги використання</h2>
@@ -25639,7 +25363,7 @@
         <picture>https://www.websklad.biz.ua/storage/48012/rkupavypkuyvpvapyaf.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/48019/rceuypppyvfav.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/48027/e4cuypkyvavyfavy.jpg</picture>
-        <quantity_in_stock>2</quantity_in_stock>
+        <quantity_in_stock>1</quantity_in_stock>
         <description><![CDATA[<p>Налобний ліхтар з акумуляторним живленням, оснащений п’ятьма світлодіодами (LED, COB та SMD), забезпечує універсальне та ефективне освітлення в різних умовах. Модель відрізняється наявністю шести режимів роботи, що дозволяє підібрати оптимальний рівень підсвітки залежно від завдання та оточення. Додатковий вбудований датчик руху підвищує зручність експлуатації, дозволяючи активувати світло без використання рук. Компактний і легкий пластиковий корпус зручний для тривалого носіння, а живлення здійснюється акумулятором 18650, що забезпечує тривалу роботу.</p>
 
 <h2>Основні сильні сторони</h2>
@@ -26170,7 +25894,7 @@
         <picture>https://www.websklad.biz.ua/storage/70317/rkuvakppavyauc.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/70325/rkuyvpkyprkfyvy.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/70332/rkpyvpuyvayfv.jpg</picture>
-        <quantity_in_stock>3</quantity_in_stock>
+        <quantity_in_stock>2</quantity_in_stock>
         <description><![CDATA[<p>Міксер Domotec R.6664 стане вашим незамінним помічником на кухні. Завдяки потужному мотору та кільком режимам швидкості, він легко впорається з будь-якими завданнями: від змішування інгредієнтів до замішування тіста. Компактний та стильний дизайн міксера ідеально впишеться в інтер'єр будь-якої кухні. Міксер обладнаний зручною ручкою та має стійку основу, що забезпечує комфорт та безпеку під час використання.&nbsp;</p>
 <p>Насадки, які легко знімаються, роблять обслуговування міксера простим і швидким. Завдяки різноманітним функціям він підходить як для приготування десертів, так і для створення основних страв. Міксер кухонний Domotec R.6664 поєднує в собі потужність, багатофункціональність та зручність у використанні. Компактний дизайн та стильний вигляд роблять його чудовим доповненням до вашої кухні.</p>
 <p><strong>Переваги:</strong></p>
@@ -28937,7 +28661,7 @@
         <picture>https://www.websklad.biz.ua/storage/81906/eravyravypyk.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/81912/avyvarkuk.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/81918/revypvypyy.jpg</picture>
-        <quantity_in_stock>3</quantity_in_stock>
+        <quantity_in_stock>2</quantity_in_stock>
         <description><![CDATA[<p>Тример VGR V-260 GREEN в яскравому червоному корпусі &mdash; це стильний та продуктивний інструмент для догляду за бородою, вусами та контурною стрижкою, що підходить як для домашнього, так і для професійного використання. Оснащений потужним мотором із частотою обертання до 9000 об/хв, він забезпечує чисту та точну роботу навіть на густому волоссі. Вбудований акумулятор ємністю 2000 мАч забезпечує до 240 хвилин автономної роботи, а ергономічна форма корпусу гарантує зручний хват і впевнене керування у процесі стрижки.</p>
 <p>У комплект входять 3 насадки, що дозволяють регулювати довжину зрізу та підлаштовувати триммер під різні стилі та зони догляду. LED-дисплей відображає рівень заряду, нагадування про мастило та інші параметри, забезпечуючи повний контроль під час використання. VGR V-260 GREEN &mdash; це поєднання потужності, зручності та функціональності в ефектному та надійному виконанні.</p>
 <h2><strong>Характеристики:</strong></h2>
@@ -30286,7 +30010,7 @@
         <picture>https://www.websklad.biz.ua/storage/100086/rkvaipifvifpkif.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/100087/rekairpkivfpifprki.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/100089/pkvipivfprivafi.jpg</picture>
-        <quantity_in_stock>3</quantity_in_stock>
+        <quantity_in_stock>2</quantity_in_stock>
         <description><![CDATA[<p>Налобний ліхтар NIGHT VISION FLUORESCENCE PLD-903-TG &mdash; це потужний та зручний пристрій для освітлення, створений для використання в будь-яких умовах. Він ідеально підійде для походів, риболовлі, ремонту або інших завдань, де потрібне яскраве світло та вільні руки. Оснащений 1 режимом освітлення, акумуляторами 2x18650, функцією збільшення (zoom) та зарядкою через Type-C, що забезпечує тривалу та комфортну експлуатацію.</p>
 <h2>Основні характеристики налобного ліхтаря PLD-903-TG:</h2>
 <ul>
@@ -31244,70 +30968,6 @@
         <param name="Зона использования">Для окантовки; Для бороды и усов; Для головы; Для интимных зон; Для тела</param>
         <param name="Тип аккумулятора">Li-Ion</param>
       </offer>
-      <offer id="12443" available="false">
-        <name>Бездротова машинка для стрижки волосся GEMEI GM-6112 акумуляторна, окантувальна машинка. Колір: сірий</name>
-        <categoryId>28290204</categoryId>
-        <price>380</price>
-        <currencyId>UAH</currencyId>
-        <vendorCode>ws91769-1</vendorCode>
-        <picture>https://www.websklad.biz.ua/storage/7401/eucayvfypvfpuafyva.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/7411/uyapkfypkfvk.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/7420/euyppkpyvarva.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/7428/eupyfpypfavyyv.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/7437/euypvpkyfpyfvayvf.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/7445/kpyvpfpufpypyuv.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/7449/uavypufpuyf.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/7454/pvypyfpyvffy.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/7457/e4cupvyvfpfy.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/7458/ecuapvyfpkvvfy.jpg</picture>
-        <quantity_in_stock>0</quantity_in_stock>
-        <description><![CDATA[<p>Представляємо машинку для стрижки Gemei GM-6112 з трьома насадками для регулювання довжини волосся при стрижці. Це корисне придбання, яке дозволить Вам заощадити гроші та час. Машинка виглядає дуже стильно і сучасно, а завдяки ергономічному дизайну зручно лежить в руці при виконанні роботи. Механізм пристрою виконаний з високоякісної нержавіючої сталі, що значно збільшує термін її експлуатації. Ножі робочого механізму виготовлені з нержавіючої сталі та заточені за допомогою лазерного заточування, завдяки чому зріз виходить набагато рівніше.<br />У наборі з машинкою йдуть щітка для очищення та олія для змащування робочих частин машинки, яка ще більше продовжить її працездатність. Нерухливе лезо виготовлене з нержавіючої сталі.</p>
-<p><strong>Характеристики:</strong></p>
-<ul>
-<li>Змінні насадки: 6,9,12 мм</li>
-<li>Знімні різальні леза, сплав титану</li>
-<li>Потужність: 50/60 Гц, 3 Вт.</li>
-<li>Час роботи від акумулятора: 60 хв.</li>
-<li>Час заряджання: 8 год.</li>
-<li>Індикація заряджання</li>
-<li>Тип чищення: сухий.</li>
-<li>Робота від мережі та від акумулятора.</li>
-<li>Живлення: акумулятор</li>
-<li>Вага 0,275 кг</li>
-</ul>
-<p><strong>Комплектація:</strong></p>
-<ul>
-<li>машинка GM-6112</li>
-<li>знімні насадки</li>
-<li>мастило,</li>
-<li>мережевий шнур,</li>
-<li>щітка для очищення.</li>
-</ul>]]></description>
-        <keyword>Бездротова машинка</keyword>
-        <keyword>Беспроводная машинка</keyword>
-        <keyword>Бездротова машинка для стрижки волосся GEMEI</keyword>
-        <keyword>Беспроводная машинка для стрижки волос GEMEI</keyword>
-        <keyword>окантувальна машинка</keyword>
-        <keyword>окантовочная машинка</keyword>
-        <keyword>Бездротова машинка для стрижки</keyword>
-        <keyword>Беспроводная машинка для стрижки</keyword>
-        <keyword>Бездротова машинка для стрижки волосся</keyword>
-        <keyword>Беспроводная машинка для стрижки волос</keyword>
-        <keywords>Бездротова машинка, Беспроводная машинка, Бездротова машинка для стрижки волосся GEMEI, Беспроводная машинка для стрижки волос GEMEI, окантувальна машинка, окантовочная машинка, Бездротова машинка для стрижки, Беспроводная машинка для стрижки, Бездротова машинка для стрижки волосся, Беспроводная машинка для стрижки волос</keywords>
-        <param name="Производитель">Gemei</param>
-        <param name="Тип питания">Аккумулятор, Сеть 220 В</param>
-        <param name="Цвет корпуса">Серый</param>
-        <param name="Количество насадок">3</param>
-        <param name="Минимальная длина стрижки">6</param>
-        <param name="Максимальная длина стрижки">12</param>
-        <param name="Состояние">Новое</param>
-        <param name="Тип прибора">Набор для стрижки</param>
-        <param name="Страна производитель">Китай</param>
-        <param name="Материал лезвий">Нержавеющая сталь</param>
-        <param name="Дополнительные функции">Защита от перегрева</param>
-        <param name="Зона использования">Для окантовки; Для бороды и усов; Для головы; Для интимных зон; Для тела</param>
-        <param name="Тип аккумулятора">Li-Ion</param>
-      </offer>
       <offer id="68738" available="true">
         <name>Ліхтарик ручний тактичний Bailong BL-P512M-P90, Тактичний ліхтар, Сильний ліхтарик, Лід ліхтар ручний</name>
         <categoryId>150410</categoryId>
@@ -31635,7 +31295,7 @@
         <param name="Индикатор нагрева">Да</param>
         <param name="Состояние">Новое</param>
       </offer>
-      <offer id="246987" available="true">
+      <offer id="246987" available="false">
         <name>Фритюрниця для дому на 1.5л Crownberg CB-5542 1200Вт</name>
         <categoryId>64306</categoryId>
         <price>2010</price>
@@ -31651,7 +31311,7 @@
         <picture>https://www.websklad.biz.ua/storage/90964/ekaiapavpfpfpiu.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/90965/eaivvifpviavfi.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/90967/kpvaipifpipuifipu.jpg</picture>
-        <quantity_in_stock>1</quantity_in_stock>
+        <quantity_in_stock>0</quantity_in_stock>
         <description><![CDATA[<p>Фритюрниця побутова Crownberg CB 5542 - для приготування картоплі фрі, крилець, нагетсів, пончиків. Має індикатор нагрівання та термостат для керування процесом готування. Об'єм чаші 1.5 літра, температуру можна налаштовувати від 0°С до 190°С</p>
 <p><strong>Переваги:</strong></p>
 <ul>
@@ -32681,7 +32341,7 @@
         <picture>https://www.websklad.biz.ua/storage/30500/ujviakucvauia.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/30507/uayvffyvpvy.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/30514/pkcyfvauvfyayvf.jpg</picture>
-        <quantity_in_stock>3</quantity_in_stock>
+        <quantity_in_stock>2</quantity_in_stock>
         <description><![CDATA[<p><span>Налобний ліхтар із USB зарядкою XQ-T1C 26LED - особливість моделі полягає в наявності гнучкого довгого світлодіода. Відсік для акумулятора розташований на потилиці та обладнаний індикатором заряду АКБ. Також на ньому розташовані два габаритні світлодіоди з окремою кнопкою для їх відключення. , на рибалці. Стане незамінним помічником для тих кому потрібне яскраве розсіяне світло на близькій відстані.</span><br /><br /><strong>Переваги:</strong></p>
 <ul>
 <li><span>Яскраве світло, довго світиться на одному заряді;</span></li>
@@ -34459,7 +34119,7 @@
         <picture>https://www.websklad.biz.ua/storage/43986/4ecupypkuyvaypkfyak.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/44002/e4ppkyvapyvuayv.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/44009/e4cuypayeuyvpeuyvu.jpg</picture>
-        <quantity_in_stock>3</quantity_in_stock>
+        <quantity_in_stock>2</quantity_in_stock>
         <description><![CDATA[<p>Тример для носа та вух V-615 &mdash; це професійний інструмент для догляду, що поєднує два важливих функціональних елементи. Виготовлений із високоякісного металу, чоловічий триммер забезпечує надійність та довговічність у використанні. Завдяки ергономічному дизайну машинка для носа зручно лежить у руці, дозволяючи легко досягати важких місць.</p>
 <p>Завдяки рівню водонепроникності IPX4, триммер для носа можна безпечно використовувати у вологих умовах, наприклад, у ванній кімнаті. Функція 2в1 дозволяє використовувати його як носа, так вух, що робить його універсальним рішенням для особистого догляду. Легкий у догляді та очищенні, чоловічий тример стане незамінним помічником у вашій рутині догляду за собою.</p>
 <p><b>Характеристики:</b><span></span></p>
@@ -35261,7 +34921,7 @@
         <picture>https://www.websklad.biz.ua/storage/64225/euivpprifpifv.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/64235/euivipfppif.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/64243/pkuviairrakvpkv.jpg</picture>
-        <quantity_in_stock>2</quantity_in_stock>
+        <quantity_in_stock>1</quantity_in_stock>
         <description><![CDATA[<p>Лампа нового покоління виготовлена ​​за найновішими технологіями та останніми розробками, модель призначена як для професійного, так і для домашнього використання. Перевага використання даної лампи полягає у високій швидкості полімеризації. Одна й та сама поверхня висушується вдвічі швидше, і один шар лаку можна висушити від 10 секунд (залежить від марки гель-лаку, колірного пігменту). Термін служби лампи становить понад 50 000 годин, що також значно вище, ніж показники ультрафіолетових ламп. LED технологія дозволяє заощаджувати на електриці до 10 разів! Лампа призначена для полімеризації всіх видів гелів для нарощування нігтів, а також для всіх видів гель-лаків. Прилад оснащений інфрачервоним датчиком, який дозволяє автоматично вмикати прилад без використання кнопок.</p>
 <p><strong>Переваги:</strong></p>
 <ul>
@@ -37813,7 +37473,7 @@
         <param name="Тип миксера">Стационарный</param>
         <param name="Страна производитель">Китай</param>
       </offer>
-      <offer id="686792" available="true">
+      <offer id="686792" available="false">
         <name>Міксер ViLgrand VHM3017B Blue</name>
         <categoryId>612</categoryId>
         <price>840</price>
@@ -37829,7 +37489,7 @@
         <picture>https://www.websklad.biz.ua/storage/87049/rhdgsdagsgsag.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/87053/rdgdsagsdfdsa.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/87057/grdgdsagsdgsde.jpg</picture>
-        <quantity_in_stock>1</quantity_in_stock>
+        <quantity_in_stock>0</quantity_in_stock>
         <description><![CDATA[<p>Міксер ViLgrand VHM3017B має потужність 300 Вт, має 5 швидкостей, що дозволяє з його допомогою швидко замішувати тісто та збивати рідкі інгредієнти. Насадки легко знімаються при натисканні кнопки на корпусі, їх можна мити в посудомийній машині. Цей міксер може бути використаний як у стаціонарному, так і ручному режимах, полегшить усю роботу з виготовлення інгредієнтів для вашої випічки. Просто встановіть міксер на базу для тривалого змішування або збивання, а якщо є необхідність, просто візьміть його в руку для більш швидких завдань.</p>
 <ul>
 <li><strong>Кількість швидкостей:</strong>5</li>
@@ -40651,7 +40311,7 @@
         <param name="Индикатор аритмии (Технология PAD)">Да</param>
         <param name="Звуковой сигнал по окончании измерения">Да</param>
       </offer>
-      <offer id="443893" available="true">
+      <offer id="443893" available="false">
         <name>Автоматичний тонометр ARM Style B02R з індикатором аритмії, гарний апарат для вимірювання тиску</name>
         <categoryId>162528</categoryId>
         <price>360</price>
@@ -40667,7 +40327,7 @@
         <picture>https://www.websklad.biz.ua/storage/39507/e4cupiavaprprkirkv.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/39515/4ukvirvaravirk-1.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/39522/ecupviarivrvi.jpg</picture>
-        <quantity_in_stock>5</quantity_in_stock>
+        <quantity_in_stock>0</quantity_in_stock>
         <description><![CDATA[<p>Прилад для вимірювання артеріального тиску автоматичний, в комплект входять манжета для вимірювання, дисплей на який виводяться результати, мішечок для зберігання.</p>
 <p>Тонометр Arm Style має функції вимірювання тиску, частоти пульсу, також він показує поточний час. Апарат простий у використанні, великі цифри на дисплеї полегшують читання результатів людям із поганим зором. Крім цього, в пам'яті тонометра зберігаються результати попередніх 99 вимірів.</p>
 <p>Тонометр Arm Style може працювати і від 4 батарейок класу АА, що уможливлює його експлуатацію поза домом. На завершення слід зазначити, що в даній моделі є індикатор аритмії.</p>
@@ -41754,7 +41414,7 @@
         <param name="Язык издания">Английский</param>
         <param name="Производитель">Без бренда</param>
       </offer>
-      <offer id="741842" available="true">
+      <offer id="741842" available="false">
         <name>Дитячий фотоапарат M03 PINK RABBIT</name>
         <categoryId>1909</categoryId>
         <price>570</price>
@@ -41768,7 +41428,7 @@
         <picture>https://www.websklad.biz.ua/storage/109952/reaivrkpifauif.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/109953/rekvairkavpivfifpi.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/109954/pkviafrkavipvifpif.jpg</picture>
-        <quantity_in_stock>1</quantity_in_stock>
+        <quantity_in_stock>0</quantity_in_stock>
         <description><![CDATA[<p><span>Дитячий фотоапарат чудово підійде у подарунок дітям від 3 до 9 років. Хороший, компактний, розвиваючий та багатофункціональний фотоапарат, відео та ігрова приставка.</span></p>
 <p><span>Фотокамера дозволяє дитині познайомитися з новим захопленням, зберегти яскраві моменти життя та розвиває комунікативні навички.</span></p>
 <p><span>Спеціально для дітей додані ігри, музики, рамки та фільтри для фотографій.</span></p>
@@ -42587,57 +42247,6 @@
         <param name="Тип двигуна">Безщітковий</param>
         <param name="Оброблювана поверхня">По металу</param>
       </offer>
-      <offer id="5019" available="false">
-        <name>Плойка потрійна хвиля GEMEI GM-1988-25 керамічне покриття з регулювань температури</name>
-        <categoryId>63303</categoryId>
-        <price>600</price>
-        <currencyId>UAH</currencyId>
-        <vendorCode>ws59527</vendorCode>
-        <picture>https://www.websklad.biz.ua/storage/2739/kcfyavkcuvfya.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/2746/kayvkuvayfavyf.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/3464/kcyvakucyfvavyf.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/3473/kcyvapukyvam.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/3483/kcvyakucfyvavyf.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/3493/kucyavkcuvyfaayv.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/3509/237183013_images_19349109331.jpg</picture>
-        <quantity_in_stock>0</quantity_in_stock>
-        <description><![CDATA[<p>Трійна плойка GM-1956 призначена як для використання як самостійно в домашніх умовах, так і в салонах краси. Пристрій має керамічне покриття, яке надає можливість доглядати за вашим чарівним волоссям. Тепер ваше волосся буде не тільки прекрасним, але й здоровим.</p>
-<p>Абсолютно кожна дівчина знає, що останнім етапом створення образа є зачіска. Але ж не кожна жінка хоче відвідувати салони краси. Що ж робити у цій ситуації? Тут вам допоможе потрійна плойка GM-1956. З її допомогою можна створити унікальну зачіску на волосся будь-якої довжини та будь-якого типу. Сьогодні будь-хто охочий зможе зробити свою унікальну зачіску, не залишаючи свій будинок.</p>
-<p>Трійна плойка нагрівається за короткий період часу. Для кожного типу волосся можна виставити свою температуру нагріву. Пристрій нагрівається від 180 до 210 градусів. Головне не забувайте використовувати захисний засіб для волосся. Погодьтеся, здорове волосся, це запорука успіху будь-якого образу.</p>
-<p><strong>Технічні характеристики плойки:</strong></p>
-<ul>
-<li>два температурні режими роботи: 180 та 210;</li>
-<li>живлення 110-240;</li>
-<li>потужність 45-65 Вт;</li>
-<li>шнур, що обертається на 360&ordm;;</li>
-<li>довжина шнура 2 метри;</li>
-<li>керамічне покриття;</li>
-<li>матеріал турмалін;</li>
-<li>3 варіанти укладання: хвилі, легкі кучері, щільні кучері;</li>
-<li>діаметр робочої поверхні 25 мм;</li>
-<li>розмір: 10*17*36 см.</li>
-</ul>]]></description>
-        <keyword>Плойка потрійна хвиля</keyword>
-        <keyword>Плойка тройная волна</keyword>
-        <keyword>Плойка потрійна хвиля GEMEI GM-1988-25 керамічне</keyword>
-        <keyword>Плойка тройная волна GEMEI GM-1988 керамическое</keyword>
-        <keyword>Плойка потрійна хвиля GEMEI</keyword>
-        <keyword>Плойка тройная волна GEMEI</keyword>
-        <keyword>Плойка потрійна хвиля GEMEI GM-1988-25</keyword>
-        <keyword>Плойка тройная волна GEMEI GM-1988</keyword>
-        <keyword>Плойка потрійна</keyword>
-        <keyword>Плойка тройная</keyword>
-        <keywords>Плойка потрійна хвиля, Плойка тройная волна, Плойка потрійна хвиля GEMEI GM-1988-25 керамічне, Плойка тройная волна GEMEI GM-1988 керамическое, Плойка потрійна хвиля GEMEI, Плойка тройная волна GEMEI, Плойка потрійна хвиля GEMEI GM-1988-25, Плойка тройная волна GEMEI GM-1988, Плойка потрійна, Плойка тройная</keywords>
-        <param name="Производитель">Gemei</param>
-        <param name="Цвет корпуса">Золотистый</param>
-        <param name="Количество режимов работы">2</param>
-        <param name="Тип">Плойки</param>
-        <param name="Страна производитель">Китай</param>
-        <param name="Состояние">Новое</param>
-        <param name="Керамическое покрытие">Да</param>
-        <param name="Потребляемая мощность">40</param>
-        <param name="Тип питания">Сеть 220 В</param>
-      </offer>
       <offer id="26917" available="true">
         <name>Сенсорний дозатор для мила Magic Soap 300 мл</name>
         <categoryId>6300404</categoryId>
@@ -42707,7 +42316,7 @@
         <picture>https://www.websklad.biz.ua/storage/36457/efsderfadsdds.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/36464/3refsrefdaasfsd.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/36472/efdsrefdagsvfesafdds.jpg</picture>
-        <quantity_in_stock>2</quantity_in_stock>
+        <quantity_in_stock>1</quantity_in_stock>
         <description><![CDATA[<p>Якщо вам потрібні точні, зручні та багатофункціональні ваги для зважування дрібних предметів, наш пристрій створений саме для вас. Компактний дизайн у корпусі з пластику поєднується з високою точністю, забезпечуючи надійний контроль ваги до 200 грамів. Завдяки широкому вибору одиниць вимірювання і продуманим функціям, ці ваги є незамінним інструментом у кухні, лабораторії або для точних вимірювань у побуті.</p>
 
 <h2>Що ви отримуєте</h2>
@@ -43659,7 +43268,7 @@
         <picture>https://www.websklad.biz.ua/storage/81359/rkvaypyvpyvpuyf.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/81362/rvapyvfpuyvpyvyf.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/81367/vpavypvyfpvyayvf.jpg</picture>
-        <quantity_in_stock>2</quantity_in_stock>
+        <quantity_in_stock>1</quantity_in_stock>
         <description><![CDATA[<p>Інструменти, які роблять роботу швидше, безпечнішими та комфортнішими.</p>
 <p>Цілих 188 елементів розміщено в алюмінієвому корпусі.</p>
 <p>Міцність, надійність та ергономічність. У комплект, в якому міститься кілька знімних касет, входять як:</p>
@@ -43881,7 +43490,7 @@
         <picture>https://www.websklad.biz.ua/storage/84480/kupuyfppyu.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/84488/kpyvpvfpypf.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/84497/pkyvfpryffpyf.jpg</picture>
-        <quantity_in_stock>2</quantity_in_stock>
+        <quantity_in_stock>1</quantity_in_stock>
         <description><![CDATA[<p>Набір розділових дошок Magio MG-1255B – практичне та гігієнічне рішення для організації робочого простору на кухні. Завдяки екологічному матеріалу та продуманій конструкції, цей комплект забезпечить зручність під час нарізання різних продуктів і допоможе підтримувати чистоту та порядок у процесі приготування їжі.</p>
 
 <h2>Аргументи на користь вибору</h2>
@@ -44733,14 +44342,14 @@
         <param name="Погрешность, +/-">1</param>
         <param name="Тип">Гигрометр</param>
       </offer>
-      <offer id="809492" available="true">
+      <offer id="809492" available="false">
         <name>Намет туристичний з антимоскітною сіткою і каркасом 200x150x135см Похідний намет 2х спальних місць</name>
         <categoryId>240409</categoryId>
         <price>920</price>
         <currencyId>UAH</currencyId>
         <vendorCode>ws65854</vendorCode>
         <picture>https://www.websklad.biz.ua/storage/106200/pyvfyamvyfavyffvy.jpg</picture>
-        <quantity_in_stock>1</quantity_in_stock>
+        <quantity_in_stock>0</quantity_in_stock>
         <description><![CDATA[<p>Автоматична двомісна туристична намет розроблена для зручного і швидкого відпочинку на природі. Інноваційний автоматичний механізм дозволяє розгорнути намет за лічені секунди без особливих зусиль і спеціальних навичок. Просторі розміри 200x150x135 см забезпечують комфортне розміщення двох осіб, створюючи затишний простір незалежно від умов.</p>
 
 <h2>Аргументи на користь вибору</h2>

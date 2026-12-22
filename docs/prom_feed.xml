@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<yml_catalog date="2026-12-21 12:47">
+<yml_catalog date="2026-12-22 12:29">
   <shop>
     <name>Top Sale Ukraine</name>
     <company>Top Sale Ukraine</company>
@@ -1779,7 +1779,7 @@
         <param name="Тип прибора">Машинка для стрижки бороды и усов</param>
         <param name="Триммер для окантовки">Нет</param>
       </offer>
-      <offer id="250650" available="true">
+      <offer id="250650" available="false">
         <name>Ліхтар налобний BL-W689/G28-LM+COB/5808A, сенсорний, Li-ion акумулятор, світлодіодний ліхтар на лоб</name>
         <categoryId>150410</categoryId>
         <price>260</price>
@@ -1795,7 +1795,7 @@
         <picture>https://www.websklad.biz.ua/storage/27014/ucjfyvakcjfyv.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/27017/ucfyvakcjuf.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/27020/ujcfyvauvvyschyaf.jpg</picture>
-        <quantity_in_stock>1</quantity_in_stock>
+        <quantity_in_stock>0</quantity_in_stock>
         <description><![CDATA[<p><b>Ліхтар налобний BL-W689/G28-LM+COB</b><span>&nbsp;- легкий, компактний, практичний і зручний прилад, який призначений для спорту, риболовлі, кемпінгу, для велосипедних поїздок у темне час. Це також чудовий варіант для ремонтних робіт.</span></p>
 <p></p>
 <p>Ця модель оснащена одним світлодіодом, який служить багато років без заміни. Діод витрачає мало енергії, тому акумулятор працює довгий час без підзарядки. Ліхтарик може світити кількома кольорами: білим. Попереду розташований <b>&nbsp;COB-світлодіод</b>, який використовується для близького світіння і має яскраве розсіяне світло. Він може висвітлити приміщення 20-30 квадратних метрів. Кут освітлення складає 230 градусів.</p>
@@ -3410,7 +3410,7 @@
         <param name="Страна производитель">Германия</param>
         <param name="Материал лотка">металл</param>
       </offer>
-      <offer id="291310" available="true">
+      <offer id="291310" available="false">
         <name>М&apos;ясорубка Rainberg RB-675 3800 Вт із соковижималкою, м&apos;ясорубка електрична метал Black</name>
         <categoryId>63005</categoryId>
         <price>2240</price>
@@ -3426,7 +3426,7 @@
         <picture>https://www.websklad.biz.ua/storage/28401/rwasdfedsafds.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/28410/wedasfrsdafds.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/28448/cuvfifukviavi.jpg</picture>
-        <quantity_in_stock>1</quantity_in_stock>
+        <quantity_in_stock>0</quantity_in_stock>
         <description><![CDATA[<p><span>Електрична м'ясорубка Rainberg призначена для виготовлення фаршу з м'яса, риби, грибів, нарізки овочів та фруктів, профілювання пісочного та пельменного тіста. Тип м'ясорубки &mdash; шнековий.</span><br /><br /><span>Дана модель забезпечена функцією "реверс": для запобігання ущільненню продуктів усередині м'ясорубки передбачено режим зворотного обертання шнека.</span><br /><span>Корпус м'ясорубки виготовлений із міцного пластику, на нижній частині корпусу розташовані прогумовані ніжки для додаткової стійкості.</span><br /><span>Потужність двигуна 3800 Вт, 2 гострі ножі з нержавіючої сталі. Головка корпусу із алюмінію. Набір ґрат для приготування фаршу. Низький рівень шуму. Хрестоподібний ніж із нержавіючої сталі.</span><br /><span>М'ясорубка незамінний прилад у домашньому побуті.</span><br /><span>Прекрасний пристрій, який заощадить максимум часу під час приготування фаршу та ковбас. Потужність м'ясорубки складає 3800 Вт, тобто за 1 хвилину його експлуатації ви зможете приготувати до 2 кг фаршу. /span></p>
 <ul>
 <li><span>Потужність 3800 Вт;</span></li>
@@ -4133,7 +4133,7 @@
         <picture>https://www.websklad.biz.ua/storage/27865/kcuifavukvafvii.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/27871/3ujcviafukcaukcfiv.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/27877/civapkuavif.jpg</picture>
-        <quantity_in_stock>4</quantity_in_stock>
+        <quantity_in_stock>3</quantity_in_stock>
         <description><![CDATA[<p>Міксер Magio MG-235 — це оптимальний пристрій для домашньої кухні, який зробить приготування тіста та інших сумішей простим і швидким. Компактний та ергономічний ручний міксер з корпусом із нержавної сталі гарантує надійність та довговічність при інтенсивному використанні. Завдяки різноманіттю насадок і багатоступінчастому регулюванню швидкості ви зможете легко досягти ідеальної текстури для випічки, кремів і пюре, роблячи процес комфортним і ефективним.</p>
 
 <h2>Ключові переваги</h2>
@@ -4445,7 +4445,7 @@
         <param name="Индикатор нагрева">Да</param>
         <param name="Состояние">Новое</param>
       </offer>
-      <offer id="338703" available="true">
+      <offer id="338703" available="false">
         <name>Електрочайник MAGIO MG-494, чайник прозорий з підсвічуванням, чайник дисковий, електрочайник з підсвічуванням</name>
         <categoryId>640</categoryId>
         <price>2130</price>
@@ -4461,7 +4461,7 @@
         <picture>https://www.websklad.biz.ua/storage/31692/4uiavpeuifavvi.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/31700/fiavapauiavfiv.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/31710/cfavpukafyay-1.jpg</picture>
-        <quantity_in_stock>1</quantity_in_stock>
+        <quantity_in_stock>0</quantity_in_stock>
         <description><![CDATA[<p>Електричний чайник MG-494 об'ємом 1,7 літра поєднує сучасний дизайн з функціональністю та безпекою у використанні. Корпус із прозорого термостійкого скла не тільки візуально привабливий, а й гарантує чистоту води без сторонніх присмаків і шкідливих речовин. М’який механізм відкривання кришки запобігає розбризкуванню конденсату, а прихований нагрівальний елемент забезпечує швидке та рівномірне нагрівання рідини. Завдяки вбудованій системі захисту чайник автоматично вимикається при закипанні або відсутності води, що виключає ризики перегріву та короткого замикання.</p>
 
 <h2>Переваги використання</h2>
@@ -9254,7 +9254,7 @@
         <param name="Тип прибора">Машинка для стрижки бороды и усов</param>
         <param name="Триммер для окантовки">Нет</param>
       </offer>
-      <offer id="559023" available="true">
+      <offer id="559023" available="false">
         <name>Машинка для стрижки волосся VGR V-906 тример для окантовки та стрижки бороди Green</name>
         <categoryId>28290204</categoryId>
         <price>1110</price>
@@ -9270,7 +9270,7 @@
         <picture>https://www.websklad.biz.ua/storage/68271/rgsdgsdagesae.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/68280/yhrdfsghsghrag.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/68287/gtesgresaegwew.jpg</picture>
-        <quantity_in_stock>1</quantity_in_stock>
+        <quantity_in_stock>0</quantity_in_stock>
         <description><![CDATA[<p>Професійний триммер VGR Professional Black&Green V-906 із серії преміальних інструментів Voyager, випущений у 2024 році, ідеально підходить як для роботи з бородою, так і для стрижки волосся. Цей триммер оснащений відкритим Т-подібним ножовим блоком завширшки 40 мм, що забезпечує мінімальну висоту зрізу всього 0,1 мм. Завдяки відкритій конструкції ножового блоку, ви отримаєте чудовий огляд та повний контроль над процесом стрижки, що покращує точність та комфорт роботи.</p>
 <p>Особливістю даної моделі є покращена конструкція зубців глибиною 1,6 мм, що гарантує чистий і чіткий зріз навіть щільного та жорсткого волосся. Керамічне покриття з графітовим напиленням забезпечує довговічність та знижує нагрівання ножів під час роботи.</p>
 <p><strong>Переваги тримера:</strong></p>
@@ -9477,7 +9477,7 @@
         <param name="Страна-производитель товара">Китай</param>
         <param name="Тип аккумулятора">Li-Ion</param>
       </offer>
-      <offer id="559471" available="true">
+      <offer id="559471" available="false">
         <name>Тример VGR V-990, 3 насадки, Багатофункціональна акумуляторна машинка для стрижки, VGR машинка</name>
         <categoryId>28290204</categoryId>
         <price>1030</price>
@@ -9493,7 +9493,7 @@
         <picture>https://www.websklad.biz.ua/storage/68596/rpkivpuifpif.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/68604/kpivpivfpfupi.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/68617/rkpivakppuif.jpg</picture>
-        <quantity_in_stock>1</quantity_in_stock>
+        <quantity_in_stock>0</quantity_in_stock>
         <description><![CDATA[<p><strong>Тример VGR V-990 з 3 насадками, керамічним лезом, TURBO режимом, регулюванням потужності 7000-8000 об/хв, LED підсвічуванням та LED дисплеєм</strong></p>
 <p>Тример VGR V-990 &mdash; це професійний багатофункціональний інструмент, призначений для точної стрижки волосся та бороди. Він поєднує в собі сучасні технології та ергономічний дизайн, забезпечуючи комфортне та ефективне використання як у домашніх умовах, так і у професійному середовищі.</p>
 <p><strong>Основні характеристики:</strong></p>
@@ -14732,7 +14732,7 @@
         <param name="Зона использования">Для окантовки; Для бороды и усов; Для головы; Для интимных зон; Для тела</param>
         <param name="Тип аккумулятора">Li-Ion</param>
       </offer>
-      <offer id="634183" available="true">
+      <offer id="634183" available="false">
         <name>Комплект VGR 3 в 1 V-644 акумуляторна машинка для стрижки, триммер та електробритва шейвер</name>
         <categoryId>28290204</categoryId>
         <price>1790</price>
@@ -14748,7 +14748,7 @@
         <picture>https://www.websklad.biz.ua/storage/80796/ukpfpuivfafiai.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/80798/kuivpauivfapufau.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/80800/pkivpavifaifau.jpg</picture>
-        <quantity_in_stock>1</quantity_in_stock>
+        <quantity_in_stock>0</quantity_in_stock>
         <description><![CDATA[<p>Набір машинок VGR V-644 &ndash; це шикарне рішення для будь-якого стиліста, чи це перукар-початківець або професійний барбер. Такий набір стане чудовим подарунком для будь-якого перукаря. Технологічні та функціональні моделі машинки та тримера дозволять вам працювати з легкістю та насолоду, адже це сучасний професійний інструмент, в якому передбачено все, що потрібно для якісної та комфортної роботи.</p>
 <h2>Машинка для стрижки</h2>
 <p>Модель оснащена незнімним ножовим блоком шириною 46 мм. Ножовий блок встановлений спеціальний механізм плавного зміни довжини стрижки волосся від 0.8 до 2 мм. Таким чином, Ви можете максимально точно підбирати необхідну довжину зрізу волосся, створюючи максимально плавні переходи без сходинок. Ножі виготовлені з високоякісної нержавіючої сталі, мають хороший ресурс і стійкість до вироблення.</p>
@@ -16842,7 +16842,7 @@
         <param name="Тип прибора">Машинка для стрижки бороды и усов</param>
         <param name="Триммер для окантовки">Нет</param>
       </offer>
-      <offer id="681625" available="true">
+      <offer id="681625" available="false">
         <name>Електробритва VGR V-308 GREEN шейвер</name>
         <categoryId>3314</categoryId>
         <price>920</price>
@@ -16858,7 +16858,7 @@
         <picture>https://www.websklad.biz.ua/storage/98409/reikvikkvi.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/98411/kpikvkivkkf.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/98413/reivrkikif.jpg</picture>
-        <quantity_in_stock>1</quantity_in_stock>
+        <quantity_in_stock>0</quantity_in_stock>
         <description><![CDATA[<p>Шейвер &nbsp;VGR V-308&nbsp;в стильному зеленому корпусі &mdash; це сучасне рішення для ідеального гоління без роздратування. Завдяки високоякісній 3D-сітковій системі і регульованому двигуну з частотою до 9000 об/хв, пристрій забезпечує виключно гладкий результат навіть у важкодоступних зонах.</p>
 <p>Професіонали гідно оцінять можливість&nbsp;плавного регулювання між трьома швидкостями (9000/8000/7000 об/хв)&nbsp;&mdash; індивідуальний підхід до кожного типу волосся. Потужний літій-іонний акумулятор ємністю 1200 мАч гарантує до 150 хвилин автономної роботи, а швидка зарядка за 2 години дозволяє завжди бути готовим до роботи.</p>
 <p>Працює як у бездротовому, так і в дротовому режимі, що робить його універсальним для салонного та домашнього використання. Інтелектуальний LCD-дисплей відображає всю важливу інформацію: рівень заряду, вибрану швидкість, статус батареї та процес зарядки.</p>
@@ -23997,7 +23997,7 @@
         <picture>https://www.websklad.biz.ua/storage/39161/kcfiavpuafvi.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/39166/ekaifvpuafvi.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/39173/eukivaukfivafivf.jpg</picture>
-        <quantity_in_stock>4</quantity_in_stock>
+        <quantity_in_stock>3</quantity_in_stock>
         <description><![CDATA[<p>Стильна і надпотужна<strong>&nbsp;праска MG-531</strong>&nbsp;навчить вас любити прасування. Потужність праски &ndash; 3000 Вт, що забезпечує швидке і ефективне проглажування речей. Праска оснащена необхідною сучасному суспільству функцією автоматичного вимкнення. Прилад автоматично відключиться, якщо залишився без нагляду. Висококласна керамічна підошва гарантує ідеальне ковзання по поверхні тканини, а продумана форма і спеціальні отвори &ndash; рівномірний розподіл пари для легкого розгладження складок. Потужний паровий удар дозволить подужати найскладніші місця, розгладити сильно зім&rsquo;яті та пересохлі речі. Функція вертикального відпарювання допоможе впоратися зі шторами або пальто, не знімаючи з вішалки, а також ідеально підходить для делікатних тканин. Система &ldquo;Антикрапля&rdquo; запобігатиме потраплянню води на одяг, яка при низькій температурі не встигає перетворитися в пар. Вона позбавить Вас від постійних розводів на одязі! Для того щоб зволожити і поліпшити якість прасування, праска оснащена функцією розбризкування води.</p>
 <ul font-size:="" open="">
 <li>
@@ -25697,7 +25697,7 @@
         <picture>https://www.websklad.biz.ua/storage/64662/kpivfpuifpfpui.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/64671/rkvipivfpifuif.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/64680/rviravipvipiv.jpg</picture>
-        <quantity_in_stock>2</quantity_in_stock>
+        <quantity_in_stock>1</quantity_in_stock>
         <description><![CDATA[<p>Акумуляторна електробритва для стрижки бороди VGR V-310 - це надійний та ефективний пристрій, створений для тих, хто цінує акуратний та стильний вигляд своєї бороди. Цей водонепроникний триммер надає можливість підтримувати вашу бороду в ідеальному стані, дозволяючи легко регулювати довжину стрижки за допомогою різних насадок. Завдяки точним та гострим лезам, VGR V-310 забезпечує плавне та комфортне гоління, мінімізуючи подразнення шкіри.</p>
 <p>Цей електричний триммер працює на акумуляторі, що робить його портативним та зручним у використанні. Більш того, водонепроникна конструкція дозволяє вам використовувати його в душі або легко миється після використання. VGR V-310 - це ідеальне рішення для чоловіків, які бажають виглядати на найвищому рівні та підтримувати бороду в ідеальній формі, довіряючи це надійному інструменту.</p>
 <p><strong>Характеристики:</strong></p>
@@ -26433,7 +26433,7 @@
         <param name="Тип управления">Механическое</param>
         <param name="Количество скоростей">1</param>
       </offer>
-      <offer id="585742" available="true">
+      <offer id="585742" available="false">
         <name>Електрична турка для кави Marado MA-1625, Побутова турка Бюджетна Brown</name>
         <categoryId>6300406</categoryId>
         <price>360</price>
@@ -26448,7 +26448,7 @@
         <picture>https://www.websklad.biz.ua/storage/80380/kpvypvyrkry.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/80388/varkvypvyp.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/80396/krvakvayrkyvreky.jpg</picture>
-        <quantity_in_stock>2</quantity_in_stock>
+        <quantity_in_stock>0</quantity_in_stock>
         <description><![CDATA[<p>Нарешті заварити каву по-турецьки стало так само просто, як підігріти воду в чайнику! Зустрічайте електричну турку &ndash; ваш порятунок від похмурого настрою в будь-яку пору року та в будь-який час доби!</p>
 <p>Просто натисніть кнопку: вона з радістю запропонує вам свою турботу... і звичайно &ndash; чашку гарячої кави, щоб зарядити ваші &laquo;батарейки&raquo;!</p>
 <p>Приготування кави в турці (джезве) - один із найдавніших методів отримання &laquo;напою бадьорості&raquo;. Тому існує безліч рецептів, різних як за складом, так і за технологією приготування. Така кава досить густа і має насичений смак. У ньому залишаються майже всі речовини, що містяться в обсмажених кавових зернах. Електротурка Марадо готує справжню каву - для вас та ваших близьких!</p>
@@ -26695,72 +26695,6 @@
         <param name="Состояние">Новое</param>
         <param name="Тип управления">Механическое</param>
         <param name="Количество скоростей">2</param>
-      </offer>
-      <offer id="604883" available="false">
-        <name>Кухонний комбайн RAF R.7029 електричний блендер м&apos;ясорубка подрібнювач 1000 Вт 2л, Потужний блендер</name>
-        <categoryId>64301</categoryId>
-        <price>730</price>
-        <currencyId>UAH</currencyId>
-        <vendorCode>ws64173</vendorCode>
-        <picture>https://www.websklad.biz.ua/storage/75253/kpvypkpypyu.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/75261/reavyrvayrva.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/75268/eavyrvayra.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/75274/rkvayrkvykvyyvf.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/75280/rvayryvrkv.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/75287/kupyvpupuuy.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/75297/krvarkavrkyk.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/75303/kvaravrayvr.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/75313/kpkpyvrv.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/75320/rkvayvraryrv.jpg</picture>
-        <quantity_in_stock>0</quantity_in_stock>
-        <description><![CDATA[<p>Ваше приготування їжі стане набагато простіше, ніж будь-коли, з кухонним комбайном RAF R 7029.</p>
-<p>Кухонний комбайн RAF R 7029 - це потужний багатофункціональний подрібнювач, блендер, м'ясорубка, млин для швидкого подрібнення як м'яких продуктів, таких як фрукти, перець, змішування різних соусів, яєць, так і твердих продуктів. м'ясо, овочі, зерна кукурудзи, бобові, коріння рослин, кава, боби, рис, з можливістю застосування не тільки в домашніх умовах, а й для ресторанів та барів.</p>
-<ul>
-<li>Багатофункціональність: пропонує широкий спектр можливостей, включаючи подрібнення, змішування та м'ясорубку, дозволяючи вам готувати різноманітні страви;</li>
-<li>Портативність: компактний розмір і легка вага роблять цей товар зручним для перенесення та використання як вдома, так і поза домом, наприклад, на пікніку або в поїздці;</li>
-<li>Безпека: подвійна кришка запобігає відкриттю приладу під час роботи, гарантуючи безпеку користувача;</li>
-<li>Низький рівень шуму: тиха робота подрібнювача RAF R 7029 створює комфортну атмосферу під час приготування їжі, мінімізуючи шум та допомагаючи зберегти спокій у вашій кухні.</li>
-</ul>
-<p><strong>Характеристики:</strong></p>
-<ul>
-<li>Тип приладу: універсальний подрібнювач;</li>
-<li>Тип управління: механічне</li>
-<li>Споживана потужність: 1000 Вт;</li>
-<li>Кількість швидкостей: 2;</li>
-<li>Об'єм чаші: 2 л;</li>
-<li>Матеріал корпусу: метал;</li>
-<li>Прогумовані ніжки: є;</li>
-<li>Габарити: 25х20 см.</li>
-</ul>
-<p><strong>Комплектація:</strong></p>
-<ul>
-<li>Кухонний комбайн RAF R 7029</li>
-<li>Посібник користувача</li>
-<li>Заводська картонна упаковка</li>
-</ul>]]></description>
-        <keyword>Кухонний комбайн RAF</keyword>
-        <keyword>Кухонный комбайн RAF</keyword>
-        <keyword>Кухонний комбайн RAF R.7029 електричний блендер</keyword>
-        <keyword>Кухонный комбайн RAF R.7029 электрический блендер</keyword>
-        <keyword>Потужний блендер</keyword>
-        <keyword>Мощный блендер</keyword>
-        <keyword>Кухонний комбайн RAF R.7029</keyword>
-        <keyword>Кухонный комбайн RAF R.7029</keyword>
-        <keyword>Кухонний комбайн RAF R.7029 електричний</keyword>
-        <keyword>Кухонный комбайн RAF R.7029 электрический</keyword>
-        <keywords>Кухонний комбайн RAF, Кухонный комбайн RAF, Кухонний комбайн RAF R.7029 електричний блендер, Кухонный комбайн RAF R.7029 электрический блендер, Потужний блендер, Мощный блендер, Кухонний комбайн RAF R.7029, Кухонный комбайн RAF R.7029, Кухонний комбайн RAF R.7029 електричний, Кухонный комбайн RAF R.7029 электрический</keywords>
-        <param name="Производитель">RAF</param>
-        <param name="Объем чаши">2</param>
-        <param name="Потребляемая мощность">1000</param>
-        <param name="Цвет">Серебристый</param>
-        <param name="Тип блендера">Стационарный</param>
-        <param name="Страна производитель">Китай</param>
-        <param name="Импульсный режим">Нет</param>
-        <param name="Материал корпуса">Металл</param>
-        <param name="Режим Турбо">Нет</param>
-        <param name="Состояние">Новое</param>
-        <param name="Тип управления">Механическое</param>
-        <param name="Количество скоростей">1</param>
       </offer>
       <offer id="605339" available="true">
         <name>Ручний фрезер для нігтів SmartUs CBM-033 для манікюру та педикюру в домашніх умовах Pink</name>
@@ -42867,7 +42801,7 @@
         <param name="Колір">Червоний</param>
         <param name="Вага">1.2 кг</param>
       </offer>
-      <offer id="4335" available="true">
+      <offer id="4335" available="false">
         <name>Алкотестер цифровий з мундштуками, Хороший алкотестер, Алкотестер алкоголю персональний, Цифровий драгер</name>
         <categoryId>150203</categoryId>
         <price>330</price>
@@ -42883,7 +42817,7 @@
         <picture>https://www.websklad.biz.ua/storage/1221/efsdareads.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/1222/3efsdagewsdaesaesd.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/1223/rfasdgersages.jpg</picture>
-        <quantity_in_stock>1</quantity_in_stock>
+        <quantity_in_stock>0</quantity_in_stock>
         <description><![CDATA[<p><span>Цифровий алкотестер з мундштуками являє собою компактну модель алкометра для персонального використання. Продувка в даному алкотестері проводиться за допомогою змінних мундштуків, що вигідно відрізняє цю модель від конкурентів. Мундштуки є багаторазовими. Вони виготовлені з пластмаси та легко піддаються миття, що дозволяє значно економити кошти на придбання мундштуків.</span></p>
 <p><strong><span>Особливості:</span></strong></p>
 <ul>
@@ -43476,7 +43410,7 @@
         <param name="Комплектация">Штатив, держатель для мобильного телефона, чехол, упаковка</param>
         <param name="Головка в комплекте">Есть</param>
       </offer>
-      <offer id="703889" available="true">
+      <offer id="703889" available="false">
         <name>Набір обробних дощок Magio MG-1255B 5 предметів</name>
         <categoryId>150203</categoryId>
         <price>690</price>
@@ -43490,7 +43424,7 @@
         <picture>https://www.websklad.biz.ua/storage/84480/kupuyfppyu.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/84488/kpyvpvfpypf.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/84497/pkyvfpryffpyf.jpg</picture>
-        <quantity_in_stock>1</quantity_in_stock>
+        <quantity_in_stock>0</quantity_in_stock>
         <description><![CDATA[<p>Набір розділових дошок Magio MG-1255B – практичне та гігієнічне рішення для організації робочого простору на кухні. Завдяки екологічному матеріалу та продуманій конструкції, цей комплект забезпечить зручність під час нарізання різних продуктів і допоможе підтримувати чистоту та порядок у процесі приготування їжі.</p>
 
 <h2>Аргументи на користь вибору</h2>

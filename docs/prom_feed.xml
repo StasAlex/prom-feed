@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<yml_catalog date="2026-12-29 13:23">
+<yml_catalog date="2026-12-30 12:39">
   <shop>
     <name>Top Sale Ukraine</name>
     <company>Top Sale Ukraine</company>
@@ -52,7 +52,6 @@
       <category id="63013">Домашні метеостанції та аксесуари</category>
       <category id="632">Радіоприймачі</category>
       <category id="63303">Прилади для укладання волосся</category>
-      <category id="6370605">Музичні центри, магнітоли</category>
       <category id="6370701">Проектори</category>
       <category id="6371101">Портативні колонки</category>
       <category id="6371204">Мікрофони</category>
@@ -789,65 +788,6 @@
         <param name="Материал корпуса">Пластик</param>
         <param name="Разъемы">USB</param>
         <param name="Вид">Зарядное устройство</param>
-      </offer>
-      <offer id="63024" available="false">
-        <name>Ліхтарик тактичний ручний Bailong BL-736-T6, світлодіодний ліхтарик ручний акумуляторний портативний</name>
-        <categoryId>150410</categoryId>
-        <price>420</price>
-        <currencyId>UAH</currencyId>
-        <vendorCode>ws65192</vendorCode>
-        <picture>https://www.websklad.biz.ua/storage/10668/pkuavifviv.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/10676/kcivafuafviav.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/10680/wefd.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/10686/gfewsd.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/10694/wfesd.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/10701/wefdscx.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/10706/wefdsvfwe.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/10711/wefcs.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/10718/ekuaivfavifvia.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/10726/kuavifaufviku.jpg</picture>
-        <quantity_in_stock>0</quantity_in_stock>
-        <description><![CDATA[<p>У ліхтарику X-Balog BL-736-T6 встановлений потужний світлодіод, який має відмінні експлуатаційні характеристики. Яскравість світлового потоку може змінюватись від 40% до 100%, економний режим включається просто: увімкнувши ліхтарик, натисніть і утримуйте кнопку включення, доки не ввімкнеться економний режим. Також є функція стробоскопа SOS, включається двома швидкими натисканнями на кнопку включення. А так ліхтар можна використовувати як однорежимний. Zoom (масштабування) виконується легким рухом однієї руки. Фокус променя змінюється висуванням головної частини ліхтаря. Фокусувальна лінза дає можливість змінювати кут розсіювання світла від широкої плями до вузькоспрямованого променя. Ліхтар виконаний у високоміцному (авіаційний сплав) анодованому алюмінієвому корпусі, зносостійкий, водонепроникний, особливо яскравий. Дуже зручно лежить у руці, не ковзає, має міцне кріплення для підвішування на ремінь.</p>
-<p>Ліхтар працює на потужному літій-іонному акумуляторі Li-ion 18650 8800 mAh (йде в комплекті). Окремий зарядний пристрій не вбудований у ліхтар дозволив зробити цей ліхтарик менш габаритним. Ліхтарик можна заряджати від мережі 220 за допомогою перехідника в розетку (не включений в комплект), а також можна зарядити за допомогою звичного USB-кабелю, де джерелом енергії може послужити Power Bank або ноутбук. Автономність роботи на одному заряді &ndash; до 5 годин, все залежить від вибраного режиму роботи. В економічному режимі ліхтарик може працювати до 10 години автономно.</p>
-<p><strong>Характеристики:</strong></p>
-<ul>
-<li>Світловий потік: 1000 люмен</li>
-<li>Дальність світлового променя: до 200м</li>
-<li>Фокусування (Zoom): є</li>
-<li>Матеріал корпусу: анодований алюміній</li>
-<li>Ущільнювальні гумки: є</li>
-<li>Влагостійкість: є</li>
-<li>Ударостійкість: є</li>
-</ul>
-<p><strong>Живлення: акумулятор 18650</strong></p>
-<p><strong>Заявлений час роботи: 5 годин</strong></p>
-<p><strong>Комплектація</strong>: ліхтарик / акумулятор 18650 / провід USB/microUSB/ подарункова коробка.</p>]]></description>
-        <keyword>Ліхтарик тактичний ручний</keyword>
-        <keyword>Фонарик тактический ручной</keyword>
-        <keyword>Ліхтарик тактичний ручний Bailong BL-736-T6</keyword>
-        <keyword>Фонарик тактический ручной Bailong BL-736-T6</keyword>
-        <keyword>світлодіодний ліхтарик ручний акумуляторний</keyword>
-        <keyword>фонарик светодиодный ручной аккумуляторный</keyword>
-        <keyword>Ліхтарик тактичний ручний Bailong</keyword>
-        <keyword>Фонарик тактический ручной Bailong</keyword>
-        <keyword>Ліхтарик тактичний</keyword>
-        <keyword>Фонарик тактический</keyword>
-        <keywords>Ліхтарик тактичний ручний, Фонарик тактический ручной, Ліхтарик тактичний ручний Bailong BL-736-T6, Фонарик тактический ручной Bailong BL-736-T6, світлодіодний ліхтарик ручний акумуляторний, фонарик светодиодный ручной аккумуляторный, Ліхтарик тактичний ручний Bailong, Фонарик тактический ручной Bailong, Ліхтарик тактичний, Фонарик тактический</keywords>
-        <param name="Производитель">Bailong</param>
-        <param name="Цвет">Черный</param>
-        <param name="Страна производитель">Китай</param>
-        <param name="Вес">150 г</param>
-        <param name="Материал корпуса">Алюминиевый сплав</param>
-        <param name="Время работы">5 час</param>
-        <param name="Тип питания">Аккумулятор</param>
-        <param name="Состояние">Новое</param>
-        <param name="Режимы работы фонаря">Максимальный, Минимальный, Мигающий, Режим SOS</param>
-        <param name="Особенности фонаря">Влагостойкий, Противоударный</param>
-        <param name="Дальность светового луча">200 м</param>
-        <param name="Световой поток">1000 лм</param>
-        <param name="Тип заряда">USB</param>
-        <param name="Тип фонаря">Ручной</param>
-        <param name="Цветовая температура">6500K</param>
       </offer>
       <offer id="68727" available="true">
         <name>Ліхтарик ручний Bailong X-Balog BL-B99-P50, ліхтар ручний тактичний, водонепроникний ліхтар</name>
@@ -5929,74 +5869,6 @@
         <param name="Ножницы кухонные">1 шт.</param>
         <param name="Овощной нож">1 шт.</param>
       </offer>
-      <offer id="442576" available="false">
-        <name>Мультиварка MAGIO MG-426, багатофункціональна мультиварка, якісна мультиварка</name>
-        <categoryId>606</categoryId>
-        <price>2800</price>
-        <currencyId>UAH</currencyId>
-        <vendorCode>ws68636</vendorCode>
-        <picture>https://www.websklad.biz.ua/storage/42095/caeukcaviauifauif.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/42102/e4uyavpeuavpuyfvayv.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/42122/3ckuaieucaviaivfav.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/42129/4uiavpeuivffai.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/42136/e4uipeuivpaviaivf.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/42144/3civaeuivapeuivf.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/42150/2cufvukcuyvafyvfayv.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/42155/3cvaaekcuyvayfaavyf.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/42162/e4kuayvpeuavypyvf.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/42168/e4uayveukfuayvayv.jpg</picture>
-        <quantity_in_stock>0</quantity_in_stock>
-        <description><![CDATA[<p>Інноваційна мультиварка потужністю 900 Вт створена для тих, хто цінує комфорт та функціональність у щоденній кухні. Її 5-літрова чаша з товщиною 1,5 мм та керамічним покриттям забезпечує рівномірне та дбайливе приготування страв, зберігаючи всі корисні властивості продуктів. Сенсорне управління дозволяє легко вибирати потрібні режими, а функції відкладеного старту і підтримки температури роблять процес приготування максимально зручним.</p>
-
-<h2>Чим виділяється ця модель</h2>
-<ul>
-<li>Містка 5-літрова чаша з внутрішнім керамічним і зовнішнім термостійким покриттям гарантує тривалий термін служби та рівномірне нагрівання.</li>
-<li>Потужність 900 Вт дозволяє швидко і ефективно готувати різноманітні страви на 24 запрограмованих режимах.</li>
-<li>Функція відкладеного старту до 24 годин оптимізує час приготування, підлаштовуючись під ваш графік.</li>
-<li>Автоматична підтримка температури забезпечує збереження страв теплою без пересушування.</li>
-<li>Комплектація включає додаткові аксесуари: пароварку, форми для йогурту, мерний стакан та ложки для зручності приготування та сервірування.</li>
-<li>Управління за допомогою сенсорної панелі інтуїтивне, що позбавляє необхідності довго вивчати інструкції.</li>
-<li>Спеціальна функція "Мульти-ШЕФ" з 24 автономними програмами та доступом до електронної книги рецептів допомагає розширити кулінарні можливості.</li>
-</ul>
-
-<h2>У яких ситуаціях стане у пригоді</h2>
-<p>Ця мультиварка ідеально підходить для людей, які планують заощадити час на приготуванні їжі без втрати смакових якостей. З нею легко готувати повсякденні обіди, складні страви для сімейних свят чи дієтичні рецепти завдяки точним температурам і режимам. Функція відкладеного старту допоможе налаштувати пристрій ввечері, щоб вранішній сніданок був готовий до пробудження. Пароварка дозволяє готувати корисні парові продукти, а форми для йогурту – домашні закваски без зайвих витрат часу та додаткового обладнання. Сенсорне управління та комплект аксесуарів роблять процес готування комфортним та безпечним навіть для початківців.</p>
-
-<h2>Характеристики</h2>
-<ul>
-<li>Потужність: 900 Вт</li>
-<li>Об'єм чаші: 5 л</li>
-<li>Товщина стінок чаші: 1,5 мм</li>
-<li>Матеріал чаші: внутрішнє керамічне покриття, зовнішнє термостійке покриття</li>
-<li>Тип управління: сенсорний</li>
-<li>Функції: відкладений старт до 24 годин, підтримка температури</li>
-<li>Режими приготування: 24 програми + функція "Мульти-ШЕФ"</li>
-<li>Комплектація: мультиварка, чаша, мерний стакан, форми для йогурту, пароварка, ложки, інструкція, шнур з вимикачем</li>
-<li>Додатково:</]]></description>
-        <keyword>Мультиварка MAGIO MG-426</keyword>
-        <keyword>багатофункціональна мультиварка</keyword>
-        <keyword>многофункциональная мультиварка</keyword>
-        <keyword>якісна мультиварка</keyword>
-        <keyword>качественная мультиварка</keyword>
-        <keyword>Мультиварка MAGIO</keyword>
-        <keyword>Magio</keyword>
-        <keyword>Мультиварка</keyword>
-        <keyword>Мультиварка MAGIO MG-426 скороварка/мультиварка</keyword>
-        <keyword>Мультиварка MAGIO скороварка/мультиварка</keyword>
-        <keywords>Мультиварка MAGIO MG-426, багатофункціональна мультиварка, многофункциональная мультиварка, якісна мультиварка, качественная мультиварка, Мультиварка MAGIO, Magio, Мультиварка, Мультиварка MAGIO MG-426 скороварка/мультиварка, Мультиварка MAGIO скороварка/мультиварка</keywords>
-        <param name="Производитель">Magio</param>
-        <param name="Объем">5</param>
-        <param name="Потребляемая мощность">900</param>
-        <param name="Назначение">Бытовое</param>
-        <param name="Тип прибора">Скороварка/мультиварка</param>
-        <param name="Тип управления">Сенсорное</param>
-        <param name="Покрытие чаши">Покрытие чаши</param>
-        <param name="Материал корпуса">Нержавеющая сталь</param>
-        <param name="Номинальное напряжение">220 В</param>
-        <param name="Цвет корпуса">Серебристый</param>
-        <param name="Страна производитель">Китай</param>
-        <param name="Состояние">Новое</param>
-      </offer>
       <offer id="442616" available="false">
         <name>Термопот MAGIO MG-965, термопот електричний побутовий для підігріву води, розумний чайник</name>
         <categoryId>640</categoryId>
@@ -9918,7 +9790,7 @@
         <param name="Состояние">Новое</param>
         <param name="Тип питания">Сеть 220 В</param>
       </offer>
-      <offer id="566405" available="true">
+      <offer id="566405" available="false">
         <name>Машинка для стрижки волосся, носа, бороди, бритва VGR V-102 5в1 бездротовий триммер з дисплеєм</name>
         <categoryId>28290204</categoryId>
         <price>1000</price>
@@ -9934,7 +9806,7 @@
         <picture>https://www.websklad.biz.ua/storage/68428/revaapvypkpyv.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/68432/revayravyavypyf.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/68435/revapavpkkpy.jpg</picture>
-        <quantity_in_stock>1</quantity_in_stock>
+        <quantity_in_stock>0</quantity_in_stock>
         <description><![CDATA[<p>Поєднує кілька пристроїв:</p>
 <ul>
 <li>Професійна машинка для стрижки волосся з чотирма насадками від 3 до 12 міліметрів;</li>
@@ -11278,7 +11150,7 @@
         <picture>https://www.websklad.biz.ua/storage/73938/hrdgsdagsags.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/73942/hdfsgfsdads.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/73946/hdsffdsgsdaes.jpg</picture>
-        <quantity_in_stock>2</quantity_in_stock>
+        <quantity_in_stock>1</quantity_in_stock>
         <description><![CDATA[<p><strong>Тример для стрижки волосся RAF&nbsp;</strong>- це портативний пристрій, який використовується для стрижки волосся в різних зонах: таких як волосся на голові, борода, вуса, брови або волосся навколо вух. Тример &nbsp;має невеликий розмір і легку вагу, що робить його зручним для використання як в повсякденному житті так і в дорозі або подорожі.</p>
 <p>Надзвичайно<strong><span>&nbsp;</span>зручний та портативний</strong>, має незвичайно привабливий дизайн.&nbsp; Підходить для догляду за будь якою частиною тіла.</p>
 <p>Справляється навіть з самим густим волоссям та що не менш важливо не висмикує волосся а рівномірно стригає його.</p>
@@ -11565,7 +11437,7 @@
         <param name="Страна производитель">Китай</param>
         <param name="Регулировка силы пара">Да</param>
       </offer>
-      <offer id="604808" available="true">
+      <offer id="604808" available="false">
         <name>Кавоварка електрична RAF-R.116, чашка кавова з підігрівом, турка</name>
         <categoryId>6300406</categoryId>
         <price>920</price>
@@ -11581,7 +11453,7 @@
         <picture>https://www.websklad.biz.ua/storage/80531/orvayavypavypk.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/80537/orevyrkvyprvyp.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/80542/oerapyrvyppvypyv.jpg</picture>
-        <quantity_in_stock>1</quantity_in_stock>
+        <quantity_in_stock>0</quantity_in_stock>
         <description><![CDATA[<p><strong>Кавоварка для дому електрична турка турецька з автовідключенням</span></span></strong>на 3 порції кави 300мл 600Вт - Все, що вам потрібно зробити, це насипати кавових зерен в чашу, налити гарячу воду, натиснути на кнопку.
 <p>Дуже швидко нагрівається, потужність 600Вт зробить каву готовою за 3-5 хвилин, так що Ви зможете відразу ж насолодитися ним.</p>
 <p><strong>Увага!<span>&nbsp;</span></strong>Вода не повинна затопити датчик, інакше спрацює автовідключення і нагрівання не піде.</p>
@@ -11649,7 +11521,7 @@
         <picture>https://www.websklad.biz.ua/storage/84596/pkpivpivpifp.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/84606/kppvifpufivp.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/84612/rkvipvifii.jpg</picture>
-        <quantity_in_stock>2</quantity_in_stock>
+        <quantity_in_stock>1</quantity_in_stock>
         <description><![CDATA[<p>Кухонний подрібнювач RAF R-7008 створений для тих, хто цінує швидкість і якість у приготуванні страв. Завдяки потужності 1600 Вт і місткій чаші об’ємом 6000 мл, цей апарат легко справляється з великими об’ємами продуктів, забезпечуючи рівномірне подрібнення. Дві регульовані швидкості дозволяють налаштувати пристрій під різні завдання, від тонкої нарізки до грубого подрібнення. Корпус із пластику та нержавної сталі не лише довговічний, але й простий у догляді, а стійка до корозії чаша з нержавної сталі гарантує надійність та гігієнічність використання. RAF R-7008 — відмінний інструмент для ефективної роботи на кухні.</p>
 
 <h2>Переваги використання</h2>
@@ -17882,84 +17754,6 @@
         <param name="Призначення">Побутове</param>
         <param name="Тип приладу">Універсальний подрібнювач</param>
       </offer>
-      <offer id="732702" available="false">
-        <name>Професійна бездротова машинка для стрижки VGR V-682 RED тример для волосся</name>
-        <categoryId>28290204</categoryId>
-        <price>1680</price>
-        <currencyId>UAH</currencyId>
-        <vendorCode>ws59561-1</vendorCode>
-        <picture>https://www.websklad.biz.ua/storage/100719/kpupkikiv.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/100722/kppfpikfpifiiu.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/100725/kpvippvrevrevi.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/100729/aivpikpkiv.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/100732/kuivrkvrkvk.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/100737/ivrkvirkvrvki.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/100744/kvipivkuif.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/100748/kpivpikifpi.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/100752/photo_2025-12-02_20-00-01.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/100757/rkevrvairik.jpg</picture>
-        <quantity_in_stock>0</quantity_in_stock>
-        <description><![CDATA[<p><strong>VGR V-682<span>&nbsp;</span></strong>- це акумуляторна бездротова машинка для стрижки волосся та бороди з крутим дизайном та фантастичною точністю зрізу. У машинці зійшлося воєдино все необхідне для ідеальної стрижки: ніж з нержавіючої сталі шириною 45 мм і мінімальною висотою зрізу 0.8 мм, літій іонний акумулятор, збільшений час автономної роботи до 300 хвилин до 300 хвилин &nbsp;</span></strong>і<strong><span>&nbsp;</span>LCD дисплей</strong>.</p>
-<p><strong>Переваги:</strong></p>
-<ul>
-<li>Потужний надійний роторний мотор з регулюванням обертів мотора (4 режими), який дозволяє впоратися з волоссям різної густоти та текстури;</li>
-<li>Підключається до зарядки через зручну, стильну підставку, яка йде в комплекті;</li>
-<li>Комплектується 6-ма насадками довжиною 1.5/3/4.5/6/9/12 мм;</li>
-<li>Регулювання довжини зрізу лез від<span>&nbsp;</span><strong>0.8 до 2 мм</strong>.</li>
-</ul>
-<p><strong>Характеристики:</strong></p>
-<ul>
-<li>Виробник:<strong><span>&nbsp;</span>VGR</strong>;</li>
-<li>Модель: <span>&nbsp;</span><strong>V-682</strong>;</li>
-<li>Номінальна потужність:<span>&nbsp;</span><strong>7 Вт</strong>;</li>
-<li><strong>LED дисплей</strong><span>&nbsp;</span>з індикатором заряду акумулятора та індикатором вибраного режиму обертів двигуна;</li>
-<li>Ширина ножа:<span>&nbsp;</span><strong>45 мм</strong>;</li>
-<li>Час повної зарядки акумулятора: 4 години;</li>
-<li>Час роботи від акумулятора при повному заряді: близько<strong><span>&nbsp;</span>300 хвилин</strong><span>&nbsp;</span>(заявлено виробником);</li>
-<li>Тип акумулятора:<span>&nbsp;</span><strong>li-ion</strong>;</li>
-<li>Ємність акумулятора:<span>&nbsp;</span><strong>2500 mAh</strong>;</li>
-<li>4 режими швидкості обертів машинки;</li>
-<li>Регулювання зрізу лез: 0.8-2.0 мм;</li>
-<li>Професійні леза з нержавіючої сталі;</li>
-<li>Ступінь вологозахисту:<strong><span>&nbsp;</span>IPX 7</strong>;</li>
-<li>6 змінних насадок для стрижки: 1.5/3/4.5/6/9/12 мм;</li>
-<li>Розмір машинки: 19 х 6 х 4 см;</li>
-<li>Вага: 314 гам.</li>
-</ul>
-<p><strong>Комплектація:</strong></p>
-<ul>
-<li>Машинка для стрижки<span>&nbsp;</span><strong>VGR V-682</strong>;</li>
-<li>Підставка-зарядна станція;</li>
-<li>Масло для змащування лез;</li>
-<li>Щітка для очищення;</li>
-<li>Насадки - 6 штук різної довжини;</li>
-<li>USB кабель для заряджання (дає можливість заряджати прилад від прикурювача або Power Bank);</li>
-<li>Інструкція (англійською мовою);</li>
-<li>Фірмова заводська упаковка.</li>
-</ul>]]></description>
-        <keyword>Професійна бездротова машинка</keyword>
-        <keyword>Профессиональная беспроводная машинка</keyword>
-        <keyword>Професійна бездротова машинка для стрижки VGR</keyword>
-        <keyword>Профессиональная беспроводная машинка для стрижки</keyword>
-        <keyword>Професійна бездротова машинка для стрижки</keyword>
-        <keyword>Профессиональная беспроводная</keyword>
-        <keyword>Професійна бездротова</keyword>
-        <keyword>Профессиональная беспроводная машинка vgr</keyword>
-        <keyword>Професійна бездротова машинка vgr</keyword>
-        <keyword>Профессиональная беспроводная vgr</keyword>
-        <keywords>Професійна бездротова машинка, Профессиональная беспроводная машинка, Професійна бездротова машинка для стрижки VGR, Профессиональная беспроводная машинка для стрижки, Професійна бездротова машинка для стрижки, Профессиональная беспроводная, Професійна бездротова, Профессиональная беспроводная машинка vgr, Професійна бездротова машинка vgr, Профессиональная беспроводная vgr</keywords>
-        <param name="Виробник">VGR</param>
-        <param name="Тип живлення">Акумулятор, Мережа 220 В</param>
-        <param name="Тип приладу">Універсальна машинка для стрижки</param>
-        <param name="Кількість насадок">6</param>
-        <param name="Кількість установок довжини">6</param>
-        <param name="Максимальна довжина підстригання">12</param>
-        <param name="Країна виробник">Китай</param>
-        <param name="Гарантійний термін">6</param>
-        <param name="Стан">Новий</param>
-        <param name="Тример для окантовки">Так</param>
-        <param name="Тип електробритви">роторна</param>
-      </offer>
       <offer id="736716" available="true">
         <name>Тример для стрижки волосся VGR V-886T GOLD 8000RPM 4 насадки</name>
         <categoryId>28290204</categoryId>
@@ -24138,74 +23932,6 @@
         <param name="Тип фонаря">Ручной</param>
         <param name="Цветовая температура">6500K</param>
       </offer>
-      <offer id="483680" available="false">
-        <name>Ліхтар налобний 1804-XPE+COB на акумуляторі, Ліхтар акумуляторний для риболовлі, Ліхтарик налобний потужний</name>
-        <categoryId>150410</categoryId>
-        <price>290</price>
-        <currencyId>UAH</currencyId>
-        <vendorCode>ws72297</vendorCode>
-        <picture>https://www.websklad.biz.ua/storage/50870/e4cuypukyvpavyfavy.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/50875/e4ukpkpyayavf.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/50885/e4uyvypuyeuafyv.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/50890/e4upuyvpukcyvfuyv.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/50902/e4cypavpeyukcyafyv.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/50909/tefgdsgesaffadsfds.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/50916/t4wgtresdads.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/50922/n54eukpvyaeuyvpfvya.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/50933/e4cuypeuyveucaavyf.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/50941/ne4uyvpuyavvyf.jpg</picture>
-        <quantity_in_stock>0</quantity_in_stock>
-        <description><![CDATA[<p>Налобний ліхтар 1804-XPE+COB — це потужний акумуляторний світильник, розроблений спеціально для активних користувачів, які потребують надійного та функціонального освітлення. Пристрій поєднує в собі два типи світлодіодів — XPE і COB, що забезпечує широкий спектр яскравості та режимів роботи, дозволяючи адаптуватися до найрізноманітніших умов. Налобний формат і регульований нахил головки роблять використання комфортним і зручним, звільняючи руки для виконання будь-яких завдань.</p>
-
-<h2>Переваги для користувача</h2>
-<ul>
-<li>Два типи світлодіодів (XPE+COB) забезпечують оптимальне освітлення як у дальню, так і в ближню зону.</li>
-<li>Акумуляторне живлення від одного акумулятора 18650 дозволяє використовувати ліхтар без витрат на батарейки та забезпечує тривалий час роботи.</li>
-<li>Сім режимів роботи, включаючи кілька рівнів яскравості, стробоскоп та сигнал SOS, дають широкий вибір для різних умов і завдань.</li>
-<li>Компактні розміри 85x37x45 мм і легкий пластиковий корпус забезпечують зручність носіння і мінімальне навантаження при тривалій експлуатації.</li>
-<li>Регульований нахил головки до 90 градусів дозволяє направляти світло туди, де він необхідний, підвищуючи ефективність освітлення.</li>
-<li>Комплектація з ременем на голову і USB-microUSB кабелем для заряджання розширює функціональність і комфорт використання.</li>
-</ul>
-
-<h2>Для яких користувачів створений</h2>
-<p>Цей налобний ліхтар ідеально підходить любителям риболовлі, велосипедистам, туристам і всім, хто потребує надійного, потужного та регульованого джерела світла для роботи у темний час доби. Він зручний для завдань з високою динамікою, де важлива свобода рук і надійне освітлення — від рибальських походів, нічних пробіжок до ремонтних робіт та екстрених ситуацій.</p>
-
-<h2>Характеристики</h2>
-<ul>
-<li>Тип пристрою: велосипедний передній ліхтар</li>
-<li>Живлення: акумулятор 18650 (в комплекті)</li>
-<li>Світлодіоди: XPE + COB, 2 шт.</li>
-<li>Режими роботи: 7 (4 для XPE: 100%, 50%, стробоскоп, SOS; 3 для COB: 100%, 50%, стробоскоп)</li>
-<li>Матеріал корпусу: пластик</li>
-<li>Розміри: 85x37x45 мм</li>
-<li>Регулювання кута нахилу головки: до 90 градусів</li>
-<li>Комплектація: ліхтар, ремінь на голову, акумулятор 18650, USB-microUSB кабель</li>
-</ul>]]></description>
-        <keyword>Ліхтар налобний 1804-XPE+COB</keyword>
-        <keyword>Фонарь налобный 1804-XPE+COB</keyword>
-        <keyword>Ліхтар налобний 1804-XPE+COB на акумуляторі</keyword>
-        <keyword>Фонарь налобный 1804-XPE+COB на аккумуляторе</keyword>
-        <keyword>Ліхтар акумуляторний для риболовлі</keyword>
-        <keyword>Фонарь аккумуляторный для рыбалки</keyword>
-        <keyword>Ліхтарик налобний потужний</keyword>
-        <keyword>Фонарик налобный мощный</keyword>
-        <keyword>Ліхтар налобний</keyword>
-        <keyword>Фонарь налобный</keyword>
-        <keywords>Ліхтар налобний 1804-XPE+COB, Фонарь налобный 1804-XPE+COB, Ліхтар налобний 1804-XPE+COB на акумуляторі, Фонарь налобный 1804-XPE+COB на аккумуляторе, Ліхтар акумуляторний для риболовлі, Фонарь аккумуляторный для рыбалки, Ліхтарик налобний потужний, Фонарик налобный мощный, Ліхтар налобний, Фонарь налобный</keywords>
-        <param name="Производитель">Bailong</param>
-        <param name="Тип заряда">Type-C</param>
-        <param name="Цвет">Черный</param>
-        <param name="Страна производитель">Китай</param>
-        <param name="Тип лампы">Светодиодная</param>
-        <param name="Материал корпуса">Металл, Пластик</param>
-        <param name="Дальность светового луча">1000 м</param>
-        <param name="Режимы работы фонаря">Максимальный, Средний, Мигающий</param>
-        <param name="Тип питания">Аккумулятор</param>
-        <param name="Особенности фонаря">Водонепроницаемый, Влагостойкий, Противоударный</param>
-        <param name="Тип фонаря">Налобный</param>
-        <param name="Состояние">Новое</param>
-        <param name="Крепление">Ремешок</param>
-      </offer>
       <offer id="483717" available="true">
         <name>Ліхтар налобний Police BL-6699 (204C), Налобний ліхтарик bailong, Налобний ліхтарик з usb зарядкою</name>
         <categoryId>150410</categoryId>
@@ -24222,7 +23948,7 @@
         <picture>https://www.websklad.biz.ua/storage/47300/4tegrgstrefesd.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/47305/t4ergsdrefdafdsafds.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/47315/4tergdsesdgrgsd.jpg</picture>
-        <quantity_in_stock>2</quantity_in_stock>
+        <quantity_in_stock>1</quantity_in_stock>
         <description><![CDATA[<p>Налобний ліхтар Bailong Police BL 6699 T6 оснащений одним світлодіодом Cree XM-L T6 потужністю 28000W, який забезпечить яскравий світловий потік на дальній відстані (до 300м.). Даний ліхтар на лоб працює від двох акумуляторів 18650 Li-ion. Корпус даної моделі ліхтарика комбінований з металу та пластику, але, не дивлячись на це, корпус ліхтаря досить надійний і міцний.</p>
 <p>Має регульовану головку ліхтаря до 90 градусів. До того ж, слід зазначити, що ліхтар налобний Police 204C (BL-6699) дуже зручно сидить на голові за рахунок розміщення елемента живлення на потилиці, що забезпечує рівномірний розподіл ваги ліхтарика по всій голові. Джерелом живлення є два акумулятори 18650, який входить в комплект поставки. Світлодіодний ліхтар налобний Police 204С (BL-6699) - це відмінний ліхтар з дуже потужним світловим потоком, який знадобиться як у побуті, так і для інших завдань.</p>
 <p><strong>Характеристики налобного ліхтаря Bailong Police BL 6699 T6 (BL 204C T6):</strong></p>
@@ -24393,70 +24119,6 @@
         <param name="Производитель">Bailong</param>
         <param name="Тип заряда">Type-C</param>
         <param name="Цвет">Белый</param>
-        <param name="Страна производитель">Китай</param>
-        <param name="Тип лампы">Светодиодная</param>
-        <param name="Материал корпуса">Металл, Пластик</param>
-        <param name="Дальность светового луча">1000 м</param>
-        <param name="Режимы работы фонаря">Максимальный, Средний, Мигающий</param>
-        <param name="Тип питания">Аккумулятор</param>
-        <param name="Особенности фонаря">Водонепроницаемый, Влагостойкий, Противоударный</param>
-        <param name="Тип фонаря">Налобный</param>
-        <param name="Состояние">Новое</param>
-        <param name="Крепление">Ремешок</param>
-      </offer>
-      <offer id="484602" available="false">
-        <name>Ліхтар налобний WT208 2COB, білий, червоний, Налібний ліхтарик з usb зарядкою, Водонепроникний ліхтарик</name>
-        <categoryId>150410</categoryId>
-        <price>350</price>
-        <currencyId>UAH</currencyId>
-        <vendorCode>ws78628</vendorCode>
-        <picture>https://www.websklad.biz.ua/storage/49904/e4cucufepupk.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/49912/rnuypvaypaypeuyvpya.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/49919/e4cpkeuypeucayv.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/49926/e4cppecuucavyfavy.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/49930/4eupkuepenupy.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/49935/3kcupkypecuavuy.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/49942/e4cuapyvyeukcaucyv.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/49948/kpavypuyfvprivapvayf.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/49956/4eukpkyvapfvy.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/49964/4kupvayyavuyfvvya.jpg</picture>
-        <quantity_in_stock>0</quantity_in_stock>
-        <description><![CDATA[<p>Налобний ліхтар WT208-2COB володіє широким функціоналом і міцним корпусом із пластику, цей ліхтар стане незамінним помічником у різних ситуаціях. Налобний ліхтар WT208-2COB обладнаний двома світлодіодами COB, що забезпечують яскраве та рівномірне світло. Світлодіоди можуть світитися червоним та білим світлом, що робить його універсальним інструментом для освітлення та сигналізації.&nbsp;</p>
-<p>Для меншої помітності на відкритому просторі використовуйте червоне світло для освітлення. Тим самим Ви значною мірою убезпечите себе від виявлення і не привернете до себе додаткової уваги. На відміну від білого, червоне світло менше втомлює зір і видно з меншої відстані, а після вимикання очі швидко звикають до темряви.</p>
-<p>Для живлення використовується вбудований літій-іонний акумулятор, що забезпечує тривалу роботу ліхтаря. Заряджання здійснюється за допомогою кабелю з роз'ємом Type-C, що робить процес заряджання швидким та зручним. Однією з особливостей ліхтаря WT208-2COB є його вологостійкість та пилостійкість, що робить його ідеальним для використання у будь-яких погодних умовах та на різних місцевостях.</p>
-<p>Вбудований магніт та гак дозволяють надійно закріпити ліхтар на металевих поверхнях, освітлюючи робочу зону без необхідності додаткового кріплення. Регульований кут нахилу голови ліхтаря дозволяє настроїти напрям світла відповідно до вимог конкретного завдання, забезпечуючи максимальний комфорт під час використання</p>
-<p><strong>Характеристики:</strong></p>
-<ul>
-<li>Тип пристрою: налобний</li>
-<li>Тип живлення: акумуляторний</li>
-<li>Матеріал:&nbsp;пластик</li>
-<li>Тип діода: COB</li>
-<li>Кількість діодів: 2</li>
-<li>Колір освітлення: білий, червоний</li>
-<li>Кількість режимів роботи: 5&nbsp;</li>
-<li>Живлення: вбудований Li-Ion акумулятор</li>
-<li>Розміри: 60 х 55 мм</li>
-</ul>
-<p><strong>Комплектація:</strong></p>
-<ul>
-<li>Ліхтар</li>
-<li>Кабель для заряджання</li>
-<li>Коробка</li>
-</ul>]]></description>
-        <keyword>Ліхтар налобний WT208</keyword>
-        <keyword>Фонарь налобный WT208</keyword>
-        <keyword>Ліхтар налобний WT208 2COB</keyword>
-        <keyword>Фонарь налобный WT208 2COB</keyword>
-        <keyword>білий</keyword>
-        <keyword>белый</keyword>
-        <keyword>червоний</keyword>
-        <keyword>красный</keyword>
-        <keyword>Налібний ліхтарик з usb зарядкою</keyword>
-        <keyword>Налобный фонарик с usb зарядкой</keyword>
-        <keywords>Ліхтар налобний WT208, Фонарь налобный WT208, Ліхтар налобний WT208 2COB, Фонарь налобный WT208 2COB, білий, белый, червоний, красный, Налібний ліхтарик з usb зарядкою, Налобный фонарик с usb зарядкой</keywords>
-        <param name="Производитель">Bailong</param>
-        <param name="Тип заряда">Type-C</param>
-        <param name="Цвет">Черный</param>
         <param name="Страна производитель">Китай</param>
         <param name="Тип лампы">Светодиодная</param>
         <param name="Материал корпуса">Металл, Пластик</param>
@@ -27816,7 +27478,7 @@
         <picture>https://www.websklad.biz.ua/storage/83792/ekvpkifui.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/83799/kvpiuiaif.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/83808/ervapapivaiu.jpg</picture>
-        <quantity_in_stock>2</quantity_in_stock>
+        <quantity_in_stock>1</quantity_in_stock>
         <description><![CDATA[<p>Ця стильна та зручна машинка для стрижки волосся VGR V-173 3в1 дозволить вам легко та швидко створити доглянутий та модний образ прямо у себе вдома. Акумуляторна функція забезпечить зручність використання без зайвих дротів, а вбудований дисплей дозволить контролювати рівень заряду. Підставка для машинки дозволить вам зручно зберігати її та завжди мати під рукою. Чорно-золотий дизайн додасть вашому інструменту додаткового шику та стане відмінним доповненням до вашого індивідуального стилю. Машинка для стрижки VGR V-173 &ndash; це універсальний триммер, призначений для комплексного догляду за волоссям на голові, обличчі та тілі. Вона забезпечує точність та зручність при створенні різних стилів завдяки своїм універсальним можливостям.</p>
 <p><strong>Переваги:</strong></p>
 <ul>
@@ -32863,7 +32525,7 @@
         <picture>https://www.websklad.biz.ua/storage/53952/3ucyfeufavfafvy.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/53961/e3cuayfvvauvfvy.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/53970/ecufppkeuyavfpv.jpg</picture>
-        <quantity_in_stock>4</quantity_in_stock>
+        <quantity_in_stock>3</quantity_in_stock>
         <description><![CDATA[<p>Крапельна кавоварка Satori SCM-600-PBL стане надійним помічником для ранкового приготування свіжої кави. Завдяки продуманій конструкції та об’єму резервуару на 4–6 чашок (625 мл) ви зможете насолоджуватися ароматним напоєм без зайвих зусиль кожного дня. Електронне керування забезпечує точність і зручність у експлуатації, а мінімалістичний чорний дизайн гармонійно впишеться в будь-яку кухню, підкреслюючи сучасний стиль інтер’єру.</p>
 
 <h2>Ключові переваги</h2>
@@ -33659,7 +33321,7 @@
         <picture>https://www.websklad.biz.ua/storage/95594/kpivkpvrviekv.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/95596/reirvirkrke.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/95599/eirvirr.jpg</picture>
-        <quantity_in_stock>4</quantity_in_stock>
+        <quantity_in_stock>3</quantity_in_stock>
         <description><![CDATA[<p>Кухонний електричний міксер просто незамінний на вашій кухні. Він простий у роботі, але при цьому багатофункціональний. Прилад здатний збити продукт до будь-якої консистенції. Швидкість та якість змішування інгредієнтів залежить від потужності пристрою. За такої потужності ви зможете досить швидко приготувати крем або замісити тісто, налаштувавши пристрій на задану швидкість. Міксер має 5 режимів швидкостей. Також є режим &laquo;Турбо&raquo;, що збиває дуже швидко. Для зручності виконання різних функцій є 2 види насадок &ndash; віночки для збивання та гаки для тіста. Змінити їх можна простим натисканням кнопки.</p>
 <p><strong>Режими роботи:</strong></p>
 <p>1 : Для змішування сухих компонентів з рідинами, складання збитих яєчних білків і вершків у суміші, перемішування гравій, соусів та овочів-овочів<br />2 : Для змішування тортів, пудингів Для використання гачків при змішуванні тіста або більш важких тістечок міксів<br />3 : Для збивання крему, яєчних білків або цілих яєць</p>
@@ -33925,7 +33587,7 @@
         <picture>https://www.websklad.biz.ua/storage/62549/rgsdgdsagsdafsa.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/62553/dfgsdgdsas.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/62556/hrsdfgsadgsads.jpg</picture>
-        <quantity_in_stock>5</quantity_in_stock>
+        <quantity_in_stock>3</quantity_in_stock>
         <description><![CDATA[<p><strong>Щодня ми досить багато часу проводимо на кухні.</n></strong>Ми хочемо порадувати близьких смачними та корисними стравами.</p>
 <p><strong>Особливості:</strong></p>
 <ul>
@@ -35883,7 +35545,7 @@
         <picture>https://www.websklad.biz.ua/storage/83110/htsdfhrdshd.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/83115/jrthshdrd.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/83123/trhdhdshsdh.jpg</picture>
-        <quantity_in_stock>3</quantity_in_stock>
+        <quantity_in_stock>2</quantity_in_stock>
         <description><![CDATA[<p>Дорожній фен VGR V-432 - це стильний та функціональний інструмент для укладання волосся, створений для досягнення професійних результатів не виходячи з дому. Він<strong>обладнаний складною ручкою</strong>, що робить його компактним і зручним для зберігання та транспортування.</p>
 <p>З потужністю 1000 Вт та концентратором фен<strong>забезпечує швидке сушіння волосся</strong>, надання їм об'єму без перегрівання пасм. Два режими роботи дозволяють вибрати оптимальну температуру та швидкість повітряного потоку залежно від типу волосся та бажаного результату.</p>
 <h2><strong>Особливості:</strong></h2>
@@ -36286,7 +35948,7 @@
         <picture>https://www.websklad.biz.ua/storage/1063/5htdgjdsfgsrad.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/1064/5htgdsfjntsgradr.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/1065/5hrdfsjtdshjrtsrdf.jpg</picture>
-        <quantity_in_stock>4</quantity_in_stock>
+        <quantity_in_stock>3</quantity_in_stock>
         <description><![CDATA[<p>Кухонні ваги Domotec SF-400 призначені для зважування як маленьких предметів і сипких речовин, так і різноманітних матеріалів до 10 кг. Ці ваги незамінні на будь-якій кухні. Універсальні Кухонні ваги зважують із високою точністю &ndash; до 1 м. Коректно працюють за температури навколишнього повітря від 0 до 30 градусів Цельсія. Терези досить компактні і не займуть багато місця. Живлення: 2 батареї АА (у комплекті).</p>
 <p><strong>Характеристики:</strong></p>
 <ul>
@@ -37038,66 +36700,6 @@
         <param name="Тип питания">Сеть 220 В</param>
         <param name="Производитель">Без бренда</param>
       </offer>
-      <offer id="582999" available="false">
-        <name>Кавоварка гейзерна з нержавіючої сталі UNIQUE UN-1912 270 мл, Гейзерна кавоварка 3 чашки</name>
-        <categoryId>638</categoryId>
-        <price>420</price>
-        <currencyId>UAH</currencyId>
-        <vendorCode>ws23743</vendorCode>
-        <picture>https://www.websklad.biz.ua/storage/74543/jghfbdsgsfsd.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/74551/jthfdhrdgsfse.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/74558/hdfsfgdsasdd.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/74564/hrfgrgdsa.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/74573/hdfssdgsdsd.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/74579/hdffdgsdassd.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/74585/gfdhdfgfdgsd.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/74593/hrdfbdfgds.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/74600/jthfhgdgfsd.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/74608/htdfhgdfgsa.jpg</picture>
-        <quantity_in_stock>0</quantity_in_stock>
-        <description><![CDATA[<p>Гейзерна кавоварка UNIQUE UN-1912 KP1-6 — це надійний пристрій для домашнього або офісного використання, що дозволяє швидко і ефективно приготувати 6 чашок ароматної кави. Завдяки продуманій конструкції й використанню технічно вдосконалених матеріалів, ця кавоварка гарантує рівномірне заварювання та насичений смак кожної порції.</p>
-
-<h2>Що ви отримуєте</h2>
-<ul>
-<li>Шість чашок одночасно — ідеальний обсяг для сімейного сніданку або зустрічі з друзями.</li>
-<li>Тривалий термін служби завдяки міцному корпусу з алюмінієвого сплаву, стійкого до температурних перепадів та механічних навантажень.</li>
-<li>Простота очищення: кавоварка підходить для миття в посудомийній машині, що знижує час догляду і зберігає прилад чистим без зайвих зусиль.</li>
-<li>Рівномірне заварювання кави – завдяки гейзерному принципу вода під тиском проходить через фільтр з молотою кавою, витягаючи максимум смакових ноток.</li>
-<li>Легкість у експлуатації: конструкція складається з трьох відсіків, що забезпечують чіткий і зручний процес приготування.</li>
-</ul>
-
-<h2>Для кого буде найкращим вибором</h2>
-<p>Ця гейзерна кавоварка підійде тим, хто цінує класичний метод приготування кави без складнощів автоматичних кавомашин. Вона ідеальна для тих, хто хоче готувати ароматний підйомний напій для кількох осіб одним циклом, будь то сім’я, невелика офісна команда або компанія друзів. Також цей пристрій приверне увагу тих, хто шукає довговічний і простий у догляді пристрій з традиційним металевим дизайном.</p>
-
-<h2>Характеристики</h2>
-<ul>
-<li>Конструкція: гейзерна, складається з трьох окремих відсіків — резервуару для води, фільтра для молотої кави та ємності для готового напою.</li>
-<li>Матеріал корпусу: алюмінієвий сплав, що поєднує легкість з міцністю та відмінною теплопровідністю.</li>
-<li>Обсяг приготування: до 6 чашок кави за цикл.</li>
-<li>Колір: класичний сріблястий металевий відтінок.</li>
-<li>Можливість догляду: сумісність з посудомийними машинами для зручного миття.</li>
-</ul>]]></description>
-        <keyword>Кавоварка гейзерна</keyword>
-        <keyword>Кофеварка гейзерная из</keyword>
-        <keyword>Кавоварка гейзерна з нержавіючої сталі UNIQUE</keyword>
-        <keyword>Кофеварка гейзерная из нержавеющей стали UNIQUE</keyword>
-        <keyword>Гейзерна кавоварка 3 чашки</keyword>
-        <keyword>Гейзерная кофеварка 3 чашки</keyword>
-        <keyword>Кавоварка гейзерна з нержавіючої</keyword>
-        <keyword>Кофеварка гейзерная из нержавеющей</keyword>
-        <keyword>Кавоварка гейзерна з нержавіючої сталі</keyword>
-        <keyword>Кофеварка гейзерная из нержавеющей стали</keyword>
-        <keywords>Кавоварка гейзерна, Кофеварка гейзерная из, Кавоварка гейзерна з нержавіючої сталі UNIQUE, Кофеварка гейзерная из нержавеющей стали UNIQUE, Гейзерна кавоварка 3 чашки, Гейзерная кофеварка 3 чашки, Кавоварка гейзерна з нержавіючої, Кофеварка гейзерная из нержавеющей, Кавоварка гейзерна з нержавіючої сталі, Кофеварка гейзерная из нержавеющей стали</keywords>
-        <param name="Производитель">Unique</param>
-        <param name="Цвет корпуса">Серебристый</param>
-        <param name="Объем">0.27</param>
-        <param name="Страна производитель">Китай</param>
-        <param name="Тип используемого кофе">Молотый</param>
-        <param name="Состояние">Новое</param>
-        <param name="Материал корпуса">Алюминий</param>
-        <param name="Тип кофеварки">Гейзерная</param>
-        <param name="Назначение">Бытовое</param>
-      </offer>
       <offer id="603706" available="true">
         <name>Ручний вертикальний відпарювач RAF R.1313B для одягу з мірною чашею для води на 1000 Вт</name>
         <categoryId>63006</categoryId>
@@ -37163,7 +36765,7 @@
         <param name="Страна производитель">Китай</param>
         <param name="Регулировка силы пара">Да</param>
       </offer>
-      <offer id="654956" available="true">
+      <offer id="654956" available="false">
         <name>Кавомолка RAF R-7113 потужна роторна, електричний подрібнювач, з нержавіючої сталі 150 Вт</name>
         <categoryId>6300401</categoryId>
         <price>360</price>
@@ -37178,7 +36780,7 @@
         <picture>https://www.websklad.biz.ua/storage/75507/dfgsdgsdgsa.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/75517/hdfgdsgsdgsase.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/75526/euyvpvyfpkfpkufpuy.jpg</picture>
-        <quantity_in_stock>1</quantity_in_stock>
+        <quantity_in_stock>0</quantity_in_stock>
         <description><![CDATA[<p><strong>Завдяки кавомолці електричної RAF</strong>, Ви зможете за лічені хвилини перемолоти кавові зерна для подальшого приготування ароматної кави.</p>
 <p>Представлений пристрій стане справжньою знахідкою для любителів кави, які не хочуть задовольнятися розчинною кавою. Крім кавових зерен, прилад можна використовувати для подрібнення рису, шоколаду, бобів, горіхів, спецій та іншого насіння.</p>
 <p>Кавомолка RAF за лічені секунди подрібнить кавові зерна і дасть можливість насолодитися ароматною ранковою кавою.</p>
@@ -38546,7 +38148,7 @@
         <picture>https://www.websklad.biz.ua/storage/68746/eupivkivpivfvi.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/68753/hrgfrdsfhrasr.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/68760/hrghdfhdfgrsdgdf.jpg</picture>
-        <quantity_in_stock>5</quantity_in_stock>
+        <quantity_in_stock>1</quantity_in_stock>
         <description><![CDATA[<p><span><b>Портативний акумуляторний душ Portable shower Portable shower -&nbsp;</b>пристрій для тих, хто багато подорожує. Чи любите відпочинок на природі, в кемпінгах, чи доводиться багато часу проводити в поїздках на авто у зв'язку з роботою? Душ портативний автономний на акумуляторі допоможе вам мати доступ до базових гігієнічних процедур незалежно від вашої віддаленості від цивілізації. Все, що вам потрібно - це ємність з водою. У комплекті з душем ви знайдете все необхідне для комфортного використання. Він оснащений насосом і акумулятором ємністю 2200mAh, що забезпечує приблизно 35 хвилин роботи при повному заряді.
 <p><span><b>Окрім подорожей, душ портативний автономний на акумуляторі буде корисним у багатьох інших ситуаціях, наприклад:</b></span></p>
 <ul>
@@ -39121,7 +38723,7 @@
         <picture>https://www.websklad.biz.ua/storage/102850/pyvvpyvfpypyfyfa.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/102855/pkvypyvfpuypf.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/102857/ghrdfsgdfgsasdafs.jpg</picture>
-        <quantity_in_stock>2</quantity_in_stock>
+        <quantity_in_stock>1</quantity_in_stock>
         <description><![CDATA[<p>Мясорубка Rainberg RB-2319 потужністю 3000 Вт — професійний кухонний пристрій, призначений для ефективного та різноманітного приготування фаршу в домашніх умовах. Ця модель поєднує в собі надійність та функціональність, забезпечуючи швидку переробку м’яса різних видів, риби, овочів і грибів. Висока потужність мотору гарантує стабільну роботу при великих навантаженнях, а оновлений дизайн і продумані аксесуари дозволяють оптимізувати процес подрібнення продуктів і розширюють можливості домашньої кулінарії.</p>
 
 <h2>Головні переваги моделі</h2>
@@ -41890,68 +41492,6 @@
         <param name="Країна виробник">Китай</param>
         <param name="Гарантійний термін">6</param>
         <param name="Стан">Новий</param>
-      </offer>
-      <offer id="809485" available="false">
-        <name>Портативна акустична колонка ZXX-9900 з 2 мікрофонами динаміки 2х10 дюймів</name>
-        <categoryId>6370605</categoryId>
-        <price>10700</price>
-        <currencyId>UAH</currencyId>
-        <vendorCode>ws16167</vendorCode>
-        <picture>https://www.websklad.biz.ua/storage/109000/rekavipkivfpkivvfpfvipikfpi.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/109001/pkvafpkivfpufpukifpuif.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/109002/revaipkivfipifpifpiuk.jpg</picture>
-        <quantity_in_stock>0</quantity_in_stock>
-        <description><![CDATA[<p>Портативна колонка ZXX-9900 поєднує потужний звук та безліч сучасних функцій, забезпечуючи зручність експлуатації та широкі можливості для прослуховування музики та організації караоке. Ця модель підходить для будь-яких умов — від домашнього використання до виїзних вечірок, надаючи насичене звучання та просте керування.</p>
-
-<h2>Що робить цю модель особливою</h2>
-<ul>
-<li>Два динаміка діаметром 10 дюймів забезпечують глибину басів та широкий частотний діапазон від 50 до 18 000 Гц, що гарантує якісне та насичене звучання.</li>
-<li>Підтримка Bluetooth версій 4.2–5.0 з радіусом дії до 15 метрів дозволяє надійно підключатися до аудіопристроїв без дротів.</li>
-<li>Можливість відтворення аудіо з USB-накопичувачів та карт пам'яті microSD (TF) розширює вибір джерел звуку.</li>
-<li>Вбудований FM-радіоприймач з автопошуком охоплює діапазон 88–108 МГц, забезпечуючи доступ до улюблених радіостанцій без додаткових пристроїв.</li>
-<li>Технологія TWS дозволяє об'єднати дві колонки, створюючи об'ємний стереозвук для яскравішого музичного враження.</li>
-<li>Два мікрофонні входи (6.3 мм) та комплект бездротових мікрофонів перетворюють колонку на професійне караоке-обладнання з ефектами реверберації та луни.</li>
-<li>RGB LED-підсвічування зі світломузикою створює динамічну атмосферу, підкреслюючи настрій заходу.</li>
-<li>Функція запису звукового потоку (REC) дозволяє зберігати виступи та створювати власні аудіозаписи для подальшого використання.</li>
-<li>Пульт дистанційного керування спрощує налаштування та перемикання режимів на відстані.</li>
-</ul>
-
-<h2>Практичне використання</h2>
-<p>Портативна колонка ZXX-9900 стане незамінним помічником як у повсякденному побуті, так і на урочистостях будь-якого масштабу. У домашніх умовах вона виконає роль потужної музичної системи, здатної наповнити кімнату чистим і глибоким звуком. Завдяки функції караоке з двома мікрофонними входами та вбудованими ефектами реверберації та луни, вона відмінно підійде для вокальних розваг та створення святкової атмосфери. Для вуличних заходів та вечірок колонка забезпечить стабільне відтворення за допомогою Bluetooth, дозволить слухати радіо та підключати зовнішній накопичувач із улюбленою музикою. Компактність та автономність роблять її зручною для використання поза домом — на пікніках, фестивалях та корпоративних подіях.</p>
-
-<h2>Характеристики</h2>
-<ul>
-<li>Тип: портативна акустична колонка</li>
-<li>Модель: ZXX-9900</li>
-<li>Пікова потужність: до 80 Вт</li>
-<li>Два динаміки по 10 дюймів</li>
-<li>Частотний діапазон: 50–18 000 Гц</li>
-<li>Bluetooth версії 4.2–5.0, радіус дії до 15 метрів</li>
-<li>Інтерфейси: Bluetooth, USB, TF (microSD), AUX 3.5 мм</li>
-<li>FM-радіо з автопошуком, діапазон 88–108 МГц</li>
-<li>Технологія TWS для стереозв'язку двох колонок</li>
-<li>Два мікрофонні входи 6.3 мм з ефектами луни та реверберації</li>
-<li>Вбудований еквалайзер із встановленими режимами та регулюванням звуку</li>
-<li>Запис звуку (REC) на зовнішній носій</li>
-<li>LED-дисплей та RGB</li>
-</ul>]]></description>
-        <keyword>Портативна акустична колонка</keyword>
-        <keyword>Портативная акустическая колонка</keyword>
-        <keyword>Портативна акустична колонка ZXX-9900</keyword>
-        <keyword>Портативная акустическая колонка ZXX-9900</keyword>
-        <keyword>Портативна акустична</keyword>
-        <keyword>Портативная акустическая</keyword>
-        <keyword>Портативна акустична колонка kronos</keyword>
-        <keyword>Портативная акустическая колонка kronos</keyword>
-        <keyword>Портативна акустична kronos</keyword>
-        <keyword>Портативная акустическая kronos</keyword>
-        <keywords>Портативна акустична колонка, Портативная акустическая колонка, Портативна акустична колонка ZXX-9900, Портативная акустическая колонка ZXX-9900, Портативна акустична, Портативная акустическая, Портативна акустична колонка kronos, Портативная акустическая колонка kronos, Портативна акустична kronos, Портативная акустическая kronos</keywords>
-        <param name="Виробник">Kronos</param>
-        <param name="Країна виробник">Китай</param>
-        <param name="Інтерфейси">USB, AUX-вхід</param>
-        <param name="Колір корпусу">Чорний</param>
-        <param name="Стан">Новий</param>
-        <param name="Час автономної роботи">5</param>
       </offer>
       <offer id="697149" available="true">
         <name>Електрична млинець Domotec MS-5209B</name>

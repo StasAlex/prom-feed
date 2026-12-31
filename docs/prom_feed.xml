@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<yml_catalog date="2026-12-30 12:39">
+<yml_catalog date="2026-12-31 12:56">
   <shop>
     <name>Top Sale Ukraine</name>
     <company>Top Sale Ukraine</company>
@@ -65,7 +65,6 @@
       <category id="64302">Кухонні комбайни та подрібнювачі</category>
       <category id="64306">Фритюрниці</category>
       <category id="71109">Повербанки</category>
-      <category id="721">Смарт-годинники</category>
     </categories>
     <offers>
       <offer id="6583" available="false">
@@ -485,7 +484,7 @@
         <picture>https://www.websklad.biz.ua/storage/5510/e4uiavapkeivapfuiavfiv.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/5516/uaviuckjukifvaiv.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/5522/4kcaivevfavavi.jpg</picture>
-        <quantity_in_stock>3</quantity_in_stock>
+        <quantity_in_stock>1</quantity_in_stock>
         <description><![CDATA[<p>Електробритва Gm-598 &ndash; це елегантна та стильна сучасна модель з ергономічним дизайном, який робить її простою та комфортною у використанні. Бритва стане ідеальним рішенням для чоловіків, які приділяють належну увагу своєму зовнішньому вигляду.</p>
 <p>Бритва забезпечує швидке та якісне гоління без подразнення та порізів. Головки бритви виготовлені за спеціальною технологією, за якої кожна головка найбільш щільно прилягає до шкіри, абсолютно точно повторюючи контури обличчя та шиї, забезпечуючи ідеальний результат гоління.</p>
 <p>Супертонка сітка електробритви виготовлена із міцної зносостійкої сталі. Все це робить процес гоління максимально легким, а результат &ndash; якісним.</p>
@@ -1371,7 +1370,7 @@
         <param name="Страна производитель">Китай</param>
         <param name="Состояние">Новое</param>
       </offer>
-      <offer id="159976" available="false">
+      <offer id="159976" available="true">
         <name>Тактичний Ліхтар Bailong BL-1831 T6 Police, надпотужний ліхтарик, ліхтарик із зарядкою від USB</name>
         <categoryId>150410</categoryId>
         <price>360</price>
@@ -1387,7 +1386,7 @@
         <picture>https://www.websklad.biz.ua/storage/15984/rkvypkyvpuyfp.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/15992/rekvapkypfuy-1.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/16002/rekvpuyfvyfuyfpy.jpg</picture>
-        <quantity_in_stock>0</quantity_in_stock>
+        <quantity_in_stock>1</quantity_in_stock>
         <description><![CDATA[<p>Супер яскравий ліхтар Police BL-1831-T6. Усередині знаходиться дуже потужний світлодіод фірми СREE Т6. Потужність світлового потоку даного світлодіода 1200 lumen !!! </p>
 <p>Ліхтар BL-1831 T6 має 5 режимів роботи: Турбо, Середній, Економ рівні яскравості, режим Стробоскоп (аварійне миготливе світло) та режим SOS. Направивши ліхтар у небо у режимі Стробоскоп або SOS, сторонній спостерігач зможе побачити промінь світла у радіусі 1000 метрів. Перемикання режимів здійснюється підлогою натисканням силіконової кнопки включення, яка знаходиться біля основи головки ліхтаря.</p>
 <p>Масштабування від 1 до 2000х здійснюється легким рухом однієї руки. Фокус променя змінюється висуванням головної частини ліхтаря від основи перед. Фокусувальна лінза дає можливість змінювати кут розсіювання світла від широкої плями до вузькоспрямованого променя.</p>
@@ -1800,7 +1799,7 @@
         <param name="Тип элементов питания">2 AA</param>
         <param name="Состояние">Новое</param>
       </offer>
-      <offer id="254116" available="true">
+      <offer id="254116" available="false">
         <name>Ручний відпарювач MAGIO MG-333 парогенератор ручний, відпарювач для одягу дорожній, вертикальний</name>
         <categoryId>63006</categoryId>
         <price>1150</price>
@@ -1816,7 +1815,7 @@
         <picture>https://www.websklad.biz.ua/storage/19226/ucfyvyvaukvyf.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/19229/ucfyvkcuyfv.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/19232/cfyvakkcuyvf.jpg</picture>
-        <quantity_in_stock>1</quantity_in_stock>
+        <quantity_in_stock>0</quantity_in_stock>
         <description><![CDATA[<p>Вертикальний відпарювач MG-333 – це інноваційне рішення для швидкого та безпечного догляду за одягом і текстилем у вашому домі. Завдяки потужному паровому потоку, пристрій не лише ефективно розгладжує складки, а й очищує тканини від бактерій, забезпечуючи гігієнічну обробку без ризику їх пошкодження. Цей відпарювач працює виключно паром, що робить його безпечним для будь-яких видів текстилю, включаючи делікатні та капризні матеріали.</p>
 
 <h2>Що ви отримуєте</h2>
@@ -2331,69 +2330,6 @@
         <param name="Тип управления">Механическое</param>
         <param name="Количество скоростей">1</param>
       </offer>
-      <offer id="254789" available="false">
-        <name>Відпарювач портативний SeaBreeze SB-001, парова щітка відпарювач, компактний White</name>
-        <categoryId>63006</categoryId>
-        <price>1150</price>
-        <currencyId>UAH</currencyId>
-        <vendorCode>ws51235</vendorCode>
-        <picture>https://www.websklad.biz.ua/storage/19776/radferwdas.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/19780/weasdfrwdasz.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/19789/rwasdfrwasd-1.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/19794/wadsfvferasdf.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/19801/ewdsaferwdas.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/19808/rwadsfferads.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/19815/rweadsfferasd.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/19823/ewadsferwasd.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/19831/rwdsffferwdas.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/19837/r3wdfsfferasd.jpg</picture>
-        <quantity_in_stock>0</quantity_in_stock>
-        <description><![CDATA[<p>Отпарювач SeaBreeze SB-001 – це компактний і зручний помічник для швидкого освіження та розправлення будь-яких текстильних виробів. Його потужність і ергономічність роблять процес видалення складок легким і ефективним, незалежно від вашого місця перебування. Завдяки портативному формату і простому керуванню, SeaBreeze SB-001 забезпечує безперебійну парову обробку, яка зберігає структуру тканини та продовжує термін її експлуатації.</p>
-
-<h2>Що ви отримуєте</h2>
-<ul>
-<li>Швидке і якісне розгладження складок без прасувальної дошки</li>
-<li>Зручність використання в домашніх умовах та в дорозі завдяки легкій вазі і компактним розмірам</li>
-<li>Інтуїтивне керування однією кнопкою, що робить процес комфортним навіть для початківців</li>
-<li>Прозорий резервуар об’ємом 110 мл для контролю рівня води без необхідності знімати ємність</li>
-<li>Постійна подача пари потужністю 17 г/хв для ефективної обробки тканин різної щільності</li>
-<li>Достатня довжина шнура (160 см) для зручної роботи без обмежень рухливості</li>
-<li>Розігрів менш ніж за 30 секунд забезпечує миттєву готовність пристрою до роботи</li>
-</ul>
-
-<h2>Практичне використання</h2>
-<p>SeaBreeze SB-001 – ідеальне рішення для тих, хто цінує свій час та комфорт. Його портативність дозволяє брати відпарювач у відрядження, подорожі або на відпочинок, забезпечуючи швидке видалення складок на сорочках, блузах, сукнях, костюмах та навіть на делікатних тканинах, які не рекомендується гладити праскою. Компактні розміри пристрою дозволяють використовувати його у вузьких просторах або вертикально, розвішуючи одяг на вішалці. Завдяки ергономічній формі він зручно лягає в руку, що зменшує втому при тривалій роботі.</p>
-
-<h2>Характеристики</h2>
-<ul>
-<li>Потужність: 800 Вт – забезпечує ефективне генерування пари</li>
-<li>Час нагріву: 25 секунд – швидка готовність до роботи</li>
-<li>Постійна подача пари: 17 г/хв – оптимальна кількість пари для роботи з різними тканинами</li>
-<li>Об’єм резервуару: 110 мл, прозорий – контроль обсягу води в режимі реального часу</li>
-<li>Управління: одна кнопка – простота та зручність</li>
-<li>Довжина кабелю живлення: 160 см – достатній радіус дії</li>
-<li>Розміри: 21x9x9 см – ергономічна компактність для зручного транспортування</li>
-</ul>]]></description>
-        <keyword>Відпарювач портативний SeaBreeze</keyword>
-        <keyword>Отпариватель портативный SeaBreeze</keyword>
-        <keyword>Відпарювач портативний SeaBreeze SB-001</keyword>
-        <keyword>Отпариватель портативный SeaBreeze SB-001</keyword>
-        <keyword>парова щітка відпарювач</keyword>
-        <keyword>отпариватель паровая щетка</keyword>
-        <keyword>компактний White</keyword>
-        <keyword>компактный White</keyword>
-        <keyword>Відпарювач портативний</keyword>
-        <keyword>Отпариватель портативный</keyword>
-        <keywords>Відпарювач портативний SeaBreeze, Отпариватель портативный SeaBreeze, Відпарювач портативний SeaBreeze SB-001, Отпариватель портативный SeaBreeze SB-001, парова щітка відпарювач, отпариватель паровая щетка, компактний White, компактный White, Відпарювач портативний, Отпариватель портативный</keywords>
-        <param name="Производитель">Sea breeze</param>
-        <param name="Потребляемая мощность">800</param>
-        <param name="Цвет корпуса">Белый</param>
-        <param name="Объем котла (бака для воды)">0.32</param>
-        <param name="Тип управления">Механическое</param>
-        <param name="Состояние">Новое</param>
-        <param name="Страна производитель">Китай</param>
-        <param name="Регулировка силы пара">Да</param>
-      </offer>
       <offer id="254841" available="true">
         <name>Кавомолка Suntera SCG-601B 200 Вт, кавомолка потужна, кавомолка електрична, подрібнювач кавових зерен</name>
         <categoryId>6300401</categoryId>
@@ -2756,7 +2692,7 @@
         <picture>https://www.websklad.biz.ua/storage/25988/eqwdasfdrewad.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/25994/3ewrfst4r3wea.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/26001/r3eqwfr3ewdas.jpg</picture>
-        <quantity_in_stock>2</quantity_in_stock>
+        <quantity_in_stock>1</quantity_in_stock>
         <description><![CDATA[<p>Новинка від виробника Rainberg - компактна, надійна, потужна електрична м'ясорубка RB-679 із функцією придушення шуму. Потужність 3000 Ватт. Здатна перемолоти м'ясо, рибу, овочі, а також приготує сік або морс, домашні ковбаски та таксі.</p>
 <p>Тип м'ясорубки - шнековий.</p>
 <p>Модель оснащена функцією "реверс" для запобігання ущільненню продуктів усередині м'ясорубки.</p>
@@ -9068,7 +9004,7 @@
         <param name="Страна-производитель товара">Китай</param>
         <param name="Тип аккумулятора">Li-Ion</param>
       </offer>
-      <offer id="559618" available="false">
+      <offer id="559618" available="true">
         <name>Акумуляторна чоловіча електробритва VGR V-352 для гоління бороди та вусів шейвер для ідеальної гладкості</name>
         <categoryId>3314</categoryId>
         <price>980</price>
@@ -9084,7 +9020,7 @@
         <picture>https://www.websklad.biz.ua/storage/65690/4eupivarkavipekp.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/65697/4eupivarkvaireiprva.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/65702/pvifpvifpivpifp.jpg</picture>
-        <quantity_in_stock>0</quantity_in_stock>
+        <quantity_in_stock>1</quantity_in_stock>
         <description><![CDATA[<p><strong>Електроритва VGR V-352</strong><span>&nbsp;</span>&ndash; це інструмент, який ідеально підходить як для гоління, так і для стрижки волосся &laquo;під нуль&raquo;. Незамінна річ для будь-якого перукаря, майстра чи барбера. А також відмінний інструмент для гоління у домашніх умовах. Модель виконана в прозорому корпусі в закругленому дизайні, приголомшливій ергономіці та чудовому функціоналі.</p>
 <p>Особливістю шейвера є наявність двох сіток, що голять, що забезпечує чистий зріз волосся, немов бритвою-верстатом. Сітки, що голять, рухливі, що дозволить не тільки регулювати момент натискання, але й забезпечить чітке повторення контурів обличчя або голови для максимально якісного результату. Завдяки сучасному мотору із частотою коливань 7500 об/хв, зріз волосся буде дуже чистим.</p>
 <p>Головка для гоління складається з двох сіток та двох ножів. Сітки виготовлені з титанової фольги та є гіпоалергенними. Сітка-картридж легко змінюється за необхідності. Ножі незалежні та рухаються асинхронно, що значно покращує ефективність гоління. При необхідності ножі також можуть бути замінені.</p>
@@ -11150,7 +11086,7 @@
         <picture>https://www.websklad.biz.ua/storage/73938/hrdgsdagsags.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/73942/hdfsgfsdads.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/73946/hdsffdsgsdaes.jpg</picture>
-        <quantity_in_stock>1</quantity_in_stock>
+        <quantity_in_stock>2</quantity_in_stock>
         <description><![CDATA[<p><strong>Тример для стрижки волосся RAF&nbsp;</strong>- це портативний пристрій, який використовується для стрижки волосся в різних зонах: таких як волосся на голові, борода, вуса, брови або волосся навколо вух. Тример &nbsp;має невеликий розмір і легку вагу, що робить його зручним для використання як в повсякденному житті так і в дорозі або подорожі.</p>
 <p>Надзвичайно<strong><span>&nbsp;</span>зручний та портативний</strong>, має незвичайно привабливий дизайн.&nbsp; Підходить для догляду за будь якою частиною тіла.</p>
 <p>Справляється навіть з самим густим волоссям та що не менш важливо не висмикує волосся а рівномірно стригає його.</p>
@@ -14688,7 +14624,7 @@
         <param name="Страна производитель">Китай</param>
         <param name="Состояние">Новое</param>
       </offer>
-      <offer id="634456" available="false">
+      <offer id="634456" available="true">
         <name>Bluetooth-колонка TG396 Black</name>
         <categoryId>6371101</categoryId>
         <price>690</price>
@@ -14704,7 +14640,7 @@
         <picture>https://www.websklad.biz.ua/storage/83093/rekvaypkyvpyf.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/83099/revaypkypyvvy.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/83108/rkuvpkvypyfyuv.jpg</picture>
-        <quantity_in_stock>0</quantity_in_stock>
+        <quantity_in_stock>2</quantity_in_stock>
         <description><![CDATA[<p>Шукаєте компактну бездротову колонку, що здатна забезпечити якісний звук, тривалу автономність та практичність у повсякденному використанні? Представляємо Bluetooth-колонку з сучасною версією Bluetooth 5.3, яка стане незамінним супутником для любителів музики, подорожей і активного відпочинку. Завдяки широкому функціоналу, водонепроникному корпусу за стандартом IPX7 та можливості швидкої відповіді на дзвінки ви отримаєте комфортний користувацький досвід в будь-яких умовах.</p>
 
 <h2>Ключові переваги</h2>
@@ -19706,85 +19642,6 @@
         <param name="Тип фонаря">Ручной</param>
         <param name="Цветовая температура">6500K</param>
       </offer>
-      <offer id="109217" available="false">
-        <name>Smart Watch T80S, два браслети, температура тіла, тиск, оксиметр. Колір: синій</name>
-        <categoryId>721</categoryId>
-        <price>630</price>
-        <currencyId>UAH</currencyId>
-        <vendorCode>ws39115</vendorCode>
-        <picture>https://www.websklad.biz.ua/storage/11679/jcufyvakjcujcuyyfyvf.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/11684/kuvafaufvy.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/11688/ufypaucfyvfcj.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/11691/pucfvypucffyyff.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/11696/cvfyvacjfyaujc.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/11699/pucfvyvaufvyyvyf.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/11704/pcufuacfvyvcjvyf.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/11709/cfmpaufvyaufyvf.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/11714/kuayvfuyvfvy.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/11719/kcuvyafkuvafvy.jpg</picture>
-        <quantity_in_stock>0</quantity_in_stock>
-        <description><![CDATA[<p><strong>2 ремінці в комплекті</strong></p>
-<p>Використовує&nbsp;<strong>великий 1,54-дюймовий дисплей</strong>, великі слова, чіткіший, високочутливий сенсорний екран може виконувати різні операції.</p>
-<p>Моніторинг серцевого ритму, режим руху, нагадування інформації, моніторинг сну, <strong>швидкий перегляд різних функцій</strong>&nbsp;і сенсорне керування. З цього моменту починається<strong>&nbsp;розумне життя</strong>.При носінні на руці годинник буде&nbsp;<strong>вимірювати поточну температуру тіла</strong>&nbsp;в режимі&nbsp;<strong>реального часу</strong>. Безперервний вимір температури тіла в <strong>протягом 24 годин</strong>, будьте в курсі свого здоров'я.</p>
-<p>Моніторинг&nbsp;<strong>серцевого ритму та артеріального</strong>&nbsp;тиску в реальному часі дасть вам більш чітке уявлення про ваш фізичний стан.</p>
-<p>Кілька спортивних режимів: ходьба, біг, їзда на велосипеді, скелелазіння і т. д. У кожному режимі можна записувати дані про частоту пульсу, кроки, відстань і калорії</strong>.</p>
-<p>Повідомлення про повідомлення негайно відображатиметься на годиннику та видасть вібрацію, щоб нагадати вам.<br />Моніторинг часу та якості сну.</p>
-<p><strong>Доступні в чорному, сріблястому, рожевому та синьому кольорах</strong></p>
-<p><strong>Характеристики:</strong></p>
-<ul>
-<li>Матеріал корпусу: алюмінієвий сплав</li>
-<li>Екран: 1.54-дюймовий кольоровий екран із сенсорною кнопкою</li>
-<li>Вибір мови при першому завантаженні (є російська)</li>
-<li>Спосіб заряджання: магнітне заряджання</li>
-<li>Акумулятор: 170mAh</li>
-<li>Тип Bluetooth: Bluetooth 4.0</li>
-</ul>
-<p><strong>Основні функції:</strong></p>
-<ul>
-<li>Автоматичне увімкнення екрана під час підняття руки</li>
-<li>Температура тіла</li>
-<li>Час</li>
-<li>Шагомір</li>
-<li>Пульсометр</li>
-<li>Витрата калорій</li>
-<li>Пройдена відстань</li>
-<li>Тиск</li>
-<li>Оксиметр</li>
-<li>Моніторинг сну</li>
-<li>Сповіщення про дзвінки та смс</li>
-<li>Керування плеєром</li>
-<li>Керування камерою</li>
-<li>Синхронізація з прогнозом погоди</li>
-<li>Пошук телефону</li>
-<li>Будильник</li>
-<li>Яскравість екран</li>
-<li>Додаток: FunKeep</li>
-</ul>]]></description>
-        <keyword>Smart Watch T80S</keyword>
-        <keyword>два браслети</keyword>
-        <keyword>два браслета</keyword>
-        <keyword>температура тіла</keyword>
-        <keyword>температура тела</keyword>
-        <keyword>оксиметр</keyword>
-        <keyword>давление</keyword>
-        <keyword>Smart Watch</keyword>
-        <keyword>Smart</keyword>
-        <keyword>Smart Watch T80S умные часы</keyword>
-        <keywords>Smart Watch T80S, два браслети, два браслета, температура тіла, температура тела, оксиметр, давление, Smart Watch, Smart, Smart Watch T80S умные часы</keywords>
-        <param name="Производитель">Smart Watch</param>
-        <param name="Страна производитель">Китай</param>
-        <param name="Тип">Умные часы</param>
-        <param name="Тип дисплея">Цветной</param>
-        <param name="Цвет">Синий</param>
-        <param name="Состояние">Новое</param>
-        <param name="Возрастная группа">Для взрослых</param>
-        <param name="Пол">Унисекс</param>
-        <param name="Тип дисплея">Цветной</param>
-        <param name="Особенности">Пылевлагозащищенный корпус, Ударостойкий корпус, Будильник, Акселерометр, Гироскоп, Пульсометр, Съемный ремешок</param>
-        <param name="Оповещение">Вибрация</param>
-        <param name="Совместимость с">Android, IOS</param>
-        <param name="Материал ремешка">Каучук</param>
-      </offer>
       <offer id="141884" available="false">
         <name>Бездротова машинка Для Стрижки Волосся VGR V-030 Бодігpуммер, підстригальна машинка професійна</name>
         <categoryId>28290204</categoryId>
@@ -20297,7 +20154,7 @@
         <param name="Индикатор нагрева">Да</param>
         <param name="Состояние">Новое</param>
       </offer>
-      <offer id="214790" available="true">
+      <offer id="214790" available="false">
         <name>Фрезер для манікюру та педикюру Drill Pro Nail Drill, 30000 об/хв, фрезер для нігтів White</name>
         <categoryId>161804</categoryId>
         <price>920</price>
@@ -20313,7 +20170,7 @@
         <picture>https://www.websklad.biz.ua/storage/17992/wadsewasd.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/17996/esddwasd.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/18003/qasdd3wasd.jpg</picture>
-        <quantity_in_stock>1</quantity_in_stock>
+        <quantity_in_stock>0</quantity_in_stock>
         <description><![CDATA[<p>Фрезер для манікюру і педикюру Nail Polisher Drill Pro Nail Drill модель ZS-601 призначений для професійної обробки нігтів. Пристрій оснащено потужним мотором з максимальною швидкістю обертання 30000 об/хв, плавним регулюванням швидкості та функцією реверсу. Керувати фрезером можна як вручну, так і за допомогою ножної педалі, що підвищує зручність роботи.</p>
 
 <h2>Практичні переваги</h2>
@@ -21669,7 +21526,7 @@
         <picture>https://www.websklad.biz.ua/storage/22404/grrewadsfsdads.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/22408/rwasdfsersdfad.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/22415/kcfvaypuavyfyv.jpg</picture>
-        <quantity_in_stock>3</quantity_in_stock>
+        <quantity_in_stock>2</quantity_in_stock>
         <description><![CDATA[<p>Серед безлічі кухонних побутових плит на ринку, виділяється інфрачервона електроплита Domotec MS 5842 з потужністю 2000 Вт та практичністю у використанні. Принцип роботи електроплити дуже простий. Він полягає в тому, що інфрачервона електроплита нагріває свою склокерамічну поверхню за допомогою інфрачервоного випромінювання. На верхній панелі плити знаходяться сенсорні кнопки, які забезпечують легке керування.</p>
 <p>На відміну від індукційної плити, інфрачервоної не потрібний спеціальний посуд. Ви можете використовувати будь-який жароміцний посуд з плоским дном. Плита індукційна Domotec MS-5842 зроблена зі склокерамічною панеллю для швидкого розігріву, приготування різноманітних страв і з функцією барбекю. Також є таймер, за допомогою якого ви можете виставляти потрібний час, регулюючи роботу плити. Кнопки керування сенсорні та знаходяться на передній панелі.</p>
 <p>Завдяки сучасному елегантному дизайну, компактним розмірам, простоті та безпеці у використанні, плита стане не тільки незамінним помічником на кухні, а й її стильною прикрасою.</p>
@@ -22552,7 +22409,7 @@
         <param name="Материал">Пластик</param>
         <param name="Состояние">Новое</param>
       </offer>
-      <offer id="345620" available="false">
+      <offer id="345620" available="true">
         <name>Машинка для стрижки волосся VGR V-282 акумуляторна професійна підстригальна LED, 6 насадок</name>
         <categoryId>28290204</categoryId>
         <price>710</price>
@@ -22568,7 +22425,7 @@
         <picture>https://www.websklad.biz.ua/storage/30528/ukvryrkfkavr.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/30541/nkvayokuryvr.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/30549/5ukvyrpvsychrvyva.jpg</picture>
-        <quantity_in_stock>0</quantity_in_stock>
+        <quantity_in_stock>1</quantity_in_stock>
         <description><![CDATA[<p><strong>Могутній роторний двигун</strong>(6400-6900 об/хв) зі збільшеним крутним моментом. VGR V-282 має професійні ножі. Відрізняються своєю твердістю і довговічністю, що дозволяє машинці справлятися з найгустішим і жорстким волоссям.</p>
 <p>Професійна машинка оснащена інноваційним вбудованим Li-Ion акумулятором. Збільшений час автономної роботи до 200 хв.<br /><br /><strong>Ножовий блок моделі розбірний з</strong>&nbsp;вбудованою системою регулювання довжини зрізу волосся в діапазоні&nbsp;<strong>від 0,8 до 2 мм</strong>. За допомогою бокового важеля вибирайте необхідну довжину зрізу та працюйте впевнено без насадок. З такою системою завжди будуть ідеальні переходи без сходинок. Також відмінною особливістю машинки є її маленька вага, яка становить лише 253 г.<br /><br /><strong>Технічні характеристики:</strong></p>
 <ul>
@@ -23794,74 +23651,6 @@
         <param name="Зона использования">Для окантовки; Для бороды и усов; Для головы; Для интимных зон; Для тела</param>
         <param name="Тип аккумулятора">Li-Ion</param>
       </offer>
-      <offer id="482095" available="false">
-        <name>Епілятор жіночий з триммером VGR V-703 5в1 для видалення волосся на тілі акумуляторна пемза масажна насадка</name>
-        <categoryId>3314</categoryId>
-        <price>1090</price>
-        <currencyId>UAH</currencyId>
-        <vendorCode>ws36126</vendorCode>
-        <picture>https://www.websklad.biz.ua/storage/46398/e4cupkcu4epecuaui.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/46406/e4upvapkyvfauyfvy.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/46413/ecupkipakipavi.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/46421/cuipaiikiepirpk.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/46423/3ckupuipuivpauvi.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/46430/ecuikceukippuipfiv.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/46436/e4cipeuiecupuciv.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/46442/e4uippkivuipiav.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/46448/5ekfepucpkfpkeuik.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/46458/4uipvrk.jpg</picture>
-        <quantity_in_stock>0</quantity_in_stock>
-        <description><![CDATA[<p>Багатофункціональний бездротовий епілятор VGR V-703 дозволить вам не тільки комфортно видалити волосся, але й може працювати як масажний прилад та електрична пемза.&nbsp;</p>
-<p><strong>У комплектації є всі необхідні насадки:</strong></p>
-<ul>
-<li>Насадка для епіляції&nbsp;</li>
-<li>Бритвенна насадка</li>
-<li>Електропемза&nbsp;</li>
-<li>Насадка для очищення шкіри</li>
-<li>Масажна насадка для обличчя&nbsp;</li>
-</ul>
-<p>Вологозахист IPX4 дозволяє легко очищати пристрій за допомогою води та використовувати у вологих приміщеннях, не побоюючись пошкодження приладу.&nbsp;</p>
-<p><strong>Особливості VGR V-703:</strong></p>
-<ul>
-<li><strong>Водонепроникний</strong>: водонепроникний корпус епілятора IPX4, легко миється, чиститься та гігієнічний.</li>
-<li><strong>Заряджання через USB</strong>: Епілятор оснащений зарядним кабелем USB для швидкого заряджання в будь-який час і в будь-якому місці.</li>
-<li><strong>Леза з нержавіючої сталі</strong>: леза прецизійно заточені для кращого гоління, не завдаючи шкоди шкірі.</li>
-<li><strong>Живлення від акумулятора</strong>: Епілятор оснащений вбудованим літій-іонним акумулятором ємністю 1400 мАг, який можна використовувати до 200 хвилин після заряджання протягом 2,5 годин.</li>
-<li><strong>Потужний роторний двигун</strong>: електричний епілятор для волосся оснащений потужним двигуном і двома швидкостями. Висока швидкість роботи, тривалий термін служби.</li>
-</ul>
-<p><strong>Характеристики VGR V-703:</strong></p>
-<ul>
-<li>Потужність: 5 Вт</li>
-<li>Водонепроникність: IPX4</li>
-<li>2 швидкості</li>
-<li>Час роботи від акумулятора: 200 хвилин</li>
-<li>Час заряджання акумулятора: 2.5 години</li>
-<li>Ємність акумулятора: 1400 мАч</li>
-<li>Заряджання від USB</li>
-</ul>]]></description>
-        <keyword>Епілятор жіночий</keyword>
-        <keyword>Эпилятор женский</keyword>
-        <keyword>Епілятор жіночий з триммером VGR V-703 5в1</keyword>
-        <keyword>Эпилятор женский с триммером VGR V-703</keyword>
-        <keyword>Епілятор жіночий з триммером</keyword>
-        <keyword>Эпилятор женский с триммером</keyword>
-        <keyword>Епілятор жіночий з триммером VGR</keyword>
-        <keyword>Эпилятор женский с триммером VGR</keyword>
-        <keyword>Епілятор жіночий VGR</keyword>
-        <keyword>Эпилятор женский с VGR</keyword>
-        <keywords>Епілятор жіночий, Эпилятор женский, Епілятор жіночий з триммером VGR V-703 5в1, Эпилятор женский с триммером VGR V-703, Епілятор жіночий з триммером, Эпилятор женский с триммером, Епілятор жіночий з триммером VGR, Эпилятор женский с триммером VGR, Епілятор жіночий VGR, Эпилятор женский с VGR</keywords>
-        <param name="Производитель">VGR</param>
-        <param name="Цвет корпуса">Зеленый</param>
-        <param name="Количество пинцетов">18</param>
-        <param name="Количество насадок">5</param>
-        <param name="Количество скоростей">2</param>
-        <param name="Тип прибора">Эпилятор</param>
-        <param name="Тип питания">Аккумулятор</param>
-        <param name="Тип элементов питания">Li-Ion</param>
-        <param name="Подсветка">Нет</param>
-        <param name="Страна производитель">Китай</param>
-        <param name="Состояние">Новое</param>
-      </offer>
       <offer id="483441" available="true">
         <name>Ручний ліхтар PLD-1812-T6 (red) 1x18650, Водонепроникний ліхтар, Потужний акумуляторний лед ліхтарик</name>
         <categoryId>150410</categoryId>
@@ -24816,7 +24605,7 @@
         <param name="Кріплення">Ремінець</param>
         <param name="Колірна температура">5000K</param>
       </offer>
-      <offer id="581551" available="false">
+      <offer id="581551" available="true">
         <name>Блендер подрібнювач кухонний 1200Вт металева чаша на 2 літри комбайн 2 швидкості</name>
         <categoryId>64301</categoryId>
         <price>600</price>
@@ -24832,7 +24621,7 @@
         <picture>https://www.websklad.biz.ua/storage/73486/kpyvapyvfppvyfpyfpy.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/73494/revayrvayasy.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/73501/reavyravyryvakvy.jpg</picture>
-        <quantity_in_stock>0</quantity_in_stock>
+        <quantity_in_stock>1</quantity_in_stock>
         <description><![CDATA[<p>Подрібнювач металевий 1200Вт Блискавка&ndash; це портативний та багатофункціональний прилад, який поєднує в собі функції подрібнювача, блендера, м'ясорубки та млина. Він призначений для швидкого подрібнення м'яких продуктів (фрукти, перець, соуси, яйця), так і твердих (м'ясо, овочі, зерна кукурудзи, бобові, коріння рослин, кава, боби, рис). Цей комбайн можна використовувати як у домашніх умовах, так і в ресторанах та барах. Подрібнювач металевий 1200Вт Блискавка - підходить для подрібнення фруктів, овочів, м'яса, змішування продуктів, збивання яєць. Також подрібнювач впорається з приготуванням кулінарних страв із ніжною консистенцією, таких як креми, муси, глазурі, пюре, майонези, соуси, паштети чи різноманітне дитяче харчування.</p>
 <p><strong>Переваги:</strong></p>
 <ul>
@@ -25332,7 +25121,7 @@
         <param name="Тип питания">Сеть 220 В</param>
         <param name="Производитель">Без бренда</param>
       </offer>
-      <offer id="605343" available="false">
+      <offer id="605343" available="true">
         <name>Ручний фрезер для нігтів SmartUs CBM-033 для манікюру та педикюру в домашніх умовах Red</name>
         <categoryId>161804</categoryId>
         <price>360</price>
@@ -25348,7 +25137,7 @@
         <picture>https://www.websklad.biz.ua/storage/77997/ekryrevyvkpvy.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/78005/rdgsddsgasd.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/78012/hrdfhsghrgs.jpg</picture>
-        <quantity_in_stock>0</quantity_in_stock>
+        <quantity_in_stock>1</quantity_in_stock>
         <description><![CDATA[<p><strong>Фрезер для манікюру</strong><span>&nbsp;</span>призначений для домашнього застосування, а саме проведення якісної та безпечної процедури манікюру. Головними перевагами використання фрезера для апаратного манікюру є економія часу та зменшення навантаження майстра.<br />Максимальна швидкість обертання мікромотора 20 000 об/хв, при потужності 9 Ватт дозволяє проводити чищення нігтьової арки, обробляти кутикулу та бічні валики.<br />< br />Ручка досить легка, зручно лежить у руці. Вона також захищена від перегріву за рахунок функції обдування, що гарантує тривалість роботи. Тип затискача автоматичний, - утримує насадку і фіксує фрезу, але викликає вібрацію і швидко зношується. та мережевий блок живлення.</p>
 <ul>
 <li><strong>Колір ручки-мікромотора:</strong><span>&nbsp;</span>пастельно-рожевий.</li>
@@ -27345,7 +27134,7 @@
         <picture>https://www.websklad.biz.ua/storage/83160/htsdfdsgdshg.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/83168/resdgdsgrfdsdfhds.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/83174/htdhfdfdsgd.jpg</picture>
-        <quantity_in_stock>4</quantity_in_stock>
+        <quantity_in_stock>3</quantity_in_stock>
         <description><![CDATA[<p>Тример VGR V-299 BLACK у строгому чорному корпусі &mdash; це багатофункціональний пристрій для догляду за бородою, вусами та волоссям, що підходить як для домашнього, так і для професійного використання. Оснащений потужним мотором з частотою обертання до 9000 об/хв та вбудованим акумулятором ємністю 2000 мАг, він забезпечує до 240 хвилин автономної роботи та високу продуктивність при роботі з волоссям різної довжини та щільності. Ергономічний корпус зручно лежить у руці, а міцні матеріали гарантують надійність та довговічність.</p>
 <p>Модель комплектується 4 насадками та підтримує 5 рівнів регулювання швидкості, що дозволяє точно налаштовувати роботу тримера під конкретні завдання &mdash; від точного окантування до догляду за густою бородою. LED-дисплей відображає рівень заряду, поточну швидкість, а також нагадування про необхідність обслуговування, забезпечуючи контроль та зручність у процесі експлуатації. VGR V-299 BLACK &mdash; це поєднання потужності, точності та функціональності в одному стильному та практичному пристрої.</p>
 <h2><strong>Характеристики:</strong></h2>
@@ -28628,7 +28417,7 @@
         <picture>https://www.websklad.biz.ua/storage/101484/rnkvarpvaypyvayuf.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/101487/pkpvypyvfpyfppyf.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/101490/rkvayrakvypvyfpuy.jpg</picture>
-        <quantity_in_stock>2</quantity_in_stock>
+        <quantity_in_stock>1</quantity_in_stock>
         <description><![CDATA[<p><strong>Електричний чайник Adler AD 1295 (SOLIN)</strong>&ndash; з нержавіючої сталі з дисплеєм та регулюванням температури рішення для людей яких температура споживаних напоїв має особливе значення. Такий пристрій дозволить набагато швидше та простіше готувати трав'яні настої чи молочні суміші для малюків.</p>
 <p>Сталеве оздоблення нашого чайника добре виглядає як на сучасній кухні, так і в мінімалістській. Поворотна основа на 360&deg; полегшить поводження з чайником лівшам. Місткість 1,7 літра дозволить приготувати чай, каву або інші напої для всієї родини.</p>
 <p>Нам також не потрібно турбуватися, що гості довго чекають на свій напій. Фільтр проти накипу та нагрівач із високоякісної нержавіючої сталі забезпечать гарний смак приготовлених напоїв та продовжать термін служби пристрою.&nbsp;</p>
@@ -28834,74 +28623,6 @@
         <param name="Режим Турбо">Нет</param>
         <param name="Тип блендера">Погружной</param>
         <param name="Тип управления">Механическое</param>
-      </offer>
-      <offer id="5823" available="false">
-        <name>Епілятор Yes Finishing Touch, депілятор для ніг та бікіні, депілятор для волосся, жіноча бритва для бікіні</name>
-        <categoryId>3314</categoryId>
-        <price>220</price>
-        <currencyId>UAH</currencyId>
-        <vendorCode>ws73898</vendorCode>
-        <picture>https://www.websklad.biz.ua/storage/2433/k3cuvyafuyvfavy.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/2449/kuavyauvyfvy.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/2466/49386558_images_12002064366.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/2509/e4kcuayvfucfyyv.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/2520/k3cuaucayvfyv.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/2532/k3cayvfuayvfvy.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/2540/k3cfayvukavfavyavyf.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/2549/e4cuyafvkucyfvayv.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/2564/49386558_images_12002063814.jpg</picture>
-        <quantity_in_stock>0</quantity_in_stock>
-        <description><![CDATA[<p>Видалення волосся на тілі завдає чимало незручностей &ndash; від витраченого часу до побічних ефектів на кшталт вростання та подразнення. Дівчата пробують один спосіб за іншим, вибираючи менше із зол. На відміну від інших варіантів епілятор&nbsp;<strong>Yes Finishing Touch</strong>&nbsp;є однозначним благом. Користуючись цікавою новинкою, ви легко та швидко усунете рослинність на ногах та інших місцях, не відчувши болю. А нові волоски зростатимуть повільніше, тому наступна процедура відбудеться пізніше, ніж у звичайних обставинах.</p>
-<p>Для забезпечення комфорту та хороших результатів було передбачено особливу конструкцію лез епілятора<span>&nbsp;</span><strong>Yes Finishing Touch</strong>, що виключає пошкодження та допомагає збрити всі волоски до єдиного. За кілька хвилин ви позбавитеся зайвої рослинності на будь-якій ділянці тіла. Хіба це не чудово?</p>
-<p>Для епіляції придумано багато способів, але одні пов'язані з сильним болем, інші не підходять для чутливої шкіри, а треті не надто ефективні. У епілятора <span>&nbsp;</span><strong>Yes Finishing Touch</strong>&nbsp;немає жодного з перерахованих недоліків. У той же час він має переваги.</p>
-<p><strong>Переваги:</strong></p>
-<ul>
-<li>Універсальний та практичний;</li>
-<li>Безпечний і ніжний на найчутливішій шкірі;</li>
-<li>Безболісна епіляція;</li>
-<li>Призначений для використання як чоловікам, так і жінкам;</li>
-<li>Підходить для будь-якого віку;</li>
-<li>Не викликає порізів, шишок або опіків;</li>
-<li>Рекомендований для всіх типів шкіри;</li>
-<li>Підходить для будь-якої ділянки тіла;</li>
-<li>Зручний та простий у використанні;</li>
-<li>Виготовлений із високоміцних та екологічно чистих матеріалів.</li>
-</ul>
-<p><strong>Характеристики:</strong></p>
-<ul>
-<li>Вага: 183 р;</li>
-<li>Розмір упаковки: 23 х 15 х 6 см;</li>
-<li>Повна комплектація;</li>
-<li>Упаковка: картонна коробка;</li>
-<li>Виробник: Китай.</li>
-</ul>
-<p><strong>Комплектація:</strong></p>
-<ul>
-<li>Епілятор із кнопкою включення на корпусі;</li>
-<li>2 насадки з хромованими ґратами;</li>
-<li>Шнур USB;</li>
-<li>Щітка для очищення насадок.</li>
-</ul>]]></description>
-        <keyword>Епілятор Yes Finishing</keyword>
-        <keyword>Эпилятор Yes Finishing</keyword>
-        <keyword>Епілятор Yes Finishing Touch</keyword>
-        <keyword>Эпилятор Yes Finishing Touch</keyword>
-        <keyword>депілятор для ніг та бікіні</keyword>
-        <keyword>депилятор для ног и бикини</keyword>
-        <keyword>депілятор для волосся</keyword>
-        <keyword>депилятор для волос</keyword>
-        <keyword>жіноча бритва для бікіні</keyword>
-        <keyword>женская бритва для бикини</keyword>
-        <keywords>Епілятор Yes Finishing, Эпилятор Yes Finishing, Епілятор Yes Finishing Touch, Эпилятор Yes Finishing Touch, депілятор для ніг та бікіні, депилятор для ног и бикини, депілятор для волосся, депилятор для волос, жіноча бритва для бікіні, женская бритва для бикини</keywords>
-        <param name="Цвет корпуса">Белый</param>
-        <param name="Количество пинцетов">1</param>
-        <param name="Количество насадок">2</param>
-        <param name="Количество скоростей">2</param>
-        <param name="Тип прибора">Эпилятор</param>
-        <param name="Подсветка">Нет</param>
-        <param name="Страна производитель">Китай</param>
-        <param name="Состояние">Новое</param>
-        <param name="Производитель">Без бренда</param>
       </offer>
       <offer id="5840" available="false">
         <name>Тример Gemei GM-3001 для носа та вух, бездротова електробритва, тример для вусів, тример бездротовий</name>
@@ -29364,7 +29085,7 @@
         <param name="Тип фонаря">Ручной</param>
         <param name="Цветовая температура">6500K</param>
       </offer>
-      <offer id="166181" available="true">
+      <offer id="166181" available="false">
         <name>Тактичний ліхтар POLICE BL-X71-P50 Тактичні ліхтарі | Надпотужний ліхтарик</name>
         <categoryId>150410</categoryId>
         <price>540</price>
@@ -29380,7 +29101,7 @@
         <picture>https://www.websklad.biz.ua/storage/11316/tweght5t43wre.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/11325/t4wergth54tweg.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/11334/t4whyy5t4wesfgre.jpg</picture>
-        <quantity_in_stock>1</quantity_in_stock>
+        <quantity_in_stock>0</quantity_in_stock>
         <description><![CDATA[<p>Ліхтар акумуляторний BL-X71-P50 6987 працює в п'яти режимах: 100%, 75%, 50%, режим Стробоскоп (аварійне миготливе світло) та режим SOS. Направивши ліхтар у небо в режимі Стробоскоп або SOS, сторонній спостерігач зможе побачити промінь світла в радіусі 1200 метрів.<br />Zoom (масштабування) здійснюється легким рухом однієї руки. Фокус променя змінюється висуванням головної частини ліхтаря. Лікувальна лінза дозволяє змінювати кут розсіювання світла від широкої плями до вузьконаправленого променя.
 <p><strong>Характеристики:</strong></p>
 <ul>
@@ -30461,7 +30182,7 @@
         <param name="Производитель">Bailong</param>
         <param name="Тип заряда">micro USB</param>
       </offer>
-      <offer id="299259" available="true">
+      <offer id="299259" available="false">
         <name>Ліхтарик налобний м&apos;який акумуляторний XQ-T1C USB з червоними задніми вогнями, ліхтар на голову для риболовлі</name>
         <categoryId>150410</categoryId>
         <price>420</price>
@@ -30477,7 +30198,7 @@
         <picture>https://www.websklad.biz.ua/storage/30500/ujviakucvauia.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/30507/uayvffyvpvy.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/30514/pkcyfvauvfyayvf.jpg</picture>
-        <quantity_in_stock>2</quantity_in_stock>
+        <quantity_in_stock>0</quantity_in_stock>
         <description><![CDATA[<p><span>Налобний ліхтар із USB зарядкою XQ-T1C 26LED - особливість моделі полягає в наявності гнучкого довгого світлодіода. Відсік для акумулятора розташований на потилиці та обладнаний індикатором заряду АКБ. Також на ньому розташовані два габаритні світлодіоди з окремою кнопкою для їх відключення. , на рибалці. Стане незамінним помічником для тих кому потрібне яскраве розсіяне світло на близькій відстані.</span><br /><br /><strong>Переваги:</strong></p>
 <ul>
 <li><span>Яскраве світло, довго світиться на одному заряді;</span></li>
@@ -31247,7 +30968,7 @@
         <param name="Состояние">Новое</param>
         <param name="Тип питания">Сеть 220 В</param>
       </offer>
-      <offer id="366637" available="true">
+      <offer id="366637" available="false">
         <name>Ночник Проектор Астронавт зоряного неба та галактики Космонавт 8 режимів з пультом ДК</name>
         <categoryId>6370701</categoryId>
         <price>600</price>
@@ -31263,7 +30984,7 @@
         <picture>https://www.websklad.biz.ua/storage/31652/rafsgerwfersadf.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/31659/rwasdfsaerewasdfersad.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/31667/rfsdaerfsdgfeasdfads.jpg</picture>
-        <quantity_in_stock>2</quantity_in_stock>
+        <quantity_in_stock>0</quantity_in_stock>
         <description><![CDATA[<p><b>Ночник-проектор Зоряного неба Космонавт</b><span>&nbsp;</span>прекрасний вибір для дитячої кімнати, який створить для дитини астмосферу зоряної Галактики.</p>
 <p>Проектор в образі космонавта покаже вам проекцію звідного неба, а також усієї Галактики.</p>
 <p>Голова космонавта тримається на магнітах, тому її можна повертати у різні боки, а також регулювати руки. Фігурка стійко стоїть на базовій основі під виглядом місячної поверхні.</p>
@@ -32442,75 +32163,6 @@
         <param name="Тип фонаря">Ручной</param>
         <param name="Цветовая температура">6500K</param>
       </offer>
-      <offer id="483672" available="false">
-        <name>Ліхтар налобний акумуляторний KX-215-LED-2COB, світлодіодний налобний ліхтар для нічних прогулянок</name>
-        <categoryId>150410</categoryId>
-        <price>300</price>
-        <currencyId>UAH</currencyId>
-        <vendorCode>ws41364</vendorCode>
-        <picture>https://www.websklad.biz.ua/storage/50769/e4cuyavrrkyvr.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/50777/4avyrkrfykru.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/50785/e4cuavyfuyfauyv.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/50792/uayvkepueupavy.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/50798/e4cupkyacufapvfy.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/50802/ecuypvarku.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/50809/nkvayrkyfauy.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/50824/nukvyarrkeyeo.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/50833/ecuyavrykevyrkyfkkyf.jpg</picture>
-        <picture>https://www.websklad.biz.ua/storage/50839/4nukyfrkavavy.jpg</picture>
-        <quantity_in_stock>0</quantity_in_stock>
-        <description><![CDATA[<p>Ліхтар KX-215-LED+2COB - це передовий освітлювальний пристрій, який поєднує в собі високу яскравість світлодіода та технологію COB для широкого та рівномірного освітлення. Цей налобний ліхтар стане незамінним супутником у ваших пригодах на природі, ремонтних роботах або у разі аварійної ситуації.</p>
-<p><strong>Особливості:</strong></p>
-<ul>
-<li><strong>Потужне освітлення:</strong>&nbsp;Ліхтар оснащений яскравим світлодіодом і двома COB-панелями, що забезпечують приголомшливе освітлення на широкій площі.</li>
-<li><strong>Довгий час роботи:</strong>&nbsp;Працює від одного акумулятора 18650, що забезпечує тривалу автономну роботу без необхідності частої заміни батарейок.</li>
-<li><strong>Зручна зарядка:</strong>&nbsp;Сумісність із кабелем Type-C забезпечує швидке та зручне заряджання ліхтаря без необхідності використання спеціальних адаптерів.</li>
-<li><strong>Регульований кут нахилу:</strong>&nbsp;Можливість регулювання кута нахилу дозволяє налаштувати напрям світла відповідно до ваших потреб.</li>
-</ul>
-<p><strong>Технічні характеристики:</strong></p>
-<ul>
-<li><strong>Тип світлодіода:</strong>&nbsp;LED+2 COB.</li>
-<li><strong>Живлення:</strong>&nbsp;1x18650 акумулятор.</li>
-<li><strong>Заряджання:</strong>&nbsp;Type-C.</li>
-</ul>
-<p><strong>Застосування:</strong></p>
-<p>Ліхтар KX-215-LED+2COB ідеально підходить для:</p>
-<ol>
-<li>Походів та кемпінгу.</li>
-<li>Ремонтних та будівельних робіт.</li>
-<li>Екстренних ситуацій та аварій.</li>
-</ol>
-<p><strong>У комплекті:</strong></p>
-<ol>
-<li>Налобний ліхтар KX-215-LED+2COB.</li>
-<li>Акумулятор 18650.</li>
-<li>Кабель Type-C для заряджання.</li>
-</ol>]]></description>
-        <keyword>Ліхтар налобний акумуляторний</keyword>
-        <keyword>Фонарь налобный аккумуляторный</keyword>
-        <keyword>Ліхтар налобний акумуляторний KX-215-LED-2COB</keyword>
-        <keyword>Фонарь налобный аккумуляторный KX-215-LED-2COB</keyword>
-        <keyword>світлодіодний налобний ліхтар для нічних</keyword>
-        <keyword>Налобный светодиодный фонарь для ночных прогулок</keyword>
-        <keyword>Ліхтар налобний</keyword>
-        <keyword>Фонарь налобный</keyword>
-        <keyword>Bailong</keyword>
-        <keyword>Ліхтар налобний акумуляторний Bailong</keyword>
-        <keywords>Ліхтар налобний акумуляторний, Фонарь налобный аккумуляторный, Ліхтар налобний акумуляторний KX-215-LED-2COB, Фонарь налобный аккумуляторный KX-215-LED-2COB, світлодіодний налобний ліхтар для нічних, Налобный светодиодный фонарь для ночных прогулок, Ліхтар налобний, Фонарь налобный, Bailong, Ліхтар налобний акумуляторний Bailong</keywords>
-        <param name="Производитель">Bailong</param>
-        <param name="Тип заряда">Type-C</param>
-        <param name="Цвет">Черный</param>
-        <param name="Страна производитель">Китай</param>
-        <param name="Тип лампы">Светодиодная</param>
-        <param name="Материал корпуса">Металл, Пластик</param>
-        <param name="Дальность светового луча">1000 м</param>
-        <param name="Режимы работы фонаря">Максимальный, Средний, Мигающий</param>
-        <param name="Тип питания">Аккумулятор</param>
-        <param name="Особенности фонаря">Водонепроницаемый, Влагостойкий, Противоударный</param>
-        <param name="Тип фонаря">Налобный</param>
-        <param name="Состояние">Новое</param>
-        <param name="Крепление">Ремешок</param>
-      </offer>
       <offer id="514626" available="true">
         <name>Кавоварка крапельна Satori SCM-600-PBL 650 Вт, Маленька кавомашина для дому, Маленька кавомашина</name>
         <categoryId>638</categoryId>
@@ -32966,7 +32618,7 @@
         <param name="Тип упаковки">Картонная коробка</param>
         <param name="Производитель">Без бренда</param>
       </offer>
-      <offer id="559434" available="false">
+      <offer id="559434" available="true">
         <name>Акумуляторна машинка для стрижки волосся VGR V-949, Машинка окантувальна професійна для бороди</name>
         <categoryId>28290204</categoryId>
         <price>680</price>
@@ -32982,7 +32634,7 @@
         <picture>https://www.websklad.biz.ua/storage/65075/oapvpkvykpvuk.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/65084/kerappvyapkypk.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/65097/gkerrvaypvykp.jpg</picture>
-        <quantity_in_stock>0</quantity_in_stock>
+        <quantity_in_stock>1</quantity_in_stock>
         <description><![CDATA[<p><strong>Машинка для стрижки волосся V-949</strong><span>&nbsp;</span>&mdash; це професійне обладнання, яке забезпечить ідеальний результат стрижки в домашніх умовах. Ця машинка відрізняється відмінною якістю та надійністю, забезпечуючи комфортне та ефективне використання. Завдяки зручному дизайну та високій продуктивності, ви зможете легко створювати різноманітні зачіски та доглядати за своїм волоссям самостійно. Вона оснащена гострими лезами з високоякісної сталі, які забезпечують чіткий та рівний результат стрижки без подразнення шкіри. Машинка V-949 ідеально підходить як для використання вдома, так і професійних салонах краси. Насолоджуйтесь комфортом та професійною якістю догляду за волоссям з машинкою для стрижки волосся V-949.</p>
 <ul>
 <li>Тип леза: лезо з нержавіючої сталі</li>
@@ -33190,7 +32842,7 @@
         <picture>https://www.websklad.biz.ua/storage/75531/revorypkepk.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/75541/rkvarvyrkykuy.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/75548/orevavayorunk.jpg</picture>
-        <quantity_in_stock>2</quantity_in_stock>
+        <quantity_in_stock>1</quantity_in_stock>
         <description><![CDATA[<p><strong>VGR V-130</strong><span>&nbsp;</span>- це компактна машинка для стрижки волосся, оснащена ножами з високоміцної нержавіючої сталі, які мало схильні до зносу і механічних пошкоджень, що забезпечує якісну роботу ріжучих елементів протягом усього терміну служби Виробником передбачено чотири насадки, що дозволяють отримати необхідну довжину волосся діапазоні<span>&nbsp;</span><strong>від 3 до 12 мм</strong>, і важіль на корпусі для більш точного регулювання, що дає можливість створювати різноманітні стрижки.</p>
 <p><strong>Характеристики:</strong></p>
 <ul>
@@ -37987,7 +37639,7 @@
         <param name="Особенности">FM-приемник</param>
         <param name="Материал корпуса">Пластик</param>
       </offer>
-      <offer id="443888" available="false">
+      <offer id="443888" available="true">
         <name>Тонометр автоматичний на зап&apos;ястя BK-606B, апарат для вимірювання тиску автомат</name>
         <categoryId>162528</categoryId>
         <price>360</price>
@@ -38003,7 +37655,7 @@
         <picture>https://www.websklad.biz.ua/storage/42928/k3jcaufavy.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/42933/4e3kcavyfkufayv.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/42944/3kcyvaefavy.jpg</picture>
-        <quantity_in_stock>0</quantity_in_stock>
+        <quantity_in_stock>1</quantity_in_stock>
         <description><![CDATA[<p>Тонометр на зап’ястя — це сучасний медичний пристрій, який допомагає точно і швидко контролювати артеріальний тиск і пульс у домашніх умовах. Завдяки інноваційним технологіям та зручному дизайну, прилад забезпечує високу автономність і простоту експлуатації, стаючи ідеальним рішенням для регулярного моніторингу стану здоров’я без зайвих зусиль.</p>
 
 <h2>Що ви отримуєте</h2>
@@ -38132,7 +37784,7 @@
         <param name="Состояние">Новое</param>
         <param name="Тип тонометра">Автоматический</param>
       </offer>
-      <offer id="580989" available="true">
+      <offer id="580989" available="false">
         <name>Душ акумуляторний туристичний портативний похідний мобільний душ Portable Outdoor Shower</name>
         <categoryId>150203</categoryId>
         <price>560</price>
@@ -38148,7 +37800,7 @@
         <picture>https://www.websklad.biz.ua/storage/68746/eupivkivpivfvi.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/68753/hrgfrdsfhrasr.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/68760/hrghdfhdfgrsdgdf.jpg</picture>
-        <quantity_in_stock>1</quantity_in_stock>
+        <quantity_in_stock>0</quantity_in_stock>
         <description><![CDATA[<p><span><b>Портативний акумуляторний душ Portable shower Portable shower -&nbsp;</b>пристрій для тих, хто багато подорожує. Чи любите відпочинок на природі, в кемпінгах, чи доводиться багато часу проводити в поїздках на авто у зв'язку з роботою? Душ портативний автономний на акумуляторі допоможе вам мати доступ до базових гігієнічних процедур незалежно від вашої віддаленості від цивілізації. Все, що вам потрібно - це ємність з водою. У комплекті з душем ви знайдете все необхідне для комфортного використання. Він оснащений насосом і акумулятором ємністю 2200mAh, що забезпечує приблизно 35 хвилин роботи при повному заряді.
 <p><span><b>Окрім подорожей, душ портативний автономний на акумуляторі буде корисним у багатьох інших ситуаціях, наприклад:</b></span></p>
 <ul>
@@ -38281,7 +37933,7 @@
         <param name="Цвет">Разные цвета</param>
         <param name="Производитель">Без бренда</param>
       </offer>
-      <offer id="8759" available="false">
+      <offer id="8759" available="true">
         <name>Лазерна указка Green Laser Pointer JD-303, Лазери із зеленим променем лазера, Лазерна указка брелок</name>
         <categoryId>212001</categoryId>
         <price>360</price>
@@ -38297,7 +37949,7 @@
         <picture>https://www.websklad.biz.ua/storage/3472/k3caviapk3ucfiv.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/3481/kjcfvk3jcufi.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/3487/3ucfvakujcfi.jpg</picture>
-        <quantity_in_stock>0</quantity_in_stock>
+        <quantity_in_stock>1</quantity_in_stock>
         <description><![CDATA[<p>Лазер супер потужний Laser pointer YL-303 &ndash; потужна лазерна указка одна з найяскравіших з представлених на сьогоднішній день. Лазерна указка дозволяє в повноті бачити зелений промінь на відстані 10000 метрів. Вдалину світить дуже далеко і яскраво. Промінь лазера добре видно з боку. Їм зручно показувати на нічному небі зірки та їх сузір'я. Особливо ефективно цей лазер світить у тумані, при цьому зелений промінь, проходячи крізь дрібні крапельки туману, дуже добре видно.</p>
 <p><strong>УВАГА!!!</strong></p>
 <ul>
@@ -40049,7 +39701,7 @@
         <param name="Состояние">Новое</param>
         <param name="Тип управления">Механическое</param>
       </offer>
-      <offer id="763117" available="false">
+      <offer id="763117" available="true">
         <name>Аерофритюрка Domotec Air Fryer MS-3224 сенсорне управління 12л 4500Вт</name>
         <categoryId>64306</categoryId>
         <price>2910</price>
@@ -40059,7 +39711,7 @@
         <picture>https://www.websklad.biz.ua/storage/103165/pkvfyavyfpypyf.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/103166/pkfpyfpy.jpg</picture>
         <picture>https://www.websklad.biz.ua/storage/103167/pkvaypuyvfpauyfay.jpg</picture>
-        <quantity_in_stock>0</quantity_in_stock>
+        <quantity_in_stock>1</quantity_in_stock>
         <description><![CDATA[<p><strong>Аерофритюрниця Domotec MS-3224 &mdash; ідеальне рішення для тих, хто цінує зручність, швидкість і корисну їжу. забезпечує рівномірне приготування з мінімальною кількістю олії.</p>
 <p>Два нагрівальні елементи забезпечують швидке прогрівання та стабільну температуру. З легкістю готуйте картоплю фрі, курку, рибу, стейки, овочі та випічку &mdash; смачно, корисно та без зайвих калорій.</p>
 <p>Сенсорна панель з 15 автоматичними програмами робить керування максимально простим. Таймер до 60 хвилин і регулювання температури 80-200°C дозволяють ідеально налаштувати режим під будь-яку страву.</p>
